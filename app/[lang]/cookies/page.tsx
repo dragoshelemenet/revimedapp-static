@@ -40,7 +40,7 @@ const cookiesCopy: Record<Exclude<Lang, "ro">, {
    {
     h2: "2. Prior Consent (Opt-In) for Analytics & Advertising (Google / Meta)",
     paragraphs: [
-     "By default, when you access the website, all third-party analytics and advertising measurement modules (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — max 90 days) are disabled (denied). They are activated exclusively if you explicitly click 'Accept' in the consent banner (stored locally in revimed_cookie_consent_v2). If you choose 'Essential Only', no marketing or analytics cookies are loaded."
+     "By default, when you access the website, all third-party analytics and advertising measurement modules (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — max 90 days / Microsoft Clarity _clck, _clsk — masked forms, deferred 2.4s load for zero speed impact) are disabled (denied). They are activated exclusively if you explicitly click 'Accept' in the consent banner (stored locally in revimed_cookie_consent_v2). If you choose 'Essential Only', no marketing or analytics cookies are loaded."
     ]
    },
    {
@@ -88,7 +88,7 @@ const cookiesCopy: Record<Exclude<Lang, "ro">, {
    {
     h2: "2. Предварительное согласие (Opt-In) на аналитику и рекламу (Google / Meta)",
     paragraphs: [
-     "По умолчанию при входе на сайт все модули аналитики и оценки рекламы (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — до 90 дней) отключены (denied). Они активируются исключительно при явном нажатии кнопки «Принять» в панели согласия (выбор сохраняется локально в revimed_cookie_consent_v2). При выборе «Только необходимые» рекламные и аналитические cookies не загружаются."
+     "По умолчанию при входе на сайт все модули аналитики и оценки рекламы (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — до 90 дней / Microsoft Clarity _clck, _clsk — маскировка всех форм, отложенная загрузка 2.4с без снижения скорости) отключены (denied). Они активируются исключительно при явном нажатии кнопки «Принять» в панели согласия (выбор сохраняется локально в revimed_cookie_consent_v2). При выборе «Только необходимые» рекламные и аналитические cookies не загружаются."
     ]
    },
    {
@@ -136,7 +136,7 @@ const cookiesCopy: Record<Exclude<Lang, "ro">, {
    {
     h2: "2. Попередня згода (Opt-In) на аналітику та рекламу (Google / Meta)",
     paragraphs: [
-     "За замовчуванням під час входу на сайт усі модулі аналітики та вимірювання реклами (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — до 90 днів) вимкнені (denied). Вони активуються виключно після явного натискання кнопки «Прийняти» на панелі згоди (вибір зберігається локально у revimed_cookie_consent_v2). Якщо ви обираєте «Лише необхідні», маркетингові cookies не завантажуються."
+     "За замовчуванням під час входу на сайт усі модулі аналітики та вимірювання реклами (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — до 90 днів / Microsoft Clarity _clck, _clsk — маскування всіх форм, відкладене завантаження 2.4с без втрати швидкості) вимкнені (denied). Вони активуються виключно після явного натискання кнопки «Прийняти» на панелі згоди (вибір зберігається локально у revimed_cookie_consent_v2). Якщо ви обираєте «Лише необхідні», маркетингові cookies не завантажуються."
     ]
    },
    {

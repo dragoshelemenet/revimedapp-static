@@ -9,10 +9,12 @@ declare global {
     dataLayer?: unknown[];
     gtag?: (...args: unknown[]) => void;
     fbq?: (...args: unknown[]) => void;
+    clarity?: (...args: unknown[]) => void;
     REVIMED_PIXEL_CONFIG?: {
       metaPixelId?: string;
       ga4Id?: string;
       googleAdsId?: string;
+      clarityId?: string;
     };
     openRevimedCookieSettings?: () => void;
   }
@@ -21,6 +23,7 @@ declare global {
 const ENV_META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID?.trim() || "";
 const ENV_GA4_ID = process.env.NEXT_PUBLIC_GA4_ID?.trim() || "";
 const ENV_GOOGLE_ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID?.trim() || "";
+const ENV_CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID?.trim() || "";
 
 const CONSENT_KEY = "revimed_cookie_consent_v2";
 const CONSENT_TS_KEY = "revimed_cookie_consent_ts";
@@ -31,7 +34,7 @@ function makeEventId(prefix: string): string {
 
 function clearNonEssentialCookies() {
   if (typeof document === "undefined") return;
-  const names = ["_fbp", "_fbc", "_ga", "_gid", "_gat", "_gcl_au"];
+  const names = ["_fbp", "_fbc", "_ga", "_gid", "_gat", "_gcl_au", "_clck", "_clsk"];
   const host = window.location.hostname;
   const rootDomain = "." + host.replace(/^www\./, "");
   for (const name of names) {
@@ -54,6 +57,9 @@ export default function CookieConsentAndMeta() {
   const googleAdsId =
     ENV_GOOGLE_ADS_ID ||
     (typeof window !== "undefined" ? window.REVIMED_PIXEL_CONFIG?.googleAdsId || "" : "");
+  const clarityId =
+    ENV_CLARITY_ID ||
+    (typeof window !== "undefined" ? window.REVIMED_PIXEL_CONFIG?.clarityId || "" : "");
 
   useEffect(() => {
     setIsRu(
@@ -197,6 +203,41 @@ export default function CookieConsentAndMeta() {
     document.addEventListener("click", onClick, { passive: true });
     return () => document.removeEventListener("click", onClick);
   }, [consent]);
+
+  // Zero-lag Microsoft Clarity loader: strictly Opt-In ("accepted"), idle-deferred, medical/contact inputs masked
+  useEffect(() => {
+    if (consent !== "accepted" || !clarityId) return;
+    let cancelled = false;
+    const bootClarity = () => {
+      if (cancelled || document.getElementById("revimed-clarity-script")) return;
+      document
+        .querySelectorAll("form, input, textarea, select, [data-sensitive]")
+        .forEach((el) => el.setAttribute("data-clarity-mask", "true"));
+      const w = window as unknown as Record<string, unknown>;
+      if (typeof w.clarity !== "function") {
+        const fn = function (...args: unknown[]) {
+          ((fn as unknown as { q: unknown[] }).q = (fn as unknown as { q: unknown[] }).q || []).push(args);
+        };
+        w.clarity = fn;
+      }
+      window.clarity?.("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+      const s = document.createElement("script");
+      s.id = "revimed-clarity-script";
+      s.async = true;
+      s.src = `https://www.clarity.ms/tag/${encodeURIComponent(clarityId)}`;
+      document.head.appendChild(s);
+    };
+    const ric = (window as unknown as { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => void })
+      .requestIdleCallback;
+    const t = window.setTimeout(() => {
+      if (ric) ric(bootClarity, { timeout: 2500 });
+      else bootClarity();
+    }, 2400);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(t);
+    };
+  }, [consent, clarityId]);
 
   if (!mounted) return null;
 
