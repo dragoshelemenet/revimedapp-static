@@ -71,7 +71,7 @@ export default function CookiesPage() {
      </p>
      <ul>
       <li><strong>Stocare tehnică necesară:</strong> <code>revimed_cookie_consent_v2</code> (reține local în browser opțiunea dvs. „accepted” sau „rejected”).</li>
-      <li><strong>Cookies opționale (doar după „Acceptă”):</strong> <code>_ga</code> (Google Analytics 4 — statistici anonime de trafic, max. 13–24 luni), <code>_gcl_au</code> (Google Ads — măsurare conversii, 90 zile), <code>_fbp</code> / <code>_fbc</code> (Meta Pixel — măsurarea eficienței campaniilor pe Facebook/Instagram și numărul de apeluri inițiate, 90 zile), <code>_clck</code> / <code>_clsk</code> (Microsoft Clarity — hărți termice de click și replay anonim de interacțiune cu mascarea automată a formularelor, încărcat întârziat doar cu acordul dvs.).</li>
+      <li><strong>Cookies opționale (doar după „Acceptă”):</strong> <code>_ga</code> (Google Analytics 4 — statistici anonime de trafic, max. 13–24 luni), <code>_gcl_au</code> (Google Ads — măsurare conversii, 90 zile) și <code>_fbp</code> / <code>_fbc</code> (Meta Pixel — măsurarea eficienței campaniilor pe Facebook/Instagram și numărul de apeluri inițiate, 90 zile).</li>
      </ul>
      <p>
       Dacă alegeți <strong>„Doar Necesare”</strong>, nu se încarcă niciun script de marketing sau analiză terță, iar eventualele cookies sunt șterse automat. Vă puteți retrage sau modifica oricând opțiunea din setările browserului sau redeschizând bara de consimțământ.
