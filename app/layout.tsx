@@ -75,6 +75,9 @@ export const metadata: Metadata = {
    "application/rss+xml": `${site.url}/feed.xml`
   }
  },
+ verification: {
+  google: "czJqXg0xmyh5X6cbRxSrwCFHuXtUvK4IDQPDdx3T_aM"
+ },
  robots: {
   index: true,
   follow: true,
