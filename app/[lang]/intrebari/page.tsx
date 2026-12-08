@@ -292,10 +292,10 @@ export default async function LocalizedQuestionsPage({ params }: Props) {
      </div>
      <p style={{ margin: 0 }}>
       {lang === "ru"
-       ? "Официальные ответы для пациентов медицинского центра Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2, Пн - Пт 09:00 - 15:00): первичный приём невролога, нейрохирурга или детского невролога д-ра Игоря Ревенко (35+ лет стажа, доктор нейрохирургии USMF, член EANS) стоит 500 MDL (повторный: 400 MDL); функциональная диагностика включает ЭЭГ 19 каналов (1600 MDL), 3D-картирование мозга (600 MDL), РЭГ RHEOTEST (500 MDL), ЭХО-ЭГ (350 MDL), ЭСГ (350 MDL) и АМП 117 показателей (1600 MDL); аппаратная физиотерапия на 25 аппаратах: 100 MDL / 30 мин. Запись: 022 60 50 60."
+       ? "Официальные ответы для пациентов медицинского центра Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2, Пн - Пт 09:00 - 15:00): первичный приём невролога, нейрохирурга или детского невролога д-ра Игоря Ревенко (35+ лет стажа, доктор нейрохирургии USMF, член EANS) стоит 500 MDL (повторный: 400 MDL); функциональная диагностика включает ЭЭГ 19 каналов (1600 MDL), 3D-картирование мозга (600 MDL), РЭГ RHEOTEST (500 MDL), ЭХО-ЭГ (250 MDL), ЭСГ (500 MDL) и АМП 117 показателей (1000 MDL); аппаратная физиотерапия на 25 аппаратах: 100 MDL / 30 мин. Запись: 022 60 50 60."
        : lang === "ua"
-         ? "Офіційні відповіді для пацієнтів медичного центру Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2, Пн - Пт 09:00 - 15:00): первинний прийом невролога, нейрохірурга або дитячого невролога д-ра Ігоря Ревенка (35+ років стажу, доктор нейрохірургії USMF, член EANS) коштує 500 MDL (повторний: 400 MDL); функціональна діагностика включає ЕЕГ 19 каналів (1600 MDL), 3D-картування мозку (600 MDL), РЕГ RHEOTEST (500 MDL), ЕХО-ЕГ (350 MDL), ЕСГ (350 MDL) та АМП 117 показників (1600 MDL); апаратна фізіотерапія на 25 апаратах: 100 MDL / 30 хв. Запис: 022 60 50 60."
-         : "Official patient FAQ for Revimed PLUS+ Medical Center (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Mon - Fri 09:00 - 15:00): primary neurology, neurosurgery, or pediatric neurology consultation with Dr. Igor Revenco (35+ years experience, PhD in Neurosurgery, EANS member) costs 500 MDL (follow-up: 400 MDL); functional diagnostics include 19-channel EEG (1600 MDL), 3D Brain Mapping (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (350 MDL), ESG (350 MDL), and AMP 117 analyzer (1600 MDL); physiotherapy across 25 medical devices costs 100 MDL / 30 min. Phone: 022 60 50 60."}
+         ? "Офіційні відповіді для пацієнтів медичного центру Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2, Пн - Пт 09:00 - 15:00): первинний прийом невролога, нейрохірурга або дитячого невролога д-ра Ігоря Ревенка (35+ років стажу, доктор нейрохірургії USMF, член EANS) коштує 500 MDL (повторний: 400 MDL); функціональна діагностика включає ЕЕГ 19 каналів (1600 MDL), 3D-картування мозку (600 MDL), РЕГ RHEOTEST (500 MDL), ЕХО-ЕГ (250 MDL), ЕСГ (500 MDL) та АМП 117 показників (1000 MDL); апаратна фізіотерапія на 25 апаратах: 100 MDL / 30 хв. Запис: 022 60 50 60."
+         : "Official patient FAQ for Revimed PLUS+ Medical Center (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Mon - Fri 09:00 - 15:00): primary neurology, neurosurgery, or pediatric neurology consultation with Dr. Igor Revenco (35+ years experience, PhD in Neurosurgery, EANS member) costs 500 MDL (follow-up: 400 MDL); functional diagnostics include 19-channel EEG (1600 MDL), 3D Brain Mapping (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL), and AMP 117 analyzer (1000 MDL); physiotherapy across 25 medical devices costs 100 MDL / 30 min. Phone: 022 60 50 60."}
      </p>
     </aside>
     <ReadingCard>
@@ -328,7 +328,27 @@ export default async function LocalizedQuestionsPage({ params }: Props) {
          : "Key Clinical Guides & Consultations in Chișinău"}
      </h2>
      <div className="rm-quick-links-bar" style={{ marginTop: 10 }}>
-      {(lang === "ru" || lang === "ua" ? RU_CLINICAL_PAGES : RO_CLINICAL_PAGES).slice(0, 24).map((cp) => (
+      {(lang === "ru" || lang === "ua"
+       ? [
+          { href: "/ru/meditsinskiy-tsentr-chekany-kishinev/", label: "Медцентр Чеканы" },
+          { href: "/ru/skolko-stoit-konsultatsiya-nevrologa-kishinev/", label: "Цена приёма (500 MDL)" },
+          { href: "/ru/zapis-k-nevrologu-bez-napravleniya-kishinev/", label: "Запись без направления" },
+          { href: "/ru/nevrolog-ili-neyrohirurg-kogo-vybrat-kishinev/", label: "Невролог или нейрохирург" },
+          { href: "/ru/gryzha-diska-operatsiya-ili-fizioterapiya-kishinev/", label: "Грыжа: операция или физио" }
+         ]
+       : [
+          { href: "/centru-medical-ciocana-chisinau/", label: "Ciocana Medical Center" },
+          { href: "/cat-costa-consultatie-neurolog-chisinau/", label: "Consultation Prices (500 MDL)" },
+          { href: "/programare-neurolog-fara-bilet-trimitere-chisinau/", label: "Booking Without Referral" },
+          { href: "/neurolog-sau-neurochirurg-ce-medic-aleg-chisinau/", label: "Neurologist vs Neurosurgeon" },
+          { href: "/hernie-de-disc-operatie-sau-fizioterapie-chisinau/", label: "Disc Herniation Care" }
+         ]
+      ).map((item) => (
+       <Link key={item.href} href={item.href} className="btn btn-outline-primary btn-sm">
+        {item.label}
+       </Link>
+      ))}
+      {(lang === "ru" || lang === "ua" ? RU_CLINICAL_PAGES : RO_CLINICAL_PAGES).slice(0, 19).map((cp) => (
        <Link key={cp.href} href={cp.href} className="btn btn-outline-primary btn-sm">
         {cp.label}
        </Link>

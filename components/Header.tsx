@@ -131,7 +131,29 @@ export default function Header() {
     ["/spondilolistezis-alunecare-vertebra-neurochirurg-chisinau", "/spondilolistez-pozvonochnika-neyrohirurg-kishinev", "/servicii/consultatii-neurochirurgie"],
     ["/sindrom-canal-cubital-nerv-ulnar-chisinau", "/sindrom-kubitalnogo-kanala-loktevoy-nerv-kishinev", "/servicii/consultatii-neurologice"],
     ["/gonartroza-coxartroza-fizioterapie-recuperare-chisinau", "/gonartroz-koksartroz-fizioterapiya-kishinev", "/servicii/fizioterapie-si-reabilitare"],
-    ["/cefalee-abuz-medicamentos-cluster-neurolog-chisinau", "/abuzusnaya-golovnaya-bol-klasternaya-nevrolog-kishinev", "/servicii/consultatii-neurologice"]
+    ["/cefalee-abuz-medicamentos-cluster-neurolog-chisinau", "/abuzusnaya-golovnaya-bol-klasternaya-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
+    ["/centru-medical-ciocana-chisinau", "/meditsinskiy-tsentr-chekany-kishinev", "/contact"],
+    ["/neuropediatru-ciocana-chisinau", "/detskiy-nevrolog-chekany-kishinev", "/servicii/consultatii-neurologice"],
+    ["/ecografie-ecg-diagnostic-ciocana-chisinau", "/uzi-ekg-diagnostika-chekany-kishinev", "/servicii/diagnostic-functional"],
+    ["/eeg-diagnostic-cerebral-ciocana-chisinau", "/eeg-diagnostika-mozga-chekany-kishinev", "/servicii/diagnostic-functional"],
+    ["/neurochirurg-hernie-dureri-spate-ciocana-chisinau", "/neyrohirurg-gryzha-boli-spine-chekany-kishinev", "/servicii/consultatii-neurochirurgie"],
+    ["/evaluare-amp-screening-fara-ac-ciocana-chisinau", "/ekspress-diagnostika-amp-chekany-kishinev", "/utilaj/aparat-amp"],
+    ["/masaj-terapeutic-kinetoterapie-ciocana-chisinau", "/lechebnyy-massazh-lfk-chekany-kishinev", "/servicii/fizioterapie-si-reabilitare"],
+    ["/migrene-ameteli-insomnie-ciocana-chisinau", "/migren-golovokruzhenie-bessonnitsa-chekany-kishinev", "/servicii/consultatii-neurologice"],
+    ["/neurolog-fizioterapie-riscani-posta-veche-chisinau", "/nevrolog-fizioterapiya-ryshkanovka-staraya-pochta-kishinev", "/contact"],
+    ["/programare-preturi-centru-medical-ciocana-chisinau", "/zapis-tseny-medtsentr-chekany-kishinev", "/preturi"],
+    ["/neurochirurg-ciocana-chisinau", "/neyrohirurg-chekany-kishinev", "/servicii/consultatii-neurochirurgie"],
+    ["/eeg-ciocana-chisinau", "/eeg-chekany-kishinev", "/servicii/diagnostic-functional"],
+    ["/recuperare-medicala-ciocana-chisinau", "/meditsinskaya-reabilitatsiya-chekany-kishinev", "/servicii/fizioterapie-si-reabilitare"],
+    ["/dureri-de-spate-ciocana-chisinau", "/boli-v-spine-chekany-kishinev", "/servicii/fizioterapie-si-reabilitare"],
+    ["/dureri-de-cap-ameteli-ciocana-chisinau", "/golovnaya-bol-golovokruzhenie-chekany-kishinev", "/servicii/consultatii-neurologice"],
+    ["/investigatii-neurologice-ciocana-chisinau", "/nevrologicheskaya-diagnostika-chekany-kishinev", "/servicii/diagnostic-functional"],
+    ["/cat-costa-consultatie-neurolog-chisinau", "/skolko-stoit-konsultatsiya-nevrologa-kishinev", "/preturi"],
+    ["/neurolog-sau-neurochirurg-ce-medic-aleg-chisinau", "/nevrolog-ili-neyrohirurg-kogo-vybrat-kishinev", "/servicii/consultatii-neurologice"],
+    ["/cand-merg-la-neurolog-simptome-chisinau", "/kogda-idti-k-nevrologu-simptomy-kishinev", "/servicii/consultatii-neurologice"],
+    ["/programare-neurolog-fara-bilet-trimitere-chisinau", "/zapis-k-nevrologu-bez-napravleniya-kishinev", "/contact"],
+    ["/ce-sa-aduc-la-consultatia-neurologica-chisinau", "/chto-vzyat-na-priem-nevrologa-kishinev", "/contact"],
+    ["/hernie-de-disc-operatie-sau-fizioterapie-chisinau", "/gryzha-diska-operatsiya-ili-fizioterapiya-kishinev", "/servicii/consultatii-neurochirurgie"]
   ];
   for (const [roRoute, ruRoute, fallback] of pairedLocalRoutes) {
     if (currentCleanPath === roRoute || currentCleanPath === ruRoute) {

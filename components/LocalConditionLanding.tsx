@@ -58,6 +58,7 @@ import {
 
 export default function LocalConditionLanding(p: LocalLandingProps) {
  const isRu = p.lang === "ru";
+ const cleanPath = p.path.replace(/\/+$/, "");
  const homePath = isRu ? "/ru/" : "/";
  const homeLabel = isRu ? "Главная" : "Acasă";
  const utilajBase = isRu ? "/ru/utilaj/" : "/utilaj/";
@@ -65,13 +66,13 @@ export default function LocalConditionLanding(p: LocalLandingProps) {
  const pricesHref = isRu ? "/ru/preturi/" : "/preturi/";
  const contactHref = isRu ? "/ru/contact/" : "/contact/";
  const clusterMesh = getClusterMeshForClinicalPage(
-  p.path,
+  cleanPath,
   p.h1,
   p.lead,
   p.lang,
   p.relatedLinks.map((rl) => rl.href)
  );
- const domain = detectClinicalDomain(p.path, p.h1);
+ const domain = detectClinicalDomain(cleanPath, p.h1);
  const decisionTable = getEnrichedDecisionTable(p, domain);
  const prepChecklist = getEnrichedPreparationChecklist(p, domain);
  const redFlags = getEnrichedRedFlagsNotice(p, domain);
@@ -84,21 +85,21 @@ export default function LocalConditionLanding(p: LocalLandingProps) {
    <JsonLd
     data={breadcrumbJsonLd([
      { name: homeLabel, path: homePath },
-     { name: p.crumbLabel, path: `${p.path}/` }
+     { name: p.crumbLabel, path: `${cleanPath}/` }
     ])}
    />
    <JsonLd
     data={{
      "@context": "https://schema.org",
      "@type": "MedicalWebPage",
-     "@id": `${absoluteUrl(`${p.path}/`)}#webpage`,
+     "@id": `${absoluteUrl(`${cleanPath}/`)}#webpage`,
      name: p.h1,
      description: p.lead,
-     url: absoluteUrl(`${p.path}/`),
+     url: absoluteUrl(`${cleanPath}/`),
      inLanguage: isRu ? "ru" : "ro",
      datePublished: "2026-11-21",
-     dateModified: "2026-11-23",
-     lastReviewed: "2026-11-23",
+     dateModified: "2026-12-08",
+     lastReviewed: "2026-12-08",
      medicalAudience: "Patient",
      specialty: ["Neurology", "PhysicalTherapy"],
      isPartOf: { "@id": `${siteUrl}/#website` },
@@ -112,7 +113,7 @@ export default function LocalConditionLanding(p: LocalLandingProps) {
      author: { "@id": `${siteUrl}/dr-igor-revenco/#physician` },
      mainEntity: {
       "@type": "MedicalCondition",
-      "@id": `${absoluteUrl(`${p.path}/`)}#condition`,
+      "@id": `${absoluteUrl(`${cleanPath}/`)}#condition`,
       name: p.crumbLabel,
       description: p.lead,
       ...(p.symptoms?.length

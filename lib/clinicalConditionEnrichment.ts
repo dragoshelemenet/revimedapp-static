@@ -161,7 +161,7 @@ export function getEnrichedDecisionTable(
        ],
        [
         "Сочетание с потерей сознания, судорогами или посттравматическим синдромом",
-        "ЭЭГ 19 каналов (1600 MDL) + Картирование мозга 3D (600 MDL) / ЭХО-ЭГ (350 MDL)",
+        "ЭЭГ 19 каналов (1600 MDL) + Картирование мозга 3D (600 MDL) / ЭХО-ЭГ (250 MDL)",
         "Чистые волосы без лака/геля, отказ от кофеина за 12 часов до исследования"
        ],
        [
@@ -182,7 +182,7 @@ export function getEnrichedDecisionTable(
        ],
        [
         "Asociere cu pierderi de cunoștință, traumatism cranian sau tulburări paroxistice",
-        "EEG 19 canale (1600 MDL) + Cartografiere 3D (600 MDL) / EHO-EG (350 MDL)",
+        "EEG 19 canale (1600 MDL) + Cartografiere 3D (600 MDL) / EHO-EG (250 MDL)",
         "Părul curat (fără fixativ/gel) și evitarea cofeinei în dimineața examinării"
        ],
        [
@@ -206,8 +206,8 @@ export function getEnrichedDecisionTable(
       ],
       [
        "2. Функциональная верификация на месте",
-       "Реоэнцефалография RHEOTEST (500 MDL), ЭХО-ЭГ (350 MDL), ЭЭГ 19 каналов (1600 MDL) или АМП (1600 MDL)",
-       "от 350 до 1600 MDL по показаниям"
+       "Реоэнцефалография RHEOTEST (500 MDL), ЭХО-ЭГ (250 MDL), ЭЭГ 19 каналов (1600 MDL) или АМП (1000 MDL)",
+       "от 250 до 1600 MDL по показаниям"
       ],
       [
        "3. Индивидуальный курс аппаратной реабилитации",
@@ -227,8 +227,8 @@ export function getEnrichedDecisionTable(
       ],
       [
        "2. Diagnostic funcțional neinvaziv pe loc",
-       "Reoencefalografie RHEOTEST (500 MDL), EHO-EG (350 MDL), EEG 19 canale (1600 MDL) sau AMP (1600 MDL)",
-       "între 350 și 1600 MDL, la indicația medicului"
+       "Reoencefalografie RHEOTEST (500 MDL), EHO-EG (250 MDL), EEG 19 canale (1600 MDL) sau AMP (1000 MDL)",
+       "între 250 și 1600 MDL, la indicația medicului"
       ],
       [
        "3. Curs personalizat de fizioterapie și neuro-recuperare",
@@ -499,7 +499,7 @@ export function getEnrichedFaqs(p: LocalLandingProps): { q: string; a: string }[
      },
      {
       q: `Какие обследования взять с собой на приём по поводу «${p.crumbLabel}»?`,
-      a: "Рекомендуется взять предыдущие выписки, результаты анализов, а при болях в позвоночнике или головных болях: диски или плёнки МРТ/КТ. При необходимости функциональная диагностика (RHEOTEST 500 MDL, ЭХО-ЭГ 350 MDL, ЭЭГ 1600 MDL) проводится на месте."
+      a: "Рекомендуется взять предыдущие выписки, результаты анализов, а при болях в позвоночнике или головных болях: диски или плёнки МРТ/КТ. При необходимости функциональная диагностика (RHEOTEST 500 MDL, ЭХО-ЭГ 250 MDL, ЭЭГ 1600 MDL) проводится на месте."
      },
      {
       q: `Как записаться на приём в секторе Чеканы (Кишинёв)?`,
@@ -513,7 +513,7 @@ export function getEnrichedFaqs(p: LocalLandingProps): { q: string; a: string }[
      },
      {
       q: `Ce documente sau investigații este bine să aduc la consultație pentru ${p.crumbLabel}?`,
-      a: "Este util să aduceți biletele de externare anterioare, lista medicamentelor curente și, dacă există, imaginile RMN sau CT pe CD/film. Investigațiile funcționale suplimentare (RHEOTEST 500 MDL, EHO-EG 350 MDL, EEG 1600 MDL) se pot efectua direct în clinică."
+      a: "Este util să aduceți biletele de externare anterioare, lista medicamentelor curente și, dacă există, imaginile RMN sau CT pe CD/film. Investigațiile funcționale suplimentare (RHEOTEST 500 MDL, EHO-EG 250 MDL, EEG 1600 MDL) se pot efectua direct în clinică."
      },
      {
       q: `Cum mă pot programa la Centrul Medical Revimed PLUS+ în Chișinău (Ciocana)?`,

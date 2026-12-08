@@ -392,6 +392,116 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "href": "/zona-zoster-nevralgie-postherpetica-chisinau/",
     "label": "Nevralgie Postherpetică",
     "keywords": "zona zoster nevralgie postherpetica chisinau zona-zoster-nevralgie-postherpetica-chisinau zona-zoster-nevralgie-postherpetica-chisinau"
+  },
+  {
+    "href": "/centru-medical-ciocana-chisinau/",
+    "label": "Centru Medical Ciocana",
+    "keywords": "centru medical ciocana chisinau clinica mircea cel batran fara bilet trimitere ecografie ecg neurolog fizioterapie"
+  },
+  {
+    "href": "/neuropediatru-ciocana-chisinau/",
+    "label": "Neuropediatru Ciocana",
+    "keywords": "neuropediatru ciocana chisinau neurolog copii intarziere vorbire eeg copii ticuri enurezis"
+  },
+  {
+    "href": "/ecografie-ecg-diagnostic-ciocana-chisinau/",
+    "label": "Ecografie & ECG Ciocana",
+    "keywords": "ecografie organe interne ecg computerizata ciocana chisinau diagnostic fara trimitere"
+  },
+  {
+    "href": "/eeg-diagnostic-cerebral-ciocana-chisinau/",
+    "label": "EEG & Diagnostic Cerebral Ciocana",
+    "keywords": "eeg ciocana chisinau cartografiere 3d creier reoencefalografie reg eho-eg runo diagnostic cerebral"
+  },
+  {
+    "href": "/neurochirurg-hernie-dureri-spate-ciocana-chisinau/",
+    "label": "Neurochirurg & Hernie Ciocana",
+    "keywords": "neurochirurg ciocana hernie de disc dureri de spate sciatica rmn coloana chisinau"
+  },
+  {
+    "href": "/evaluare-amp-screening-fara-ac-ciocana-chisinau/",
+    "label": "Screening AMP 117 Fără Ac Ciocana",
+    "keywords": "evaluare amp biopromin 117 indici screening fara ac fara intepatura ciocana chisinau"
+  },
+  {
+    "href": "/masaj-terapeutic-kinetoterapie-ciocana-chisinau/",
+    "label": "Masaj, Kinetoterapie & Sare Ciocana",
+    "keywords": "masaj terapeutic kinetoterapie pestera de sare bai namol ciocana chisinau recuperare"
+  },
+  {
+    "href": "/migrene-ameteli-insomnie-ciocana-chisinau/",
+    "label": "Migrene, Amețeli & Insomnie Ciocana",
+    "keywords": "migrene ameteli vertij insomnie distonie tinitus electrosomn transair ciocana chisinau"
+  },
+  {
+    "href": "/neurolog-fizioterapie-riscani-posta-veche-chisinau/",
+    "label": "Neurolog Rîșcani, Poșta Veche & Suburbii",
+    "keywords": "neurolog fizioterapie riscani posta veche ciocana bubuieci budesti tohatin colonita stauceni chisinau"
+  },
+  {
+    "href": "/programare-preturi-centru-medical-ciocana-chisinau/",
+    "label": "Programare & Prețuri Ciocana",
+    "keywords": "programare fara bilet trimitere preturi tarife centru medical ciocana chisinau 022 60 50 60"
+  },
+  {
+    "href": "/neurochirurg-ciocana-chisinau/",
+    "label": "Neurochirurg Ciocana (500 MDL)",
+    "keywords": "neurochirurg ciocana chisinau hernie de disc stenoza rmn a doua opinie"
+  },
+  {
+    "href": "/eeg-ciocana-chisinau/",
+    "label": "EEG Ciocana (1600 MDL)",
+    "keywords": "eeg electroencefalografie 19 canale copii adulti ciocana chisinau"
+  },
+  {
+    "href": "/recuperare-medicala-ciocana-chisinau/",
+    "label": "Recuperare Medicală Ciocana",
+    "keywords": "recuperare medicala kinetoterapie centru reabilitare maturi copii fizioterapie ciocana chisinau"
+  },
+  {
+    "href": "/dureri-de-spate-ciocana-chisinau/",
+    "label": "Dureri de Spate Ciocana",
+    "keywords": "dureri de spate lombare lumbago sciatica hernie fizioterapie amplipuls ciocana chisinau"
+  },
+  {
+    "href": "/dureri-de-cap-ameteli-ciocana-chisinau/",
+    "label": "Dureri de Cap & Amețeli Ciocana",
+    "keywords": "dureri de cap cefalee migrene ameteli vertij rheotest electrosomn ciocana chisinau"
+  },
+  {
+    "href": "/investigatii-neurologice-ciocana-chisinau/",
+    "label": "Investigații Neurologice Ciocana",
+    "keywords": "investigatii neurologice analize eeg reg rheotest eho-eg esg amp ciocana chisinau"
+  },
+  {
+    "href": "/cat-costa-consultatie-neurolog-chisinau/",
+    "label": "Cât Costă Consultația Neurolog",
+    "keywords": "cat costa consultatie neurolog preturi tarife examen neurologic teste neurologice chisinau"
+  },
+  {
+    "href": "/neurolog-sau-neurochirurg-ce-medic-aleg-chisinau/",
+    "label": "Neurolog sau Neurochirurg",
+    "keywords": "neurolog sau neurochirurg diferenta ce medic aleg hernie de disc spate chisinau"
+  },
+  {
+    "href": "/cand-merg-la-neurolog-simptome-chisinau/",
+    "label": "Când Merg la Neurolog (12 Simptome)",
+    "keywords": "cand merg la neurolog simptome ameteli amorteli cefalee urgente 112 chisinau"
+  },
+  {
+    "href": "/programare-neurolog-fara-bilet-trimitere-chisinau/",
+    "label": "Programare Fără Bilet Trimitere",
+    "keywords": "programare neurolog fara bilet de trimitere medicul de familie policlinica 10 amt ciocana chisinau"
+  },
+  {
+    "href": "/ce-sa-aduc-la-consultatia-neurologica-chisinau/",
+    "label": "Ce Aduc la Consultație",
+    "keywords": "ce aduc la consultatia neurologica pregatire rmn ct analize lista medicamente eeg"
+  },
+  {
+    "href": "/hernie-de-disc-operatie-sau-fizioterapie-chisinau/",
+    "label": "Hernie: Operație sau Fizioterapie",
+    "keywords": "hernie de disc operatie sau fizioterapie tratament conservator rmn neurochirurg chisinau"
   }
 ];
 
@@ -790,6 +900,116 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
     "href": "/ru/zaderzhka-rechi-u-rebenka-nevrolog-kishinev/",
     "label": "Задержка речи у ребёнка",
     "keywords": "zaderzhka rechi u rebenka nevrolog kishinev zaderzhka-rechi-u-rebenka-nevrolog-kishinev zaderzhka-rechi-u-rebenka-nevrolog-kishinev"
+  },
+  {
+    "href": "/ru/meditsinskiy-tsentr-chekany-kishinev/",
+    "label": "Медцентр Чеканы Кишинёв",
+    "keywords": "meditsinskiy tsentr medtsentr chekany kishinev mircha chel betryn bez napravleniya nevrolog uzi ekg fizioterapiya"
+  },
+  {
+    "href": "/ru/detskiy-nevrolog-chekany-kishinev/",
+    "label": "Детский невролог Чеканы",
+    "keywords": "detskiy nevrolog chekany kishinev rebenok zaderzhka rechi tiki enurez eeg detyam"
+  },
+  {
+    "href": "/ru/uzi-ekg-diagnostika-chekany-kishinev/",
+    "label": "УЗИ и ЭКГ Чеканы",
+    "keywords": "uzi vnutrennih organov ekg komp yuternaya chekany kishinev diagnostika bez napravleniya"
+  },
+  {
+    "href": "/ru/eeg-diagnostika-mozga-chekany-kishinev/",
+    "label": "ЭЭГ и РЭГ мозга Чеканы",
+    "keywords": "eeg chekany kishinev kartirovanie mozga reg rheotest eho-eg runo diagnostika mozga"
+  },
+  {
+    "href": "/ru/neyrohirurg-gryzha-boli-spine-chekany-kishinev/",
+    "label": "Нейрохирург и грыжа диска Чеканы",
+    "keywords": "neyrohirurg chekany gryzha diska boli v spine ishias mrt pozvonochnika kishinev"
+  },
+  {
+    "href": "/ru/ekspress-diagnostika-amp-chekany-kishinev/",
+    "label": "Экспресс-скрининг АМП 117 Чеканы",
+    "keywords": "skrining amp biopromin 117 pokazateley bez igly chekany kishinev neinvazivnaya diagnostika"
+  },
+  {
+    "href": "/ru/lechebnyy-massazh-lfk-chekany-kishinev/",
+    "label": "Массаж, ЛФК и соляная пещера Чеканы",
+    "keywords": "lechebnyy massazh lfk kinezoterapiya solyanaya peshchera gryazevye vanny chekany kishinev"
+  },
+  {
+    "href": "/ru/migren-golovokruzhenie-bessonnitsa-chekany-kishinev/",
+    "label": "Мигрень, головокружение, сон Чеканы",
+    "keywords": "migren golovokruzhenie bessonnitsa vsd tinnitus elektroson transair chekany kishinev"
+  },
+  {
+    "href": "/ru/nevrolog-fizioterapiya-ryshkanovka-staraya-pochta-kishinev/",
+    "label": "Невролог Рышкановка, Старая Почта",
+    "keywords": "nevrolog fizioterapiya ryshkanovka staraya pochta chekany bubuech budesht togatino kolonitsa kishinev"
+  },
+  {
+    "href": "/ru/zapis-tseny-medtsentr-chekany-kishinev/",
+    "label": "Запись и цены Медцентр Чеканы",
+    "keywords": "zapis bez napravleniya tseny prays medtsentr chekany kishinev 022 60 50 60"
+  },
+  {
+    "href": "/ru/neyrohirurg-chekany-kishinev/",
+    "label": "Нейрохирург Чеканы (500 MDL)",
+    "keywords": "neyrohirurg chekany kishinev gryzha diska stenoz mrt vtoroe mnenie"
+  },
+  {
+    "href": "/ru/eeg-chekany-kishinev/",
+    "label": "ЭЭГ Чеканы (1600 MDL)",
+    "keywords": "eeg elektroentsefalografiya 19 kanalov detyam vzroslym chekany kishinev"
+  },
+  {
+    "href": "/ru/meditsinskaya-reabilitatsiya-chekany-kishinev/",
+    "label": "Реабилитация и ЛФК Чеканы",
+    "keywords": "meditsinskaya reabilitatsiya kinezoterapiya lfk fizioterapiya chekany kishinev"
+  },
+  {
+    "href": "/ru/boli-v-spine-chekany-kishinev/",
+    "label": "Боли в спине Чеканы",
+    "keywords": "boli v spine poyasnitse lyumbago ishias gryzha fizioterapiya amplipuls chekany kishinev"
+  },
+  {
+    "href": "/ru/golovnaya-bol-golovokruzhenie-chekany-kishinev/",
+    "label": "Головная боль и вертиго Чеканы",
+    "keywords": "golovnaya bol migren golovokruzhenie vertigo reg elektroson chekany kishinev"
+  },
+  {
+    "href": "/ru/nevrologicheskaya-diagnostika-chekany-kishinev/",
+    "label": "Диагностика нервов Чеканы",
+    "keywords": "nevrologicheskaya diagnostika eeg reg rheotest eho-eg esg amp chekany kishinev"
+  },
+  {
+    "href": "/ru/skolko-stoit-konsultatsiya-nevrologa-kishinev/",
+    "label": "Сколько стоит приём невролога",
+    "keywords": "skolko stoit konsultatsiya priem nevrologa tseny nevrologicheskiy osmotr kishinev"
+  },
+  {
+    "href": "/ru/nevrolog-ili-neyrohirurg-kogo-vybrat-kishinev/",
+    "label": "Невролог или нейрохирург",
+    "keywords": "nevrolog ili neyrohirurg raznitsa kogo vybrat gryzha diska spina kishinev"
+  },
+  {
+    "href": "/ru/kogda-idti-k-nevrologu-simptomy-kishinev/",
+    "label": "Когда идти к неврологу (12 симптомов)",
+    "keywords": "kogda idti k nevrologu simptomy golovokruzhenie onemenie skoraya 112 kishinev"
+  },
+  {
+    "href": "/ru/zapis-k-nevrologu-bez-napravleniya-kishinev/",
+    "label": "Запись без направления",
+    "keywords": "zapis k nevrologu bez napravleniya semeynogo vracha poliklinika amt chekany kishinev"
+  },
+  {
+    "href": "/ru/chto-vzyat-na-priem-nevrologa-kishinev/",
+    "label": "Что взять на приём к неврологу",
+    "keywords": "chto vzyat na priem nevrologa podgotovka mrt kt analizy spisok lekarstv eeg"
+  },
+  {
+    "href": "/ru/gryzha-diska-operatsiya-ili-fizioterapiya-kishinev/",
+    "label": "Грыжа диска: операция или физио",
+    "keywords": "gryzha diska operatsiya ili fizioterapiya konservativnoe lechenie mrt neyrohirurg kishinev"
   }
 ];
 
