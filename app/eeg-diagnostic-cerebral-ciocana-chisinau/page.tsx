@@ -64,7 +64,7 @@ export default function EegDiagnosticCerebralCiocanaChisinauPage() {
         [
             "EHO-EG",
             "Deplasări structuri mediane / tensiune",
-            "Cefalee pediatrică / post-traumă",
+            "Cefalee / vertij post-traumă",
             "250 MDL"
         ],
         [
@@ -153,10 +153,6 @@ export default function EegDiagnosticCerebralCiocanaChisinauPage() {
     {
         "href": "/reoencefalografie-chisinau/",
         "label": "Reoencefalografie REG"
-    },
-    {
-        "href": "/neuropediatru-ciocana-chisinau/",
-        "label": "Neuropediatru Ciocana"
     }
 ]}
   />

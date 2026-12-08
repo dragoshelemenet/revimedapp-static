@@ -306,12 +306,12 @@ export function CatalogDetail({base, labels, item}: Props & {item: Item}) {
     <div className="rm-trust-banner-meta">
      <strong>Dr. Igor Revenco</strong> ·{" "}
      {lang === "ru"
-      ? "Высшая категория · Член EANS · 35+ лет опыта · Пн - Пт 09:00 - 15:00 · Чеканы"
+      ? "Невролог и нейрохирург · Член EANS · 35+ лет опыта · Пн - Пт 09:00 - 15:00 · Чеканы"
       : lang === "ua"
-        ? "Вища категорія · Член EANS · 35+ років досвіду · Пн - Пт 09:00 - 15:00 · Чокана"
+        ? "Невролог і нейрохірург · Член EANS · 35+ років досвіду · Пн - Пт 09:00 - 15:00 · Чокана"
         : lang === "en"
-          ? "Superior Category · EANS Member · 35+ Years Experience · Mon - Fri 09:00 - 15:00 · Ciocana"
-          : "Categorie superioară · Membru EANS · 35+ ani · Luni - Vineri 09:00 - 15:00 · Ciocana"}
+          ? "Neurologist & Neurosurgeon · EANS Member · 35+ Years Experience · Mon - Fri 09:00 - 15:00 · Ciocana"
+          : "Medic Neurolog & Neurochirurg · Membru EANS · 35+ ani · Luni - Vineri 09:00 - 15:00 · Ciocana"}
     </div>
     <div className="rm-trust-banner-actions">
      <a href="tel:022605060" className="btn btn-primary btn-sm">

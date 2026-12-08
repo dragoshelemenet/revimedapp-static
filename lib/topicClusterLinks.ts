@@ -14,11 +14,6 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "acupunctura reflexoterapie chisinau acupunctura-reflexoterapie-chisinau acupunctura-reflexoterapie-chisinau"
   },
   {
-    "href": "/adhd-hiperactivitate-copii-neuropediatru-chisinau/",
-    "label": "ADHD & Atenție Copii",
-    "keywords": "adhd hiperactivitate copii neuropediatru chisinau adhd-hiperactivitate-copii-neuropediatru-chisinau adhd-hiperactivitate-copii-neuropediatru-chisinau"
-  },
-  {
     "href": "/ameteli-vertij-chisinau/",
     "label": "Amețeli & Vertij Chișinău",
     "keywords": "ameteli vertij chisinau ameteli-vertij-chisinau ameteli-vertij-chisinau"
@@ -32,11 +27,6 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "href": "/atacuri-de-panica-anxietate-neurolog-chisinau/",
     "label": "Atacuri de Panică & Anxietate Chișinău",
     "keywords": "atacuri de panica anxietate neurolog chisinau atacuri-de-panica-anxietate-neurolog-chisinau atacuri-de-panica-anxietate-neurolog-chisinau"
-  },
-  {
-    "href": "/autism-tsa-copii-neuropediatru-chisinau/",
-    "label": "Neuropediatru Autism & TSA Copii Chișinău",
-    "keywords": "autism tsa copii neuropediatru chisinau autism-tsa-copii-neuropediatru-chisinau autism-tsa-copii-neuropediatru-chisinau"
   },
   {
     "href": "/boala-parkinson-tremor-memorie-chisinau/",
@@ -69,11 +59,6 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "contraindicatii fizioterapie siguranta chisinau contraindicatii-fizioterapie-siguranta-chisinau contraindicatii-fizioterapie-siguranta-chisinau"
   },
   {
-    "href": "/convulsii-febrile-copii-eeg-neuropediatru-chisinau/",
-    "label": "Convulsii Febrile Copii",
-    "keywords": "convulsii febrile copii eeg neuropediatru chisinau convulsii-febrile-copii-eeg-neuropediatru-chisinau convulsii-febrile-copii-eeg-neuropediatru-chisinau"
-  },
-  {
     "href": "/diagnostic-amp-chisinau/",
     "label": "Diagnostic AMP Chișinău",
     "keywords": "diagnostic amp chisinau diagnostic-amp-chisinau diagnostic-amp-chisinau"
@@ -87,11 +72,6 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "href": "/durere-umar-periartrita-plexita-chisinau/",
     "label": "Durere de Umăr & Periartrită Chișinău",
     "keywords": "durere umar periartrita plexita chisinau durere-umar-periartrita-plexita-chisinau durere-umar-periartrita-plexita-chisinau"
-  },
-  {
-    "href": "/dureri-de-cap-copii-neuropediatru-chisinau/",
-    "label": "Dureri de Cap la Copii Chișinău",
-    "keywords": "dureri de cap copii neuropediatru chisinau dureri-de-cap-copii-neuropediatru-chisinau dureri-de-cap-copii-neuropediatru-chisinau"
   },
   {
     "href": "/dureri-de-spate-sciatica-chisinau/",
@@ -114,11 +94,6 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "eeg chisinau eeg-chisinau eeg-chisinau"
   },
   {
-    "href": "/eeg-copii-chisinau/",
-    "label": "EEG Copii Chișinău",
-    "keywords": "eeg copii chisinau eeg-copii-chisinau eeg-copii-chisinau"
-  },
-  {
     "href": "/eho-encefalografie-chisinau/",
     "label": "EHO-Encefalografie (250 MDL)",
     "keywords": "eho encefalografie chisinau eho-encefalografie-chisinau eho-encefalografie-chisinau"
@@ -132,11 +107,6 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "href": "/electrospondilografie-chisinau/",
     "label": "Electrospondilografie Chișinău",
     "keywords": "electrospondilografie chisinau electrospondilografie-chisinau electrospondilografie-chisinau"
-  },
-  {
-    "href": "/enurezis-nocturn-copii-neuropediatru-chisinau/",
-    "label": "Enurezis Nocturn Copii",
-    "keywords": "enurezis nocturn copii neuropediatru chisinau enurezis-nocturn-copii-neuropediatru-chisinau enurezis-nocturn-copii-neuropediatru-chisinau"
   },
   {
     "href": "/epilepsie-convulsii-chisinau/",
@@ -187,11 +157,6 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "href": "/insomnie-tratament-chisinau/",
     "label": "Tratament insomnie Chișinău",
     "keywords": "insomnie tratament chisinau insomnie-tratament-chisinau insomnie-tratament-chisinau"
-  },
-  {
-    "href": "/intarziere-vorbire-copii-neuropediatru-chisinau/",
-    "label": "Întârziere de Vorbire Copii",
-    "keywords": "intarziere vorbire copii neuropediatru chisinau intarziere-vorbire-copii-neuropediatru-chisinau intarziere-vorbire-copii-neuropediatru-chisinau"
   },
   {
     "href": "/kinetoterapie-chisinau/",
@@ -349,11 +314,6 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "terapie ultrasunete epicondilita tendinita chisinau terapie-ultrasunete-epicondilita-tendinita-chisinau terapie-ultrasunete-epicondilita-tendinita-chisinau"
   },
   {
-    "href": "/ticuri-nervoase-balbaiala-copii-chisinau/",
-    "label": "Ticuri & Logonevroză Copii",
-    "keywords": "ticuri nervoase balbaiala copii chisinau ticuri-nervoase-balbaiala-copii-chisinau ticuri-nervoase-balbaiala-copii-chisinau"
-  },
-  {
     "href": "/tinitus-zgomote-urechi-spondiloza-cervicala-chisinau/",
     "label": "Tinitus & Spondiloză Cervicală",
     "keywords": "tinitus zgomote urechi spondiloza cervicala chisinau tinitus-zgomote-urechi-spondiloza-cervicala-chisinau tinitus-zgomote-urechi-spondiloza-cervicala-chisinau"
@@ -379,11 +339,6 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "tulburari de memorie dementa neurolog chisinau tulburari-de-memorie-dementa-neurolog-chisinau tulburari-de-memorie-dementa-neurolog-chisinau"
   },
   {
-    "href": "/tulburari-de-somn-copii-neuropediatru-chisinau/",
-    "label": "Tulburări de Somn la Copii Chișinău",
-    "keywords": "tulburari de somn copii neuropediatru chisinau tulburari-de-somn-copii-neuropediatru-chisinau tulburari-de-somn-copii-neuropediatru-chisinau"
-  },
-  {
     "href": "/tunel-carpian-amorteli-maini-chisinau/",
     "label": "Tunel Carpian & Amorțeli Mâini",
     "keywords": "tunel carpian amorteli maini chisinau tunel-carpian-amorteli-maini-chisinau tunel-carpian-amorteli-maini-chisinau"
@@ -397,11 +352,6 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
     "href": "/centru-medical-ciocana-chisinau/",
     "label": "Centru Medical Ciocana",
     "keywords": "centru medical ciocana chisinau clinica mircea cel batran fara bilet trimitere ecografie ecg neurolog fizioterapie"
-  },
-  {
-    "href": "/neuropediatru-ciocana-chisinau/",
-    "label": "Neuropediatru Ciocana",
-    "keywords": "neuropediatru ciocana chisinau neurolog copii intarziere vorbire eeg copii ticuri enurezis"
   },
   {
     "href": "/ecografie-ecg-diagnostic-ciocana-chisinau/",
@@ -512,11 +462,6 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "abuzusnaya golovnaya bol klasternaya nevrolog kishinev abuzusnaya-golovnaya-bol-klasternaya-nevrolog-kishinev abuzusnaya-golovnaya-bol-klasternaya-nevrolog-kishinev"
   },
   {
-    "href": "/ru/autizm-ras-u-detey-nevrolog-kishinev/",
-    "label": "Детский невролог при РАС (аутизме) в Кишинёве",
-    "keywords": "autizm ras u detey nevrolog kishinev autizm-ras-u-detey-nevrolog-kishinev autizm-ras-u-detey-nevrolog-kishinev"
-  },
-  {
     "href": "/ru/biomehanicheskaya-otsenka-ergonomika-ofis-kishinev/",
     "label": "Биомеханика и Эргономика",
     "keywords": "biomehanicheskaya otsenka ergonomika ofis kishinev biomehanicheskaya-otsenka-ergonomika-ofis-kishinev biomehanicheskaya-otsenka-ergonomika-ofis-kishinev"
@@ -542,11 +487,6 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "boli v spine ishias kishinev boli-v-spine-ishias-kishinev boli-v-spine-ishias-kishinev"
   },
   {
-    "href": "/ru/detskiy-nevrolog-kishinev/",
-    "label": "Детский невролог Кишинёв",
-    "keywords": "detskiy nevrolog kishinev detskiy-nevrolog-kishinev detskiy-nevrolog-kishinev"
-  },
-  {
     "href": "/ru/diabeticheskaya-neyropatiya-zhzhenie-stop-kishinev/",
     "label": "Диабетическая нейропатия Кишинёв",
     "keywords": "diabeticheskaya neyropatiya zhzhenie stop kishinev diabeticheskaya-neyropatiya-zhzhenie-stop-kishinev diabeticheskaya-neyropatiya-zhzhenie-stop-kishinev"
@@ -555,11 +495,6 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
     "href": "/ru/diagnostika-amp-kishinev/",
     "label": "Диагностика АМП Кишинёв",
     "keywords": "diagnostika amp kishinev diagnostika-amp-kishinev diagnostika-amp-kishinev"
-  },
-  {
-    "href": "/ru/eeg-detyam-kishinev/",
-    "label": "ЭЭГ детям Кишинёв",
-    "keywords": "eeg detyam kishinev eeg-detyam-kishinev eeg-detyam-kishinev"
   },
   {
     "href": "/ru/eeg-kishinev/",
@@ -587,11 +522,6 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "elektrospondilografiya kishinev elektrospondilografiya-kishinev elektrospondilografiya-kishinev"
   },
   {
-    "href": "/ru/enurez-u-detey-nevrolog-kishinev/",
-    "label": "Энурез у детей Кишинёв",
-    "keywords": "enurez u detey nevrolog kishinev enurez-u-detey-nevrolog-kishinev enurez-u-detey-nevrolog-kishinev"
-  },
-  {
     "href": "/ru/epilepsiya-kishinev/",
     "label": "Эпилепсия и ЭЭГ",
     "keywords": "epilepsiya kishinev epilepsiya-kishinev epilepsiya-kishinev"
@@ -600,11 +530,6 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
     "href": "/ru/essentsialnyy-tremor-drozh-v-rukah-nevrolog-kishinev/",
     "label": "Эссенциальный тремор и дрожь в руках Кишинёв",
     "keywords": "essentsialnyy tremor drozh v rukah nevrolog kishinev essentsialnyy-tremor-drozh-v-rukah-nevrolog-kishinev essentsialnyy-tremor-drozh-v-rukah-nevrolog-kishinev"
-  },
-  {
-    "href": "/ru/febrilnye-sudorogi-u-detey-eeg-kishinev/",
-    "label": "Фебрильные судороги у детей",
-    "keywords": "febrilnye sudorogi u detey eeg kishinev febrilnye-sudorogi-u-detey-eeg-kishinev febrilnye-sudorogi-u-detey-eeg-kishinev"
   },
   {
     "href": "/ru/fitoterapevt-kishinev/",
@@ -625,11 +550,6 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
     "href": "/ru/golovnaya-bol-napryazheniya-vs-migren-kishinev/",
     "label": "Головная боль vs. Мигрень",
     "keywords": "golovnaya bol napryazheniya vs migren kishinev golovnaya-bol-napryazheniya-vs-migren-kishinev golovnaya-bol-napryazheniya-vs-migren-kishinev"
-  },
-  {
-    "href": "/ru/golovnye-boli-u-detey-nevrolog-kishinev/",
-    "label": "Головные боли у детей Кишинёв",
-    "keywords": "golovnye boli u detey nevrolog kishinev golovnye-boli-u-detey-nevrolog-kishinev golovnye-boli-u-detey-nevrolog-kishinev"
   },
   {
     "href": "/ru/golovokruzhenie-kishinev/",
@@ -722,16 +642,6 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "narusheniya pamyati dementsiya nevrolog kishinev narusheniya-pamyati-dementsiya-nevrolog-kishinev narusheniya-pamyati-dementsiya-nevrolog-kishinev"
   },
   {
-    "href": "/ru/narusheniya-sna-u-detey-nevrolog-kishinev/",
-    "label": "Нарушения сна у детей Кишинёв",
-    "keywords": "narusheniya sna u detey nevrolog kishinev narusheniya-sna-u-detey-nevrolog-kishinev narusheniya-sna-u-detey-nevrolog-kishinev"
-  },
-  {
-    "href": "/ru/nervnye-tiki-zaikanie-detyam-kishinev/",
-    "label": "Тики и заикание у детей",
-    "keywords": "nervnye tiki zaikanie detyam kishinev nervnye-tiki-zaikanie-detyam-kishinev nervnye-tiki-zaikanie-detyam-kishinev"
-  },
-  {
     "href": "/ru/nevralgiya-neyropatiya-kishinev/",
     "label": "Невралгия и нейропатия",
     "keywords": "nevralgiya neyropatiya kishinev nevralgiya-neyropatiya-kishinev nevralgiya-neyropatiya-kishinev"
@@ -817,11 +727,6 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "reoentsefalografiya kishinev reoentsefalografiya-kishinev reoentsefalografiya-kishinev"
   },
   {
-    "href": "/ru/sdvg-giperaktivnost-u-detey-nevrolog-kishinev/",
-    "label": "СДВГ и внимание у детей",
-    "keywords": "sdvg giperaktivnost u detey nevrolog kishinev sdvg-giperaktivnost-u-detey-nevrolog-kishinev sdvg-giperaktivnost-u-detey-nevrolog-kishinev"
-  },
-  {
     "href": "/ru/shum-v-ushah-tinnitus-spondilez-kishinev/",
     "label": "Шум в ушах (Тиннитус) и Шея",
     "keywords": "shum v ushah tinnitus spondilez kishinev shum-v-ushah-tinnitus-spondilez-kishinev shum-v-ushah-tinnitus-spondilez-kishinev"
@@ -897,19 +802,9 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
     "keywords": "vsd distoniya kishinev vsd-distoniya-kishinev vsd-distoniya-kishinev"
   },
   {
-    "href": "/ru/zaderzhka-rechi-u-rebenka-nevrolog-kishinev/",
-    "label": "Задержка речи у ребёнка",
-    "keywords": "zaderzhka rechi u rebenka nevrolog kishinev zaderzhka-rechi-u-rebenka-nevrolog-kishinev zaderzhka-rechi-u-rebenka-nevrolog-kishinev"
-  },
-  {
     "href": "/ru/meditsinskiy-tsentr-chekany-kishinev/",
     "label": "Медцентр Чеканы Кишинёв",
     "keywords": "meditsinskiy tsentr medtsentr chekany kishinev mircha chel betryn bez napravleniya nevrolog uzi ekg fizioterapiya"
-  },
-  {
-    "href": "/ru/detskiy-nevrolog-chekany-kishinev/",
-    "label": "Детский невролог Чеканы",
-    "keywords": "detskiy nevrolog chekany kishinev rebenok zaderzhka rechi tiki enurez eeg detyam"
   },
   {
     "href": "/ru/uzi-ekg-diagnostika-chekany-kishinev/",

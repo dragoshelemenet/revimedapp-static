@@ -20,8 +20,8 @@ export default function TensiuneIntracranianaSimptomeNeurologChisinauPage() {
    crumbLabel="Tensiune Intracraniană"
    h1="Tensiune Intracraniană (Adulți și Copii) în Chișinău — Simptome Reale și Evaluare Corectă"
    lead="Când durerea de cap matinală sugerează presiune intracraniană reală și când este vorba de migrenă, cefalee de tensiune sau drenaj venos deficitar — ghid de la neurologul-neurochirurg Dr. Igor Revenco."
-   directAnswer="Hipertensiunea intracraniană adevărată este o stare medicală serioasă care se manifestă tipic prin cefalee apăsătoare matinală (agravată la tuse/aplecare), greață fără ușurare și tulburări vizuale (vedere dublă sau încețoșată), și NU trebuie confundată cu orice durere de cap obișnuită. La Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), consultația primară cu Dr. Igor Revenco (neurolog, neuropediatru și doctor în neurochirurgie, membru EANS, 35+ ani experiență) costă 500 MDL (repetată 400 MDL), EHO-Encefalografia (M-eco) 250 MDL, iar Reoencefalografia REG 500 MDL (tarife orientative). În semne acute severe apelați 112. Programări: 022 60 50 60."
-   introParagraph="În Republica Moldova, diagnosticul informal de „tensiune intracraniană” este uneori presupus prea ușor la orice cefalee, oboseală ori plâns al copilului — dar, pe de altă parte, o hipertensiune intracraniană adevărată nu trebuie niciodată ignorată. Evaluarea de către un medic care este simultan neurolog, neuropediatru și doctor în neurochirurgie oferă diferențierea precisă între o urgență neurochirurgicală (RMN/CT + fund de ochi) și tulburările funcționale vasculare sau tensionale."
+   directAnswer="Hipertensiunea intracraniană adevărată este o stare medicală serioasă care se manifestă tipic prin cefalee apăsătoare matinală (agravată la tuse/aplecare), greață fără ușurare și tulburări vizuale (vedere dublă sau încețoșată), și NU trebuie confundată cu orice durere de cap obișnuită. La Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), consultația primară cu Dr. Igor Revenco (medic neurolog și doctor în neurochirurgie, membru EANS, 35+ ani experiență) costă 500 MDL (repetată 400 MDL), EHO-Encefalografia (M-eco) 250 MDL, iar Reoencefalografia REG 500 MDL (tarife orientative). În semne acute severe apelați 112. Programări: 022 60 50 60."
+   introParagraph="În Republica Moldova, diagnosticul informal de „tensiune intracraniană” este uneori presupus prea ușor la orice cefalee sau oboseală cronică — dar, pe de altă parte, o hipertensiune intracraniană adevărată nu trebuie niciodată ignorată. Evaluarea de către un medic care este simultan neurolog și doctor în neurochirurgie oferă diferențierea precisă între o urgență neurochirurgicală (RMN/CT + fund de ochi) și tulburările funcționale vasculare sau tensionale."
    symptomsHeading="Simptome care necesită diferențiere medicală atentă"
    symptoms={[
     "La adulți: durere de cap cu senzație de presiune intensă, mai accentuată dimineața sau la trezire, agravată de tuse, strănut ori aplecare;",
@@ -72,9 +72,9 @@ export default function TensiuneIntracranianaSimptomeNeurologChisinauPage() {
         ],
         [
             "Suspiciune la sugari / copii mici",
-            "Fontanelă bombată în liniște, perimetru cranian crescut rapid, vărsături în jet, apatie",
-            "Neurosonografie transfontanelară + consult neuropediatru/neurochirurg",
-            "Evaluare pediatrică/neurochirurgicală urgentă — nu așteptați!"
+            "Edem papilar, vedere dublă bruscă, vărsături în jet, confuzie progresivă",
+            "Consult oftalmologic + consult neurolog/neurochirurg + RMN/CT urgent",
+            "Evaluare neurochirurgicală urgentă — apelați 112!"
         ],
         [
             "Migrenă / Cefalee tensională / Drenaj venos cervical",
@@ -115,11 +115,11 @@ export default function TensiuneIntracranianaSimptomeNeurologChisinauPage() {
     },
     {
         "q": "De ce este important consultul unui medic cu dublă specializare neurolog + neurochirurg?",
-        "a": "Dr. Igor Revenco (neurolog, neuropediatru și doctor în neurochirurgie, membru EANS) poate evalua atât cauzele neurologice benigne (migrenă, tulburări de drenaj venos), cât și indicațiile neurochirurgicale care necesită RMN/CT de urgență."
+        "a": "Dr. Igor Revenco (medic neurolog și doctor în neurochirurgie, membru EANS) poate evalua atât cauzele neurologice benigne (migrenă, tulburări de drenaj venos), cât și indicațiile neurochirurgicale care necesită RMN/CT de urgență."
     },
     {
-        "q": "Orice durere de cap la copii înseamnă tensiune intracraniană?",
-        "a": "Nu — la școlari, cele mai frecvente cauze sunt oboseala vizuală/ecranele, lipsa somnului, stresul școlar, deshidratarea sau sinuzita. Consultul neuropediatric (500 MDL) clarifică exact cauza fără alarme inutile."
+        "q": "Orice durere de cap matinală înseamnă tensiune intracraniană?",
+        "a": "Nu — cel mai frecvent, durerile matinale sunt legate de migrenă, cefalee de tensiune, tulburări de somn, hipertensiune arterială sau sinuzită. Consultul neurologic (500 MDL) clarifică exact cauza fără alarme inutile."
     }
 ]}
    relatedLinks={[

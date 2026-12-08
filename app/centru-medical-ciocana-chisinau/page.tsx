@@ -9,7 +9,7 @@ export const metadata = makeMetadata({
   localized: false,
   alternatesLanguages: {"ro":"/centru-medical-ciocana-chisinau/","ru":"/ru/meditsinskiy-tsentr-chekany-kishinev/","x-default":"/centru-medical-ciocana-chisinau/"},
   title: "Centru Medical Ciocana, Chișinău: Programare",
-  description: "Centru medical în Ciocana, Chișinău (Str. Mircea cel Bătrân 13/2): neurolog, neurochirurg, neuropediatru (500 MDL), EEG și 25 aparate fizioterapie (100 MDL). 022 60 50 60."
+  description: "Centru medical în Ciocana, Chișinău (Str. Mircea cel Bătrân 13/2): neurolog, neurochirurg (500 MDL), EEG și 25 aparate fizioterapie (100 MDL). 022 60 50 60."
 });
 
 const props: LocalLandingProps = {
@@ -17,14 +17,13 @@ const props: LocalLandingProps = {
   "path": "/centru-medical-ciocana-chisinau",
   "crumbLabel": "Centru Medical Ciocana",
   "h1": "Centru Medical în Ciocana, Chișinău: Neurologie, Neurochirurgie, Fizioterapie",
-  "lead": "Centrul Medical Revimed PLUS+ este o clinică privată de ambulatoriu în sectorul Ciocana, pe Str. Mircea cel Bătrân 13/2 (MD-2044), cu programare directă fără bilet de trimitere pentru neurologie, neurochirurgie, neuropediatrie, diagnostic funcțional și 25 de aparate de fizioterapie.",
-  "directAnswer": "Revimed PLUS+ este un centru medical privat din sectorul Ciocana, Chișinău (Str. Mircea cel Bătrân 13/2, MD-2044). Consultația primară la neurolog, neurochirurg sau neuropediatru costă 500 MDL (repetată 400 MDL), EEG 19 canale 1600 MDL, REG Rheotest 500 MDL, EHO-EG 250 MDL, AMP 1000 MDL, iar o ședință de fizioterapie costă 100 MDL / 30 min (kinetoterapie 250 MDL, masaj 200 MDL). Program: Luni - Vineri 09:00 - 15:00. Programări fără bilet de trimitere: 022 60 50 60 sau +373 79 422 908. Clinica nu oferă servicii de urgență (apelați 112).",
+  "lead": "Centrul Medical Revimed PLUS+ este o clinică privată de ambulatoriu în sectorul Ciocana, pe Str. Mircea cel Bătrân 13/2 (MD-2044), cu programare directă fără bilet de trimitere pentru neurologie, neurochirurgie, diagnostic funcțional și 25 de aparate de fizioterapie.",
+  "directAnswer": "Revimed PLUS+ este un centru medical privat din sectorul Ciocana, Chișinău (Str. Mircea cel Bătrân 13/2, MD-2044). Consultația primară la neurolog sau neurochirurg costă 500 MDL (repetată 400 MDL), EEG 19 canale 1600 MDL, REG Rheotest 500 MDL, EHO-EG 250 MDL, AMP 1000 MDL, iar o ședință de fizioterapie costă 100 MDL / 30 min (kinetoterapie 250 MDL, masaj 200 MDL). Program: Luni - Vineri 09:00 - 15:00. Programări fără bilet de trimitere: 022 60 50 60 sau +373 79 422 908. Clinica nu oferă servicii de urgență (apelați 112).",
   "introParagraph": "Cine caută un centru medical în Ciocana întreabă de obicei trei lucruri: ce specialiști sunt aici, cât costă și cum ajunge. Pagina răspunde la toate trei într-un singur loc, cu prețuri în MDL, adresă exactă, transport public și lista investigațiilor făcute pe loc, fără drum prin tot orașul.",
   "symptomsHeading": "Ce poți rezolva într-un singur centru medical din Ciocana",
   "symptoms": [
     "Consultație la medic neurolog pentru dureri de cap, amețeli, amorțeli, insomnie, dureri de spate cu iradiere",
     "Consultație la neurochirurg: analiza imaginilor RMN/CT, hernie de disc, stenoză, a doua opinie",
-    "Consultație la neuropediatru pentru copii: somn, vorbire, ticuri, atenție, cefalee",
     "Investigații funcționale pe loc: EEG 19 canale, cartografiere cerebrală 3D, REG Rheotest, EHO-EG, analizator AMP",
     "Fizioterapie și recuperare cu 25 de aparate: Amplipuls, electroforeză, Electrosomn, Transair, magnetoterapie, laser",
     "Masaj terapeutic (200 MDL / 60 min) și kinetoterapie (250 MDL) după indicația medicului"
@@ -59,7 +58,7 @@ const props: LocalLandingProps = {
   "faqs": [
     {
       "q": "Unde găsesc un centru medical privat de neurologie și fizioterapie în Ciocana?",
-      "a": "Centrul Medical Revimed PLUS+ se află în sectorul Ciocana, exact pe Str. Mircea cel Bătrân 13/2, MD-2044, și oferă consultații de neurologie, neurochirurgie și neuropediatrie, plus diagnostic funcțional și 25 aparate de fizioterapie în aceeași clădire."
+      "a": "Centrul Medical Revimed PLUS+ se află în sectorul Ciocana, exact pe Str. Mircea cel Bătrân 13/2, MD-2044, și oferă consultații de neurologie și neurochirurgie, plus diagnostic funcțional și 25 aparate de fizioterapie în aceeași clădire."
     },
     {
       "q": "Cât costă o consultație la neurolog în Ciocana?",
@@ -82,8 +81,8 @@ const props: LocalLandingProps = {
       "a": "Da. În clinică se fac EEG 19 canale (1600 MDL), cartografiere cerebrală 3D (600 MDL), REG Rheotest (500 MDL), EHO-EG (250 MDL), ESG (500 MDL) și analiza neinvazivă AMP 117 indici (1000 MDL)."
     },
     {
-      "q": "Se tratează și copii?",
-      "a": "Da. Dr. Igor Revenco consultă copii și adolescenți (neuropediatrie): somn, vorbire, ticuri, atenție, cefalee. Consultația primară costă 500 MDL."
+      "q": "Ce afecțiuni neurologice sunt evaluate în clinică?",
+      "a": "Dr. Igor Revenco evaluează dureri de cap și migrene, amețeli, dureri de spate și hernie de disc (analiză RMN/CT), nevralgii, tulburări de somn și recuperare neurologică. Consultația primară costă 500 MDL."
     },
     {
       "q": "Cât costă fizioterapia și kinetoterapia în Ciocana?",
@@ -95,7 +94,7 @@ const props: LocalLandingProps = {
     },
     {
       "q": "Cine este medicul care consultă?",
-      "a": "Dr. Igor Revenco, medic neurolog, neurochirurg și neuropediatru de categorie superioară, doctor în neurochirurgie (USMF), membru EANS, cu peste 35 de ani de experiență clinică."
+      "a": "Dr. Igor Revenco, medic neurolog și neurochirurg consultant, doctor în neurochirurgie (USMF), membru EANS, cu peste 35 de ani de experiență clinică."
     }
   ],
   "relatedLinks": [
@@ -114,10 +113,6 @@ const props: LocalLandingProps = {
     {
       "href": "/neurochirurg-ciocana-chisinau/",
       "label": "Neurochirurg Ciocana"
-    },
-    {
-      "href": "/neuropediatru-ciocana-chisinau/",
-      "label": "Neuropediatru Ciocana"
     },
     {
       "href": "/eeg-ciocana-chisinau/",

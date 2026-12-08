@@ -19,7 +19,7 @@ export default function RuEpilepsiyaKishinevPage() {
    path="/ru/epilepsiya-kishinev"
    crumbLabel="Эпилепсия и ЭЭГ"
    h1="Диагностика эпилепсии, судорог и обмороков в Кишинёве (ЭЭГ + Невролог)"
-   lead="Приём взрослого и детского невролога д-ра Игоря Ревенко (35+ лет опыта) и электроэнцефалография (ЭЭГ) на месте в клинике Revimed PLUS+."
+   lead="Приём невролога и нейрохирурга д-ра Игоря Ревенко (35+ лет опыта) и электроэнцефалография (ЭЭГ) на месте в клинике Revimed PLUS+."
    directAnswer="В медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2) консультация невролога при эпилепсии, судорогах и обмороках (д-р Игорь Ревенко, 35+ лет) стоит 500 MDL, ЭЭГ на месте — 1600 MDL. Запись: 022 60 50 60."
    introParagraph="Точное разграничение обмороков, сосудистых состояний и эпилептических приступов требует опытного невролога и качественной ЭЭГ."
    symptomsHeading="Когда необходимы ЭЭГ и осмотр невролога"
@@ -65,7 +65,6 @@ export default function RuEpilepsiyaKishinevPage() {
     }
 ]}
    relatedLinks={[
-    { href: "/ru/febrilnye-sudorogi-u-detey-eeg-kishinev/", label: "Фебрильные судороги у детей" },
     {
         "href": "/ru/eeg-kishinev/",
         "label": "ЭЭГ Кишинёв (1600 MDL)"
@@ -73,10 +72,6 @@ export default function RuEpilepsiyaKishinevPage() {
     {
         "href": "/ru/nevrolog-kishinev/",
         "label": "Невролог Кишинёв"
-    },
-    {
-        "href": "/ru/detskiy-nevrolog-kishinev/",
-        "label": "Детский невролог"
     },
     {
         "href": "/ru/preturi/",

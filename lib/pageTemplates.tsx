@@ -186,11 +186,11 @@ const homeFaqCopy: Record<Lang, { heading: string; items: { q: string; a: string
    },
    {
     q: "Cine efectuează consultațiile neurologice și neurochirurgicale?",
-    a: "Consultațiile sunt conduse de Dr. Igor Revenco: medic neurolog, neurochirurg și neuropediatru de categorie superioară, doctor în neurochirurgie (USMF) și membru EANS, cu peste 35 de ani de experiență."
+    a: "Consultațiile sunt conduse de Dr. Igor Revenco: medic neurolog și neurochirurg consultant, doctor în neurochirurgie (USMF) și membru EANS, cu peste 35 de ani de experiență."
    },
    {
     q: "Cât costă consultația și fizioterapia la centrul medical din Ciocana?",
-    a: "Consultația primară la neurolog, neurochirurg sau neuropediatru costă 500 MDL (control repetat: 400 MDL). Ședințele pe cele 25 aparate de fizioterapie costă 100 MDL / 30 min (curs 5 ședințe: 500 MDL), masajul terapeutic 200 MDL / 60 min și kinetoterapia 250 MDL."
+    a: "Consultația primară la neurolog sau neurochirurg costă 500 MDL (control repetat: 400 MDL). Ședințele pe cele 25 aparate de fizioterapie costă 100 MDL / 30 min (curs 5 ședințe: 500 MDL), masajul terapeutic 200 MDL / 60 min și kinetoterapia 250 MDL."
    },
    {
     q: "Se fac proceduri de fizioterapie, EEG și recuperare medicală în aceeași clinică?",
@@ -199,10 +199,6 @@ const homeFaqCopy: Record<Lang, { heading: string; items: { q: string; a: string
    {
     q: "Am nevoie de bilet de trimitere și cum ajung pe Str. Mircea cel Bătrân 13/2?",
     a: "Nu este necesar bilet de trimitere CNAM. Ajungeți direct pe bd. Mircea cel Bătrân 13/2 cu troleibuzele 12, 13, 23, 24, 26, autobuzele 5 și 23 și microbuzele 113 și 191 din Ciocana, Rîșcani, Poșta Veche și suburbiile apropiate."
-   },
-   {
-    q: "Oferiți consultații și pentru copii (neuropediatrie)?",
-    a: "Da, oferim consultații de neurologie pediatrică pentru copii și adolescenți, inclusiv EEG neinvaziv pentru copii, cu abordare blândă și individualizată."
    }
   ]
  },
@@ -215,15 +211,11 @@ const homeFaqCopy: Record<Lang, { heading: string; items: { q: string; a: string
    },
    {
     q: "Who leads the consultations?",
-    a: "Dr. Igor Revenco — Senior Neurologist, Neurosurgeon, and Pediatric Neurologist (PhD in Neurosurgery, EANS member) with 35+ years of clinical experience."
+    a: "Dr. Igor Revenco — Neurologist and Consultant Neurosurgeon (PhD in Neurosurgery, EANS member) with 35+ years of clinical experience."
    },
    {
     q: "Are physiotherapy and functional diagnostics available on-site?",
     a: "Yes. Revimed PLUS+ is equipped with 25 medical devices including Electrosleep, Transair TES, Bi-LENAR, Amplipuls SMT, Electrophoresis, MDM, Sollux, RHEOTEST, and AMP."
-   },
-   {
-    q: "Do you see pediatric neurology patients?",
-    a: "Yes, we provide pediatric neurology consultations for children and adolescents with individualized care."
    }
   ]
  },
@@ -236,11 +228,11 @@ const homeFaqCopy: Record<Lang, { heading: string; items: { q: string; a: string
    },
    {
     q: "Кто проводит консультации в клинике?",
-    a: "Приём ведёт д-р Игорь Ревенко: невролог, нейрохирург и детский невролог высшей категории, доктор нейрохирургии (USMF), член EANS, с опытом более 35 лет."
+    a: "Приём ведёт д-р Игорь Ревенко: врач-невролог и нейрохирург-консультант, доктор нейрохирургии (USMF), член EANS, с опытом более 35 лет."
    },
    {
     q: "Сколько стоят приём врача и физиотерапия в медцентре на Чеканах?",
-    a: "Первичный приём невролога, нейрохирурга или детского невролога стоит 500 MDL (повторный: 400 MDL). Сеансы на 25 физиотерапевтических аппаратах стоят 100 MDL / 30 мин (курс 5 сеансов: 500 MDL), лечебный массаж 200 MDL / 60 мин, кинезиотерапия 250 MDL."
+    a: "Первичный приём невролога или нейрохирурга стоит 500 MDL (повторный: 400 MDL). Сеансы на 25 физиотерапевтических аппаратах стоят 100 MDL / 30 мин (курс 5 сеансов: 500 MDL), лечебный массаж 200 MDL / 60 мин, кинезиотерапия 250 MDL."
    },
    {
     q: "Доступны ли физиотерапия, ЭЭГ и диагностика в одном здании?",
@@ -249,10 +241,6 @@ const homeFaqCopy: Record<Lang, { heading: string; items: { q: string; a: string
    {
     q: "Нужно ли направление и как доехать на ул. Мирча чел Бэтрын 13/2?",
     a: "Направление семейного врача не требуется. Удобный транспорт по бул. Мирча чел Бэтрын: троллейбусы 12, 13, 23, 24, 26, автобусы 5 и 23, маршрутки 113 и 191 с Чекан, Рышкановки, Старой Почты и пригородов."
-   },
-   {
-    q: "Принимаете ли вы детей (детский невролог)?",
-    a: "Да, проводится приём по детской неврологии и детская ЭЭГ с бережным и индивидуальным подходом."
    }
   ]
  },
@@ -265,15 +253,11 @@ const homeFaqCopy: Record<Lang, { heading: string; items: { q: string; a: string
    },
    {
     q: "Хто проводить консультації?",
-    a: "Д-р Ігор Ревенко — невролог, нейрохірург і дитячий невролог вищої категорії, член EANS, досвід понад 35 років."
+    a: "Д-р Ігор Ревенко — лікар-невролог і нейрохірург-консультант, доктор нейрохірургії, член EANS, досвід понад 35 років."
    },
    {
     q: "Чи доступні фізіотерапія та діагностика в клініці?",
     a: "Так, у клініці працюють 25 медичних апаратів: Електросон, Трансаір, Бі-ЛЕНАР, Ампліпульс СМТ, Електрофорез, МДМ, Соллюкс, RHEOTEST та АМП."
-   },
-   {
-    q: "Чи приймаєте дітей (дитячий невролог)?",
-    a: "Так, надаються консультації з дитячої неврології з індивідуальним підходом."
    }
   ]
  }
@@ -348,12 +332,12 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
       </div>
       <p style={{ margin: 0 }}>
        {lang === "en"
-        ? "Revimed PLUS+ Medical Center (Str. Mircea cel Bătrân 13/2, Ciocana, Chișinău, Moldova) specializes in adult and pediatric neurology, neurosurgery, functional neurodiagnostics (19-channel EEG 1600 MDL, 3D Brain Mapping 600 MDL, REG RHEOTEST 500 MDL, EHO-EG 250 MDL, AMP 117 analyzer 1000 MDL), and apparatus physiotherapy (25 medical devices, 100 MDL / 30 min). Led by Dr. Igor Revenco (PhD in Neurosurgery USMF, EANS member, 35+ years experience). Primary consultation: 500 MDL (follow-up: 400 MDL). Hours: Mon - Fri 09:00 - 15:00. Appointments: 022 60 50 60."
+        ? "Revimed PLUS+ Medical Center (Str. Mircea cel Bătrân 13/2, Ciocana, Chișinău, Moldova) specializes in clinical neurology, neurosurgery, functional neurodiagnostics (19-channel EEG 1600 MDL, 3D Brain Mapping 600 MDL, REG RHEOTEST 500 MDL, EHO-EG 250 MDL, AMP 117 analyzer 1000 MDL), and apparatus physiotherapy (25 medical devices, 100 MDL / 30 min). Led by Dr. Igor Revenco (PhD in Neurosurgery USMF, EANS member, 35+ years experience). Primary consultation: 500 MDL (follow-up: 400 MDL). Hours: Mon - Fri 09:00 - 15:00. Appointments: 022 60 50 60."
         : lang === "ru"
-          ? "Медицинский центр Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2): профильная клиника неврологии для взрослых и детей, нейрохирургии, функциональной диагностики (ЭЭГ 19 каналов 1600 MDL, 3D-картирование мозга 600 MDL, РЭГ RHEOTEST 500 MDL, ЭХО-ЭГ 250 MDL, анализатор АМП 1000 MDL) и аппаратной физиотерапии (25 медицинских аппаратов, 100 MDL / 30 мин). Руководитель: д-р Игорь Ревенко (доктор нейрохирургии USMF, член EANS, 35+ лет стажа). Первичная консультация: 500 MDL (повторная: 400 MDL). График: Пн - Пт 09:00 - 15:00. Запись: 022 60 50 60."
+          ? "Медицинский центр Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2): профильная клиника неврологии, нейрохирургии, функциональной диагностики (ЭЭГ 19 каналов 1600 MDL, 3D-картирование мозга 600 MDL, РЭГ RHEOTEST 500 MDL, ЭХО-ЭГ 250 MDL, анализатор АМП 1000 MDL) и аппаратной физиотерапии (25 медицинских аппаратов, 100 MDL / 30 мин). Руководитель: д-р Игорь Ревенко (доктор нейрохирургии USMF, член EANS, 35+ лет стажа). Первичная консультация: 500 MDL (повторная: 400 MDL). График: Пн - Пт 09:00 - 15:00. Запись: 022 60 50 60."
           : lang === "ua"
-            ? "Медичний центр Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2): профільна клініка неврології для дорослих і дітей, нейрохірургії, функціональної діагностики (ЕЕГ 19 каналів 1600 MDL, 3D-картування мозку 600 MDL, РЕГ RHEOTEST 500 MDL, ЕХО-ЕГ 250 MDL, аналізатор АМП 1000 MDL) та апаратної фізіотерапії (25 апаратів, 100 MDL / 30 хв). Керівник: д-р Ігор Ревенко (доктор нейрохірургії USMF, член EANS, 35+ років стажу). Первинна консультація: 500 MDL (повторна: 400 MDL). Графік: Пн - Пт 09:00 - 15:00. Запис: 022 60 50 60."
-            : "Centrul Medical Revimed PLUS+ (Chișinău, sectorul Ciocana, Str. Mircea cel Bătrân 13/2) este o clinică specializată în neurologie adulți și copii (neuropediatrie), neurochirurgie, diagnostic funcțional (EEG 19 canale 1600 MDL, Cartografiere 3D 600 MDL, REG RHEOTEST 500 MDL, EHO-EG 250 MDL, analizator AMP 1000 MDL) și fizioterapie cu aparataj (25 de aparate medicale, 100 MDL / 30 min). Condus de Dr. Igor Revenco (doctor în neurochirurgie USMF, membru EANS, 35+ ani experiență). Consultație primară: 500 MDL (repetată: 400 MDL). Program: Luni - Vineri 09:00 - 15:00. Programări: 022 60 50 60."}
+            ? "Медичний центр Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2): профільна клініка неврології, нейрохірургії, функціональної діагностики (ЕЕГ 19 каналів 1600 MDL, 3D-картування мозку 600 MDL, РЕГ RHEOTEST 500 MDL, ЕХО-ЕГ 250 MDL, аналізатор АМП 1000 MDL) та апаратної фізіотерапії (25 апаратів, 100 MDL / 30 хв). Керівник: д-р Ігор Ревенко (доктор нейрохірургії USMF, член EANS, 35+ років стажу). Первинна консультація: 500 MDL (повторна: 400 MDL). Графік: Пн - Пт 09:00 - 15:00. Запис: 022 60 50 60."
+            : "Centrul Medical Revimed PLUS+ (Chișinău, sectorul Ciocana, Str. Mircea cel Bătrân 13/2) este o clinică specializată în neurologie, neurochirurgie, diagnostic funcțional (EEG 19 canale 1600 MDL, Cartografiere 3D 600 MDL, REG RHEOTEST 500 MDL, EHO-EG 250 MDL, analizator AMP 1000 MDL) și fizioterapie cu aparataj (25 de aparate medicale, 100 MDL / 30 min). Condus de Dr. Igor Revenco (doctor în neurochirurgie USMF, membru EANS, 35+ ani experiență). Consultație primară: 500 MDL (repetată: 400 MDL). Program: Luni - Vineri 09:00 - 15:00. Programări: 022 60 50 60."}
       </p>
      </aside>
     </div>
@@ -463,7 +447,7 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
              "links": [
                { "href": "/ru/meditsinskiy-tsentr-chekany-kishinev/", "label": "Медцентр Чеканы (без направления)" },
                { "href": "/ru/nevrolog-chekany-kishinev/", "label": "Невролог Чеканы (500 MDL)" },
-               { "href": "/ru/detskiy-nevrolog-chekany-kishinev/", "label": "Детский невролог Чеканы (500 MDL)" },
+               { "href": "/ru/neyrohirurg-chekany-kishinev/", "label": "Нейрохирург Чеканы (500 MDL)" },
                { "href": "/ru/uzi-ekg-diagnostika-chekany-kishinev/", "label": "УЗИ (250 MDL) и ЭКГ (200 MDL) Чеканы" },
                { "href": "/ru/eeg-diagnostika-mozga-chekany-kishinev/", "label": "ЭЭГ, 3D и РЭГ мозга Чеканы" },
                { "href": "/ru/neyrohirurg-gryzha-boli-spine-chekany-kishinev/", "label": "Нейрохирург и грыжа диска Чеканы" },
@@ -502,10 +486,6 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
                {
                  "href": "/ru/neyrohirurg-kishinev/",
                  "label": "Нейрохирург Кишинёв (500 MDL)"
-               },
-               {
-                 "href": "/ru/detskiy-nevrolog-kishinev/",
-                 "label": "Детский невролог (500 MDL)"
                },
                {
                  "href": "/ru/igloukalyvanie-kishinev/",
@@ -782,44 +762,8 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
              ]
            },
            {
-             "heading": "Детская неврология, ЭЭГ и память",
+             "heading": "Эпилепсия, ЭЭГ, память и диагностика",
              "links": [
-               {
-                 "href": "/ru/eeg-detyam-kishinev/",
-                 "label": "ЭЭГ детям (1600 MDL)"
-               },
-               {
-                 "href": "/ru/zaderzhka-rechi-u-rebenka-nevrolog-kishinev/",
-                 "label": "Задержка речи у ребёнка (ЗРР)"
-               },
-               {
-                 "href": "/ru/autizm-ras-u-detey-nevrolog-kishinev/",
-                 "label": "Аутизм (РАС) и ЗПРР — Невролог"
-               },
-               {
-                 "href": "/ru/golovnye-boli-u-detey-nevrolog-kishinev/",
-                 "label": "Головные боли у детей"
-               },
-               {
-                 "href": "/ru/narusheniya-sna-u-detey-nevrolog-kishinev/",
-                 "label": "Нарушения сна и ночные страхи у детей"
-               },
-               {
-                 "href": "/ru/sdvg-giperaktivnost-u-detey-nevrolog-kishinev/",
-                 "label": "СДВГ и гиперактивность у детей"
-               },
-               {
-                 "href": "/ru/nervnye-tiki-zaikanie-detyam-kishinev/",
-                 "label": "Тики и заикание у детей"
-               },
-               {
-                 "href": "/ru/enurez-u-detey-nevrolog-kishinev/",
-                 "label": "Ночной энурез у детей"
-               },
-               {
-                 "href": "/ru/febrilnye-sudorogi-u-detey-eeg-kishinev/",
-                 "label": "Фебрильные судороги и ЭЭГ"
-               },
                {
                  "href": "/ru/epilepsiya-kishinev/",
                  "label": "Эпилепсия и ЭЭГ"
@@ -857,7 +801,7 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
              "links": [
                { "href": "/centru-medical-ciocana-chisinau/", "label": "Centru Medical Ciocana (fără trimitere)" },
                { "href": "/neurolog-ciocana-chisinau/", "label": "Neurolog Ciocana (500 MDL)" },
-               { "href": "/neuropediatru-ciocana-chisinau/", "label": "Neuropediatru Ciocana (500 MDL)" },
+               { "href": "/neurochirurg-ciocana-chisinau/", "label": "Neurochirurg Ciocana (500 MDL)" },
                { "href": "/ecografie-ecg-diagnostic-ciocana-chisinau/", "label": "Ecografie (250 MDL) & ECG (200 MDL)" },
                { "href": "/eeg-diagnostic-cerebral-ciocana-chisinau/", "label": "EEG, 3D & REG Cerebral Ciocana" },
                { "href": "/neurochirurg-hernie-dureri-spate-ciocana-chisinau/", "label": "Neurochirurg & Dureri Spate Ciocana" },
@@ -896,10 +840,6 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
                {
                  "href": "/neurochirurg-chisinau/",
                  "label": "Neurochirurg Chișinău (500 MDL)"
-               },
-               {
-                 "href": "/neuropediatru-chisinau/",
-                 "label": "Neuropediatru Chișinău (500 MDL)"
                },
                {
                  "href": "/acupunctura-reflexoterapie-chisinau/",
@@ -1180,44 +1120,8 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
              ]
            },
            {
-             "heading": "Neuropediatrie, EEG & Memorie",
+             "heading": "Epilepsie, EEG, Memorie & Diagnostic",
              "links": [
-               {
-                 "href": "/eeg-copii-chisinau/",
-                 "label": "EEG Copii (1600 MDL)"
-               },
-               {
-                 "href": "/intarziere-vorbire-copii-neuropediatru-chisinau/",
-                 "label": "Întârziere de Vorbire la Copii"
-               },
-               {
-                 "href": "/autism-tsa-copii-neuropediatru-chisinau/",
-                 "label": "Autism (TSA) — Evaluare Neuropediatrică"
-               },
-               {
-                 "href": "/dureri-de-cap-copii-neuropediatru-chisinau/",
-                 "label": "Dureri de Cap la Copii"
-               },
-               {
-                 "href": "/tulburari-de-somn-copii-neuropediatru-chisinau/",
-                 "label": "Tulburări de Somn & Pavor Nocturn Copii"
-               },
-               {
-                 "href": "/adhd-hiperactivitate-copii-neuropediatru-chisinau/",
-                 "label": "ADHD & Hiperactivitate Copii"
-               },
-               {
-                 "href": "/ticuri-nervoase-balbaiala-copii-chisinau/",
-                 "label": "Ticuri & Logonevroză Copii"
-               },
-               {
-                 "href": "/enurezis-nocturn-copii-neuropediatru-chisinau/",
-                 "label": "Enurezis Nocturn la Copii"
-               },
-               {
-                 "href": "/convulsii-febrile-copii-eeg-neuropediatru-chisinau/",
-                 "label": "Convulsii Febrile la Copii & EEG"
-               },
                {
                  "href": "/epilepsie-convulsii-chisinau/",
                  "label": "Epilepsie & EEG"
@@ -1332,12 +1236,12 @@ export function AboutTemplate({ lang }: { lang: Lang }) {
       </div>
       <p style={{ margin: 0 }}>
        {lang === "en"
-        ? "Revimed PLUS+ Medical Center (S.R.L. REVIMED PLUS, IDNO 1011600011964, Str. Mircea cel Bătrân 13/2, Ciocana, Chișinău) is an outpatient neurology, neurosurgery, pediatric neurology, functional diagnostics, and physical rehabilitation clinic founded and led by Dr. Igor Revenco (35+ years clinical experience since 1991, PhD in Neurosurgery at USMF, EANS member). Equipped with 25 specialized physiotherapy and diagnostic devices, the clinic provides 96 medical services with transparent pricing (500 MDL primary consultation, 400 MDL follow-up, 100 MDL / 30 min physiotherapy). Hours: Mon - Fri 09:00 - 15:00. Phone: 022 60 50 60."
+        ? "Revimed PLUS+ Medical Center (S.R.L. REVIMED PLUS, IDNO 1011600011964, Str. Mircea cel Bătrân 13/2, Ciocana, Chișinău) is an outpatient neurology, neurosurgery, functional diagnostics, and physical rehabilitation clinic founded and led by Dr. Igor Revenco (35+ years clinical experience since 1991, PhD in Neurosurgery at USMF, EANS member). Equipped with 25 specialized physiotherapy and diagnostic devices, the clinic provides 96 medical services with transparent pricing (500 MDL primary consultation, 400 MDL follow-up, 100 MDL / 30 min physiotherapy). Hours: Mon - Fri 09:00 - 15:00. Phone: 022 60 50 60."
         : lang === "ru"
-          ? "Медицинский центр Revimed PLUS+ (S.R.L. REVIMED PLUS, IDNO 1011600011964, Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2): профильная клиника амбулаторной неврологии, нейрохирургии, детской неврологии, функциональной диагностики и медицинской реабилитации под руководством д-ра Игоря Ревенко (35+ лет клинического опыта с 1991 г., доктор нейрохирургии USMF, член EANS). В центре работают 25 аппаратов физиотерапии и диагностики, доступно 96 медицинских услуг с прозрачными ценами (500 MDL первичный приём, 400 MDL повторный, 100 MDL / 30 мин физиотерапия). График: Пн - Пт 09:00 - 15:00. Запись: 022 60 50 60."
+          ? "Медицинский центр Revimed PLUS+ (S.R.L. REVIMED PLUS, IDNO 1011600011964, Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2): профильная клиника амбулаторной неврологии, нейрохирургии, функциональной диагностики и медицинской реабилитации под руководством д-ра Игоря Ревенко (35+ лет клинического опыта с 1991 г., доктор нейрохирургии USMF, член EANS). В центре работают 25 аппаратов физиотерапии и диагностики, доступно 96 медицинских услуг с прозрачными ценами (500 MDL первичный приём, 400 MDL повторный, 100 MDL / 30 мин физиотерапия). График: Пн - Пт 09:00 - 15:00. Запись: 022 60 50 60."
           : lang === "ua"
-            ? "Медичний центр Revimed PLUS+ (S.R.L. REVIMED PLUS, IDNO 1011600011964, Кишинів, Чокана, вул. Мірча чел Бетрин 13/2): профільна клініка амбулаторної неврології, нейрохірургії, дитячої неврології, функціональної діагностики та медичної реабілітації під керівництвом д-ра Ігоря Ревенка (35+ років клінічного досвіду з 1991 р., доктор нейрохірургії USMF, член EANS). У центрі працюють 25 апаратів фізіотерапії та діагностики, доступно 96 медичних послуг (500 MDL первинний прийом, 400 MDL повторний, 100 MDL / 30 хв фізіотерапія). Графік: Пн - Пт 09:00 - 15:00. Запис: 022 60 50 60."
-            : "Centrul Medical Revimed PLUS+ (S.R.L. REVIMED PLUS, IDNO 1011600011964, Str. Mircea cel Bătrân 13/2, sectorul Ciocana, Chișinău) este o clinică specializată în neurologie, neurochirurgie, neuropediatrie, diagnostic funcțional și reabilitare medicală, fondată și condusă de Dr. Igor Revenco (35+ ani de experiență clinică din 1991, doctor în neurochirurgie USMF, membru EANS). Dotată cu 25 de aparate de fizioterapie și neurodiagnostic, clinica oferă 96 de servicii medicale cu tarife transparente (500 MDL consultație primară, 400 MDL repetată, 100 MDL / 30 min fizioterapie). Program: Luni - Vineri 09:00 - 15:00. Telefon: 022 60 50 60."}
+            ? "Медичний центр Revimed PLUS+ (S.R.L. REVIMED PLUS, IDNO 1011600011964, Кишинів, Чокана, вул. Мірча чел Бетрин 13/2): профільна клініка амбулаторної неврології, нейрохірургії, функціональної діагностики та медичної реабілітації під керівництвом д-ра Ігоря Ревенка (35+ років клінічного досвіду з 1991 р., доктор нейрохірургії USMF, член EANS). У центрі працюють 25 апаратів фізіотерапії та діагностики, доступно 96 медичних послуг (500 MDL первинний прийом, 400 MDL повторний, 100 MDL / 30 хв фізіотерапія). Графік: Пн - Пт 09:00 - 15:00. Запис: 022 60 50 60."
+            : "Centrul Medical Revimed PLUS+ (S.R.L. REVIMED PLUS, IDNO 1011600011964, Str. Mircea cel Bătrân 13/2, sectorul Ciocana, Chișinău) este o clinică specializată în neurologie, neurochirurgie, diagnostic funcțional și reabilitare medicală, fondată și condusă de Dr. Igor Revenco (35+ ani de experiență clinică din 1991, doctor în neurochirurgie USMF, membru EANS). Dotată cu 25 de aparate de fizioterapie și neurodiagnostic, clinica oferă 96 de servicii medicale cu tarife transparente (500 MDL consultație primară, 400 MDL repetată, 100 MDL / 30 min fizioterapie). Program: Luni - Vineri 09:00 - 15:00. Telefon: 022 60 50 60."}
       </p>
      </aside>
     </div>
@@ -1428,12 +1332,12 @@ export function PricesTemplate({ lang }: { lang: Lang }) {
       </div>
       <p style={{ margin: 0 }}>
        {lang === "en"
-        ? "Transparent 2026 medical tariffs at Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2): Primary neurology, neurosurgery, or pediatric neurology consultation with Dr. Igor Revenco costs 500 MDL (follow-up: 400 MDL); functional diagnostics include EHO-EG (250 MDL), ESG (500 MDL), REG RHEOTEST (500 MDL), 3D Brain Mapping (600 MDL), 19-channel EEG (1600 MDL), and non-invasive AMP analyzer (1000 MDL); apparatus physiotherapy sessions cost 100 MDL / 30 min (5-session course: 500 MDL; 10-session course: 1000 MDL). Phone: 022 60 50 60."
+        ? "Transparent 2026 medical tariffs at Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2): Primary neurology or neurosurgery consultation with Dr. Igor Revenco costs 500 MDL (follow-up: 400 MDL); functional diagnostics include EHO-EG (250 MDL), ESG (500 MDL), REG RHEOTEST (500 MDL), 3D Brain Mapping (600 MDL), 19-channel EEG (1600 MDL), and non-invasive AMP analyzer (1000 MDL); apparatus physiotherapy sessions cost 100 MDL / 30 min (5-session course: 500 MDL; 10-session course: 1000 MDL). Phone: 022 60 50 60."
         : lang === "ru"
-          ? "Прозрачные тарифы 2026 года в медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2): первичная консультация невролога, нейрохирурга или детского невролога д-ра Игоря Ревенко стоит 500 MDL (повторная: 400 MDL); функциональная диагностика: ЭХО-ЭГ (250 MDL), ЭСГ (500 MDL), РЭГ RHEOTEST (500 MDL), 3D-картирование мозга (600 MDL), ЭЭГ 19 каналов (1600 MDL), анализатор АМП (1000 MDL); аппаратная физиотерапия: 100 MDL / 30 мин (курс 5 сеансов: 500 MDL; 10 сеансов: 1000 MDL). Запись: 022 60 50 60."
+          ? "Прозрачные тарифы 2026 года в медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2): первичная консультация невролога или нейрохирурга д-ра Игоря Ревенко стоит 500 MDL (повторная: 400 MDL); функциональная диагностика: ЭХО-ЭГ (250 MDL), ЭСГ (500 MDL), РЭГ RHEOTEST (500 MDL), 3D-картирование мозга (600 MDL), ЭЭГ 19 каналов (1600 MDL), анализатор АМП (1000 MDL); аппаратная физиотерапия: 100 MDL / 30 мин (курс 5 сеансов: 500 MDL; 10 сеансов: 1000 MDL). Запись: 022 60 50 60."
           : lang === "ua"
-            ? "Прозорі тарифи 2026 року в медичному центрі Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2): первинна консультація невролога, нейрохірурга або дитячого невролога д-ра Ігоря Ревенка коштує 500 MDL (повторна: 400 MDL); функціональна діагностика: ЕХО-ЕГ (250 MDL), ЕСГ (500 MDL), РЕГ RHEOTEST (500 MDL), 3D-картування мозку (600 MDL), ЕЕГ 19 каналів (1600 MDL), АМП (1000 MDL); фізіотерапія: 100 MDL / 30 хв (курс 5 сеансів: 500 MDL; 10 сеансів: 1000 MDL). Запис: 022 60 50 60."
-            : "Tarife medicale transparente 2026 la Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2): consultația primară la neurolog, neurochirurg sau neuropediatru (Dr. Igor Revenco, 35+ ani experiență, membru EANS) costă 500 MDL (repetată: 400 MDL); diagnosticul funcțional include EHO-EG (250 MDL), ESG (500 MDL), REG RHEOTEST (500 MDL), Cartografiere 3D (600 MDL), EEG 19 canale (1600 MDL) și analizatorul neinvaziv AMP (1000 MDL); ședințele de fizioterapie cu aparataj costă 100 MDL / 30 min (curs 5 ședințe: 500 MDL; curs 10 ședințe: 1000 MDL). Programări: 022 60 50 60."}
+            ? "Прозорі тарифи 2026 року в медичному центрі Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2): первинна консультація невролога або нейрохірурга д-ра Ігоря Ревенка коштує 500 MDL (повторна: 400 MDL); функціональна діагностика: ЕХО-ЕГ (250 MDL), ЕСГ (500 MDL), РЕГ RHEOTEST (500 MDL), 3D-картування мозку (600 MDL), ЕЕГ 19 каналів (1600 MDL), АМП (1000 MDL); фізіотерапія: 100 MDL / 30 хв (курс 5 сеансів: 500 MDL; 10 сеансів: 1000 MDL). Запис: 022 60 50 60."
+            : "Tarife medicale transparente 2026 la Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2): consultația primară la neurolog sau neurochirurg (Dr. Igor Revenco, 35+ ani experiență, membru EANS) costă 500 MDL (repetată: 400 MDL); diagnosticul funcțional include EHO-EG (250 MDL), ESG (500 MDL), REG RHEOTEST (500 MDL), Cartografiere 3D (600 MDL), EEG 19 canale (1600 MDL) și analizatorul neinvaziv AMP (1000 MDL); ședințele de fizioterapie cu aparataj costă 100 MDL / 30 min (curs 5 ședințe: 500 MDL; curs 10 ședințe: 1000 MDL). Programări: 022 60 50 60."}
       </p>
      </aside>
     </div>
@@ -1459,12 +1363,12 @@ export function PricesTemplate({ lang }: { lang: Lang }) {
       </h2>
       <p style={{ maxWidth: "78ch", margin: "0 auto 18px" }}>
        {lang === "en"
-        ? "Revimed PLUS+ Medical Center (Str. Mircea cel Bătrân 13/2, Ciocana) lists 96 medical services across neurology, neurosurgery, pediatric neurology, physiotherapy, and functional diagnostics. Prices can be previewed in MDL, EUR, RON, USD, and UAH and are confirmed upon booking."
+        ? "Revimed PLUS+ Medical Center (Str. Mircea cel Bătrân 13/2, Ciocana) lists 96 medical services across neurology, neurosurgery, physiotherapy, and functional diagnostics. Prices can be previewed in MDL, EUR, RON, USD, and UAH and are confirmed upon booking."
         : lang === "ru"
-          ? "В медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2) представлено 96 направлений: консультация невролога, нейрохирурга, детского невролога, физиотерапия и диагностика. Актуальную стоимость уточняйте при записи."
+          ? "В медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2) представлено 96 направлений: консультация невролога, нейрохирурга, физиотерапия и диагностика. Актуальную стоимость уточняйте при записи."
           : lang === "ua"
-            ? "У медичному центрі Revimed PLUS+ (Кишинів, Чекани, вул. Мірча чел Бетрин 13/2) представлено 96 послуг: невролог, нейрохірург, дитячий невролог, фізіотерапія та діагностика."
-            : "Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2) oferă 96 servicii medicale: consultații neurologice adulți și copii, neurochirurgie, fizioterapie, electroterapie și diagnostic funcțional. Tarifele orientative pot fi convertite instant în MDL, EUR, RON, USD și UAH și se confirmă la programare."}
+            ? "У медичному центрі Revimed PLUS+ (Кишинів, Чекани, вул. Мірча чел Бетрин 13/2) представлено 96 послуг: невролог, нейрохірург, фізіотерапія та діагностика."
+            : "Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2) oferă 96 servicii medicale: consultații neurologice, neurochirurgie, fizioterapie, electroterapie și diagnostic funcțional. Tarifele orientative pot fi convertite instant în MDL, EUR, RON, USD și UAH și se confirmă la programare."}
       </p>
       <div className="rm-quick-links-bar" style={{ justifyContent: "center" }}>
        <Link href={withLang("/servicii/consultatii-neurologice/", lang)} className="btn btn-outline-primary btn-sm">
@@ -1557,26 +1461,8 @@ export function GalleryTemplate({ lang }: { lang: Lang }) {
  );
 }
 
-function getArticleCategory(slug: string, title: string): "coloana" | "pediatrie" | "cap" | "somn" | "recuperare" {
+function getArticleCategory(slug: string, title: string): "coloana" | "cap" | "somn" | "recuperare" {
   const s = `${slug} ${title}`.toLowerCase();
-  if (
-    s.includes("copil") ||
-    s.includes("pediatr") ||
-    s.includes("vorbire") ||
-    s.includes("autism") ||
-    s.includes("ticuri") ||
-    s.includes("balbaiala") ||
-    s.includes("logonevroz") ||
-    s.includes("febrile") ||
-    s.includes("speech") ||
-    s.includes("toddler") ||
-    s.includes("detey") ||
-    s.includes("ditey") ||
-    s.includes("rechi") ||
-    s.includes("movlen")
-  ) {
-    return "pediatrie";
-  }
   if (
     s.includes("hernie") ||
     s.includes("sciatica") ||
@@ -1675,12 +1561,12 @@ export function BlogTemplate({ lang }: { lang: Lang }) {
           </div>
           <p style={{ margin: 0 }}>
             {lang === "en"
-              ? `Medical encyclopedia and clinical guides (${posts.length} articles) authored and reviewed by Dr. Igor Revenco (35+ years experience, PhD in Neurosurgery, EANS member) at Revimed PLUS+ Medical Center (Chișinău, Ciocana): evidence-based protocols for disc herniation, sciatica, cervical osteochondrosis, migraines, vertigo, insomnia, pediatric neurology (EEG, speech delay, ADHD, autism), and apparatus physiotherapy.`
+              ? `Medical encyclopedia and clinical guides (${posts.length} articles) authored and reviewed by Dr. Igor Revenco (35+ years experience, PhD in Neurosurgery, EANS member) at Revimed PLUS+ Medical Center (Chișinău, Ciocana): evidence-based protocols for disc herniation, sciatica, cervical osteochondrosis, migraines, vertigo, insomnia, 19-channel EEG, and apparatus physiotherapy.`
               : lang === "ru"
-                ? `Медицинская энциклопедия и клинические руководства (${posts.length} статей) под редакцией д-ра Игоря Ревенко (35+ лет стажа, доктор нейрохирургии USMF, член EANS), центр Revimed PLUS+ (Кишинёв, Чеканы): протоколы диагностики и щадящего лечения грыж дисков, ишиаса, шейного остеохондроза, мигрени, головокружения, бессонницы, детской неврологии (ЭЭГ, ЗРР, СДВГ, РАС) и аппаратной физиотерапии.`
+                ? `Медицинская энциклопедия и клинические руководства (${posts.length} статей) под редакцией д-ра Игоря Ревенко (35+ лет стажа, доктор нейрохирургии USMF, член EANS), центр Revimed PLUS+ (Кишинёв, Чеканы): протоколы диагностики и щадящего лечения грыж дисков, ишиаса, шейного остеохондроза, мигрени, головокружения, бессонницы, ЭЭГ 19 каналов и аппаратной физиотерапии.`
                 : lang === "ua"
-                  ? `Медична енциклопедія та клінічні посібники (${posts.length} статей) під редакцією д-ра Ігоря Ревенка (35+ років стажу, доктор нейрохірургії USMF, член EANS), центр Revimed PLUS+ (Кишинів, Чокана): протоколи діагностики та щадного лікування гриж дисків, ішіасу, шийного остеохондрозу, мігрені, запаморочення, безсоння, дитячої неврології та фізіотерапії.`
-                  : `Enciclopedie medicală și ghiduri clinice (${posts.length} articole) redactate și revizuite de Dr. Igor Revenco (35+ ani experiență, doctor în neurochirurgie USMF, membru EANS) la Centrul Medical Revimed PLUS+ (Chișinău, Ciocana): protocoale bazate pe dovezi pentru hernie de disc fără operație, sciatică, osteocondroză cervicală, migrene, vertij, insomnie, neuropediatrie (EEG, întârziere de vorbire, ADHD, autism) și fizioterapie cu aparataj.`}
+                  ? `Медична енциклопедія та клінічні посібники (${posts.length} статей) під редакцією д-ра Ігоря Ревенка (35+ років стажу, доктор нейрохірургії USMF, член EANS), центр Revimed PLUS+ (Кишинів, Чокана): протоколи діагностики та щадного лікування гриж дисків, ішіасу, шийного остеохондрозу, мігрені, запаморочення, безсоння та фізіотерапії.`
+                  : `Enciclopedie medicală și ghiduri clinice (${posts.length} articole) redactate și revizuite de Dr. Igor Revenco (35+ ani experiență, doctor în neurochirurgie USMF, membru EANS) la Centrul Medical Revimed PLUS+ (Chișinău, Ciocana): protocoale bazate pe dovezi pentru hernie de disc fără operație, sciatică, osteocondroză cervicală, migrene, vertij, insomnie, EEG 19 canale și fizioterapie cu aparataj.`}
           </p>
         </aside>
         {posts.length > 0 ? (
@@ -1783,12 +1669,12 @@ export function BlogPostTemplate({ lang, slug }: { lang: Lang; slug: string }) {
      <div className="rm-trust-banner-meta">
       <strong>Dr. Igor Revenco</strong> ·{" "}
       {lang === "ru"
-       ? "Высшая категория · Член EANS · 35+ лет опыта · Пн - Пт 09:00 - 15:00 · Чеканы"
+       ? "Невролог и нейрохирург · Член EANS · 35+ лет опыта · Пн - Пт 09:00 - 15:00 · Чеканы"
        : lang === "ua"
-         ? "Вища категорія · Член EANS · 35+ років досвіду · Пн - Пт 09:00 - 15:00 · Чокана"
+         ? "Невролог і нейрохірург · Член EANS · 35+ років досвіду · Пн - Пт 09:00 - 15:00 · Чокана"
          : lang === "en"
-           ? "Superior Category · EANS Member · 35+ Years Experience · Mon - Fri 09:00 - 15:00 · Ciocana"
-           : "Categorie superioară · Membru EANS · 35+ ani · Luni - Vineri 09:00 - 15:00 · Ciocana"}
+           ? "Neurologist & Neurosurgeon · EANS Member · 35+ Years Experience · Mon - Fri 09:00 - 15:00 · Ciocana"
+           : "Medic Neurolog & Neurochirurg · Membru EANS · 35+ ani · Luni - Vineri 09:00 - 15:00 · Ciocana"}
      </div>
      <div className="rm-trust-banner-actions">
       <a href="tel:022605060" className="btn btn-primary btn-sm">
@@ -1870,12 +1756,12 @@ export function BlogPostTemplate({ lang, slug }: { lang: Lang; slug: string }) {
       <li>
        <a href="https://ibn.idsi.md/vizualizare_articol/224130" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 600, color: "#08234a" }}>
         {lang === "ru"
-         ? "Клиническое исследование IBN / USMF (2024, ISSN 2345-1467): Адъювантная нейротерапия в детской неврологии (И. Ревенко, С. Хаджиу)"
+         ? "Клиническое исследование IBN / USMF (2024, ISSN 2345-1467): Селективный блокатор NMDA-рецепторов в адъювантной нейротерапии (И. Ревенко, С. Хаджиу)"
          : lang === "ua"
-           ? "Клінічне дослідження IBN / USMF (2024, ISSN 2345-1467): Ад’ювантна нейротерапія в дитячій неврології (І. Ревенко, С. Хаджіу)"
+           ? "Клінічне дослідження IBN / USMF (2024, ISSN 2345-1467): Селективний блокатор NMDA-рецепторів в ад’ювантній нейротерапії (І. Ревенко, С. Хаджіу)"
            : lang === "en"
-             ? "IBN / USMF Clinical Study (2024, ISSN 2345-1467): Adjunctive Neurotherapy in Pediatric Neurology (I. Revenco, S. Hadjiu)"
-             : "Studiu clinic IBN / USMF (2024, ISSN 2345-1467): Terapia adjuvantă în neuropediatrie (I. Revenco, S. Hadjiu)"}
+             ? "IBN / USMF Clinical Study (2024, ISSN 2345-1467): Selective NMDA-Receptor Blocker in Adjunctive Neurotherapy (I. Revenco, S. Hadjiu)"
+             : "Studiu clinic IBN / USMF (2024, ISSN 2345-1467): Blocantul receptorilor NMDA în neuroterapia adjuvantă (I. Revenco, S. Hadjiu)"}
        </a>
       </li>
      </ul>

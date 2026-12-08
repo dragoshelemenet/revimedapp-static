@@ -1,7 +1,6 @@
 import type { LocalLandingProps } from "@/components/LocalConditionLanding";
 
 export type ClinicalDomain =
- | "pediatric"
  | "spine"
  | "vascular_headache"
  | "sleep_autonomic"
@@ -10,13 +9,6 @@ export type ClinicalDomain =
 
 export function detectClinicalDomain(path: string, h1: string): ClinicalDomain {
  const text = `${path} ${h1}`.toLowerCase();
- if (
-  /copii|pediatr|detyam|detskiy|rebenk|u-detey|adhd|sdvg|autism|autizm|enurez|balbaiala|zaikanie|ticuri|tiki|vorbire|rechi|febril/.test(
-   text
-  )
- ) {
-  return "pediatric";
- }
  if (
   /spate|spine|sciatica|ishias|hernie|gryzha|lumbago|lyumbago|osteocondroza|osteohondroz|spondil|protruz|stenoza|stenoz|scolioza|skolioz|cervical|sheyn|torticolis|krivosheya|piriform|grushevid|postoperator|operatsii/.test(
    text
@@ -55,52 +47,6 @@ export function getEnrichedDecisionTable(
  if (p.customDecisionTable) return p.customDecisionTable;
  const isRu = p.lang === "ru";
  const eqList = p.equipmentCards.map((e) => e.title).join(", ") || (isRu ? "Электросон, Амплипульс" : "Electrosomn, Amplipuls");
-
- if (domain === "pediatric") {
-  return isRu
-   ? {
-      heading: `Ориентировочный маршрут обследования ребёнка (${p.crumbLabel})`,
-      columns: ["Клиническая ситуация", "Рекомендуемый шаг в Revimed PLUS+", "Что взять на приём"],
-      rows: [
-       [
-        `Первичные симптомы (${p.crumbLabel})`,
-        "Консультация детского невролога д-ра Игоря Ревенко (500 MDL, повторная 400 MDL)",
-        "Медицинская карта ребёнка, выписки из роддома и дневник симптомов"
-       ],
-       [
-        "Необходимость оценки биоэлектрической активности мозга",
-        "Детская ЭЭГ 19 каналов (1600 MDL) или Картирование мозга 3D (600 MDL)",
-        "Чистые сухие волосы без масел, любимая игрушка или книга для комфорта"
-       ],
-       [
-        "Поддержка сна, внимания и снижение гипервозбудимости",
-        `Щадящий курс: ${eqList} (100 MDL / 30 мин)`,
-        "Заключение детского невролога и спокойный режим дня перед сеансом"
-       ]
-      ]
-     }
-   : {
-      heading: `Ghid orientativ de evaluare neuropediatrică (${p.crumbLabel})`,
-      columns: ["Situația clinică", "Pasul recomandat la Revimed PLUS+", "Ce să pregătiți pentru vizită"],
-      rows: [
-       [
-        `Evaluare inițială pentru ${p.crumbLabel}`,
-        "Consultație neuropediatru Dr. Igor Revenco (500 MDL, repetată 400 MDL)",
-        "Carnetul de dezvoltare al copilului, bilete de externare și scurt istoric al simptomelor"
-       ],
-       [
-        "Verificarea maturizării corticale și excluderea descărcărilor subclinice",
-        "EEG pediatric 19 canale (1600 MDL) sau Cartografiere cerebrală 3D (600 MDL)",
-        "Părul curat și uscat (fără uleiuri/balsam) și o jucărie preferată pentru confort"
-       ],
-       [
-        "Reglarea blândă a somnului, atenției și hiperexcitabilității",
-        `Protocol nefarmacologic: ${eqList} (100 MDL / 30 min)`,
-        "Recomandarea medicului neuropediatru și program regulat de odihnă"
-       ]
-      ]
-     };
- }
 
  if (domain === "spine") {
   return isRu
@@ -201,7 +147,7 @@ export function getEnrichedDecisionTable(
      rows: [
       [
        `1. Первичная клиническая оценка (${p.crumbLabel})`,
-       "Осмотр невролога / нейрохирурга высшей категории д-ра Игоря Ревенко",
+       "Осмотр невролога / нейрохирурга д-ра Игоря Ревенко",
        "500 MDL (повторный приём: 400 MDL)"
       ],
       [
@@ -222,7 +168,7 @@ export function getEnrichedDecisionTable(
      rows: [
       [
        `1. Evaluare clinică inițială (${p.crumbLabel})`,
-       "Consultație la Dr. Igor Revenco (medic neurolog și neurochirurg categorie superioară, membru EANS)",
+       "Consultație la Dr. Igor Revenco (medic neurolog și neurochirurg consultant, membru EANS)",
        "500 MDL (consultație repetată: 400 MDL)"
       ],
       [
@@ -423,38 +369,6 @@ export function getEnrichedResearchCitations(
  if (p.researchCitations && p.researchCitations.length > 0) return p.researchCitations;
  const isRu = p.lang === "ru";
 
- if (domain === "pediatric") {
-  return isRu
-   ? [
-      {
-       year: "2024",
-       title: "Селективный блокатор глутаматных (NMDA) рецепторов в адъювантной терапии у детей с расстройством аутистического спектра (И. Ревенко, С. Хаджиу)",
-       source: "IBN · Конференция USMF, ISSN 2345-1467",
-       url: "https://ibn.idsi.md/vizualizare_articol/224130"
-      },
-      {
-       year: "2023",
-       title: "Черепно-мозговая травма у детей: радиоиммунологические тесты (И. Ревенко, С. Хаджиу)",
-       source: "IBN · Конференция USMF, ISSN 2345-1476",
-       url: "https://ibn.idsi.md/vizualizare_articol/194511"
-      }
-     ]
-   : [
-      {
-       year: "2024",
-       title: "Blocantul selectiv al receptorilor de glutamat (NMDA) în terapia adjuvantă la copiii cu tulburarea spectrului autist (I. Revenco, S. Hadjiu)",
-       source: "IBN · Conferința USMF, ISSN 2345-1467",
-       url: "https://ibn.idsi.md/vizualizare_articol/224130"
-      },
-      {
-       year: "2023",
-       title: "Trauma craniocerebrală la copii: teste radioimunologice (I. Revenco, S. Hadjiu)",
-       source: "IBN · Conferința USMF, ISSN 2345-1476",
-       url: "https://ibn.idsi.md/vizualizare_articol/194511"
-      }
-     ];
- }
-
  return isRu
   ? [
      {
@@ -509,7 +423,7 @@ export function getEnrichedFaqs(p: LocalLandingProps): { q: string; a: string }[
   : [
      {
       q: `Cât costă consultația și procedurile pentru ${p.crumbLabel} la Revimed PLUS+?`,
-      a: `Consultația primară la Dr. Igor Revenco (neurolog și neurochirurg categorie superioară) costă 500 MDL (repetată: 400 MDL). Procedurile de fizioterapie cu aparataj (${eqList}) costă 100 MDL / 30 min (curs de 5 ședințe: 500 MDL, 10 ședințe: 1000 MDL).`
+      a: `Consultația primară la Dr. Igor Revenco (neurolog și neurochirurg consultant) costă 500 MDL (repetată: 400 MDL). Procedurile de fizioterapie cu aparataj (${eqList}) costă 100 MDL / 30 min (curs de 5 ședințe: 500 MDL, 10 ședințe: 1000 MDL).`
      },
      {
       q: `Ce documente sau investigații este bine să aduc la consultație pentru ${p.crumbLabel}?`,

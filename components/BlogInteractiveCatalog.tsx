@@ -12,7 +12,7 @@ export type BlogCatalogItem = {
   title: string;
   description: string;
   image?: string;
-  category: "coloana" | "pediatrie" | "cap" | "somn" | "recuperare";
+  category: "coloana" | "cap" | "somn" | "recuperare";
   keywords: string;
   action: string;
 };
@@ -23,7 +23,6 @@ const UI_TEXT: Record<Lang, {
   ariaClear: string;
   all: string;
   catColoana: string;
-  catPediatrie: string;
   catCap: string;
   catSomn: string;
   catRecuperare: string;
@@ -39,12 +38,11 @@ const UI_TEXT: Record<Lang, {
   pageOf: (current: number, total: number) => string;
 }> = {
   ro: {
-    searchPlaceholder: "Caută articole și ghiduri medicale (ex. hernie, sciatică, vorbire, insomnie, migrenă)...",
+    searchPlaceholder: "Caută articole și ghiduri medicale (ex. hernie, sciatică, EEG, insomnie, migrenă)...",
     ariaSearch: "Caută articole în blog",
     ariaClear: "Șterge căutarea",
     all: "Toate articolele",
     catColoana: "Coloană & Sciatică",
-    catPediatrie: "Neuropediatrie & Copii",
     catCap: "Dureri de Cap & Amețeli",
     catSomn: "Somn & Stres",
     catRecuperare: "Recuperare & Diagnostic",
@@ -60,12 +58,11 @@ const UI_TEXT: Record<Lang, {
     pageOf: (c, t) => `Pagina ${c} din ${t}`
   },
   ru: {
-    searchPlaceholder: "Поиск статей и медицинских руководств (напр. грыжа, ишиас, речь, бессонница, мигрень)...",
+    searchPlaceholder: "Поиск статей и медицинских руководств (напр. грыжа, ишиас, ЭЭГ, бессонница, мигрень)...",
     ariaSearch: "Поиск по статьям блога",
     ariaClear: "Очистить поиск",
     all: "Все статьи",
     catColoana: "Позвоночник и ишиас",
-    catPediatrie: "Детская неврология",
     catCap: "Головная боль и головокружение",
     catSomn: "Сон и стресс",
     catRecuperare: "Реабилитация и диагностика",
@@ -81,12 +78,11 @@ const UI_TEXT: Record<Lang, {
     pageOf: (c, t) => `Страница ${c} из ${t}`
   },
   en: {
-    searchPlaceholder: "Search clinical guides and articles (e.g. disc herniation, sciatica, speech delay, insomnia)...",
+    searchPlaceholder: "Search clinical guides and articles (e.g. disc herniation, sciatica, EEG, insomnia)...",
     ariaSearch: "Search blog articles",
     ariaClear: "Clear search",
     all: "All Articles",
     catColoana: "Spine & Sciatica",
-    catPediatrie: "Pediatrics & Speech",
     catCap: "Headaches & Dizziness",
     catSomn: "Sleep & Stress",
     catRecuperare: "Rehabilitation & Diagnostics",
@@ -102,15 +98,14 @@ const UI_TEXT: Record<Lang, {
     pageOf: (c, t) => `Page ${c} of ${t}`
   },
   ua: {
-    searchPlaceholder: "Пошук посібників та статей (напр. грижа, ішіас, мовлення, безсоння, мігрень)...",
+    searchPlaceholder: "Пошук посібників та статей (напр. грижа, ішіас, ЕЕГ, безсоння, мігрень)...",
     ariaSearch: "Пошук по статтях блогу",
     ariaClear: "Очистити пошук",
     all: "Усі статті",
     catColoana: "Хребет та ішіас",
-    catPediatrie: "Педіатрія та мовлення",
     catCap: "Головний біль та запаморочення",
     catSomn: "Сон та стрес",
-    catRecuperare: "Реабілітація та діагностика",
+    catRecuperare: "Реабілітация та діагностика",
     showing: (s, e, total) => `Показано ${s}–${e} з ${total} статей`,
     prevPage: "« Назад",
     nextPage: "Вперед »",
@@ -152,7 +147,6 @@ export default function BlogInteractiveCatalog({
   const categoryDefinitions: { id: "all" | BlogCatalogItem["category"]; label: string }[] = [
     { id: "all", label: text.all },
     { id: "coloana", label: text.catColoana },
-    { id: "pediatrie", label: text.catPediatrie },
     { id: "cap", label: text.catCap },
     { id: "somn", label: text.catSomn },
     { id: "recuperare", label: text.catRecuperare }

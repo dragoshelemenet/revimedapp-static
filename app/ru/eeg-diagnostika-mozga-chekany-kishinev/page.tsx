@@ -153,10 +153,6 @@ export default function RuEegDiagnostikaMozgaChekanyKishinevPage() {
     {
         "href": "/ru/reoentsefalografiya-kishinev/",
         "label": "Реоэнцефалография РЭГ"
-    },
-    {
-        "href": "/ru/detskiy-nevrolog-chekany-kishinev/",
-        "label": "Детский невролог Чеканы"
     }
 ]}
   />

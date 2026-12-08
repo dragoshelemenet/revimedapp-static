@@ -20,7 +20,7 @@ export default function NeurologFizioterapieRiscaniPostaVecheChisinauPage() {
    crumbLabel="Rîșcani, Poșta Veche & Suburbii"
    h1="Centru Medical, Neurolog și Fizioterapie pentru Rîșcani, Poșta Veche, Bubuieci, Budești și Tohatin"
    lead="Acces rapid la doar 10-15 minute spre str. Mircea cel Bătrân 13/2 (Ciocana): fără ambuteiajul din centru și fără bilet de trimitere."
-   directAnswer="Pentru locuitorii din Rîșcani, Poșta Veche, Ciocana și suburbiile Bubuieci, Budești, Tohatin, Colonița, Cruzești, Stăuceni și Vadul lui Vodă, Centrul Medical Revimed PLUS+ de pe str. Mircea cel Bătrân 13/2 este cel mai accesibil centru integrat de neurologie, neuropediatrie, neurochirurgie, ecografie (250 MDL), ECG (200 MDL), EEG (1600 MDL), AMP (1000 MDL) și fizioterapie (100 MDL / 30 min), fără bilet de trimitere și fără aglomerația din centrul orașului. Programări: 022 60 50 60."
+   directAnswer="Pentru locuitorii din Rîșcani, Poșta Veche, Ciocana și suburbiile Bubuieci, Budești, Tohatin, Colonița, Cruzești, Stăuceni și Vadul lui Vodă, Centrul Medical Revimed PLUS+ de pe str. Mircea cel Bătrân 13/2 este cel mai accesibil centru integrat de neurologie, neurochirurgie, recuperare medicală, ecografie (250 MDL), ECG (200 MDL), EEG (1600 MDL), AMP (1000 MDL) și fizioterapie (100 MDL / 30 min), fără bilet de trimitere și fără aglomerația din centrul orașului. Programări: 022 60 50 60."
    introParagraph="Dacă locuiești în nord-estul Chișinăului sau în suburbiile estice și cauți un neurolog bun sau o bază completă de fizioterapie aproape de casă, nu e necesar să pierzi timp în traficul spre Centru. Pe bulevardul Mircea cel Bătrân 13/2 ajungi direct și ușor."
    symptomsHeading="Cum ajungi rapid din Rîșcani, Poșta Veche și suburbiile de est"
    symptoms={[

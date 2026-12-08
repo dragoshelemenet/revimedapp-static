@@ -19,8 +19,8 @@ export default function EpilepsieConvulsiiChisinauPage() {
    path="/epilepsie-convulsii-chisinau"
    crumbLabel="Epilepsie & EEG Chișinău"
    h1="Evaluare Epilepsie, Convulsii & Pierderi de Cunoștință în Chișinău"
-   lead="Consultație neurologică și neuropediatrică de înaltă specialitate (Dr. Igor Revenco, 35+ ani) integrată cu electroencefalografie (EEG) pe loc."
-   directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), evaluarea neurologică pentru epilepsie, convulsii și sincope costă 500 MDL (Dr. Igor Revenco, 35+ ani experiență, adulți și copii), iar electroencefalografia (EEG) pe loc costă 1600 MDL. Programări: 022 60 50 60."
+   lead="Consultație neurologică și neurochirurgicală de înaltă specialitate (Dr. Igor Revenco, 35+ ani) integrată cu electroencefalografie (EEG) pe loc."
+   directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), evaluarea neurologică pentru epilepsie, convulsii și sincope costă 500 MDL (Dr. Igor Revenco, 35+ ani experiență), iar electroencefalografia (EEG) pe loc costă 1600 MDL. Programări: 022 60 50 60."
    introParagraph="Nu orice episod de leșin sau contracție este epilepsie — diferențierea exactă între sincope vasculare, crize epileptice și episoade non-epileptice se face prin corelarea atentă a istoricului clinic cu traseul EEG și imagistica cerebrală."
    symptomsHeading="Când este necesară evaluarea neurologică + EEG"
    symptoms={[
@@ -66,7 +66,6 @@ export default function EpilepsieConvulsiiChisinauPage() {
     }
 ]}
    relatedLinks={[
-    { href: "/convulsii-febrile-copii-eeg-neuropediatru-chisinau/", label: "Convulsii Febrile la Copii & EEG" },
     {
         "href": "/eeg-chisinau/",
         "label": "EEG Chișinău (1600 MDL)"
@@ -74,10 +73,6 @@ export default function EpilepsieConvulsiiChisinauPage() {
     {
         "href": "/neurolog-chisinau/",
         "label": "Neurolog Chișinău"
-    },
-    {
-        "href": "/neuropediatru-chisinau/",
-        "label": "Neuropediatru Chișinău"
     },
     {
         "href": "/preturi/",

@@ -169,10 +169,10 @@ export function makeMetadata({
 }
 
 const clinicDescriptions: Record<Lang, string> = {
- ro: "Centrul Medical Revimed PLUS+ din Chișinău: neurologie, neurochirurgie, neuropediatrie, recuperare medicală, fizioterapie, kinetoterapie și medicină integrativă cu experiență clinică din 1991, condus de Dr. Igor Revenco.",
- en: "Revimed PLUS+ Medical Center in Chișinău, Moldova: neurology, neurosurgery, pediatric neurology, medical rehabilitation, physiotherapy, and integrative medicine since 1991, led by Dr. Igor Revenco.",
- ru: "Медицинский центр Revimed PLUS+ в Кишинёве: неврология, нейрохирургия, детская неврология, медицинская реабилитация, физиотерапия и интегративная медицина с 1991 года под руководством д-ра Игоря Ревенко.",
- ua: "Медичний центр Revimed PLUS+ у Кишиневі: неврологія, нейрохірургія, дитяча неврологія, медична реабілітація, фізіотерапія та інтегративна медицина з 1991 року під керівництвом д-ра Ігоря Ревенка."
+ ro: "Centrul Medical Revimed PLUS+ din Chișinău: neurologie, neurochirurgie, recuperare medicală, fizioterapie, kinetoterapie și medicină integrativă cu experiență clinică din 1991, condus de Dr. Igor Revenco.",
+ en: "Revimed PLUS+ Medical Center in Chișinău, Moldova: neurology, neurosurgery, medical rehabilitation, physiotherapy, and integrative medicine since 1991, led by Dr. Igor Revenco.",
+ ru: "Медицинский центр Revimed PLUS+ в Кишинёве: неврология, нейрохирургия, медицинская реабилитация, физиотерапия и интегративная медицина с 1991 года под руководством д-ра Игоря Ревенко.",
+ ua: "Медичний центр Revimed PLUS+ у Кишиневі: неврологія, нейрохірургія, медична реабілітація, фізіотерапія та інтегративна медицина з 1991 року під керівництвом д-ра Ігоря Ревенка."
 };
 
 export function clinicJsonLd(lang: Lang = "ro") {
@@ -229,7 +229,7 @@ export function clinicJsonLd(lang: Lang = "ro") {
    "Centru medical Ciocana Chișinău fără bilet de trimitere",
    "Neurologie Chișinău",
    "Neurochirurgie Chișinău",
-   "Neuropediatrie",
+   "Recuperare medicală Chișinău",
    "Hernie de disc fără operație",
    "Terapia Electrosomn",
    "Electroencefalografie (EEG)",
@@ -251,13 +251,11 @@ export function clinicJsonLd(lang: Lang = "ro") {
    "Terapie cu ultrasunete și electrostimulare musculară",
    "Sindrom piriform, sciatică și protruzii discale L4-L5 / L5-S1 / C5-C6",
    "Tensiune intracraniană și recuperare după comoție cerebrală",
-   "Spasmofilie și sindromul picioarelor neliniștite",
-   "ADHD, întârziere de vorbire, enurezis nocturn și convulsii febrile la copii"
+   "Spasmofilie și sindromul picioarelor neliniștite"
   ],
   medicalSpecialty: [
    "Neurology",
    "Neurosurgery",
-   "Pediatric",
    "Physiotherapy",
    "PhysicalTherapy",
    "Rehabilitation"
@@ -266,7 +264,7 @@ export function clinicJsonLd(lang: Lang = "ro") {
    "@id": `${siteUrl}/dr-igor-revenco/#physician`,
    "@type": "Physician",
    name: "Dr. Igor Revenco",
-   jobTitle: "Medic Neuropediatru, Neurochirurg consultant",
+   jobTitle: "Medic Neurolog, Neurochirurg consultant",
    url: `${siteUrl}/dr-igor-revenco/`,
    alumniOf: {
     "@type": "EducationalOrganization",

@@ -5,24 +5,24 @@ import { notFound } from "next/navigation";
 
 const metaByLang: Record<Lang, { title: string; description: string }> = {
   ro: {
-    title: "Dr. Igor Revenco — Neurolog, Neurochirurg, Neuropediatru Chișinău",
+    title: "Dr. Igor Revenco — Medic Neurolog & Neurochirurg Chișinău",
     description:
-      "Profil complet Dr. Igor Revenco — medic categorie superioară, doctor în neurochirurgie (USMF), membru EANS, 35+ ani experiență, fondator Revimed PLUS+."
+      "Profil complet Dr. Igor Revenco — medic neurolog, doctor în neurochirurgie (USMF), membru EANS, 35+ ani experiență, fondator Revimed PLUS+."
   },
   en: {
-    title: "Dr. Igor Revenco — Neurologist, Neurosurgeon & Pediatric Neurologist",
+    title: "Dr. Igor Revenco — Neurologist & Consultant Neurosurgeon",
     description:
-      "Full profile of Dr. Igor Revenco — superior-category specialist, PhD in Neurosurgery (USMF), EANS member, 35+ years experience, founder of Revimed PLUS+ Chișinău."
+      "Full profile of Dr. Igor Revenco — neurologist, PhD in Neurosurgery (USMF), EANS member, 35+ years experience, founder of Revimed PLUS+ Chișinău."
   },
   ru: {
-    title: "Д-р Игорь Ревенко — Невролог, нейрохирург и детский невролог в Кишинёве",
+    title: "Д-р Игорь Ревенко — Невролог и нейрохирург в Кишинёве",
     description:
-      "Профиль д-ра Игоря Ревенко — врач высшей категории, доктор нейрохирургии (USMF), член EANS, опыт более 35 лет, основатель Revimed PLUS+."
+      "Профиль д-ра Игоря Ревенко — врач-невролог, доктор нейрохирургии (USMF), член EANS, опыт более 35 лет, основатель Revimed PLUS+."
   },
   ua: {
-    title: "Д-р Ігор Ревенко — Невролог, нейрохірург і дитячий невролог у Кишиневі",
+    title: "Д-р Ігор Ревенко — Невролог і нейрохірург у Кишиневі",
     description:
-      "Профіль д-ра Ігоря Ревенка — лікар вищої категорії, доктор нейрохірургії (USMF), член EANS, досвід понад 35 років, засновник Revimed PLUS+."
+      "Профіль д-ра Ігоря Ревенка — лікар-невролог, доктор нейрохірургії (USMF), член EANS, досвід понад 35 років, засновник Revimed PLUS+."
   }
 };
 

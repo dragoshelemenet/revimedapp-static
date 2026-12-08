@@ -27,7 +27,7 @@ export default function FizioterapieCiocanaChisinauPage() {
     "Electroterapie și neurostimulare: Electroforeză medicamentoasă, Amplipuls-4/5/6, Electrosomn-3/4T, Transair TES, Bi-LENAR, MDM (100 MDL / 30 min);",
     "Magnetoterapie, laserterapie Spectr-LC, fototerapie Bioptron, Lampa Solux, ultrasunete și Darsonvalizare (100 MDL / 30 min);",
     "Masaj terapeutic profund (200 MDL / 60 min), pat cu pietre de jad, vibromasaj KDJ (100 MDL / 30 min) și kinetoterapie (250 MDL);",
-    "Recuperare pentru dureri de spate, hernie de disc, sciatică, post-AVC, gonartroză, coxartroză, scolioză și recuperare pediatrică;",
+    "Recuperare pentru dureri de spate, hernie de disc, sciatică, post-AVC, gonartroză, coxartroză, scolioză și neuropatii;",
     "Acupunctură, reflexoterapie, peșteră de sare (100 MDL/oră) și băi curative cu nămol Saki (150 MDL/sesiune)."
    ]}
    approachHeading="Acces rapid cu transportul public în Ciocana (Str. Mircea cel Bătrân 13/2)"

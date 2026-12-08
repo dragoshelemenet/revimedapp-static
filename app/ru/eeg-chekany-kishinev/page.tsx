@@ -87,20 +87,12 @@ const props: LocalLandingProps = {
       "label": "ЭЭГ в Кишинёве"
     },
     {
-      "href": "/ru/eeg-detyam-kishinev/",
-      "label": "ЭЭГ детям"
-    },
-    {
       "href": "/ru/kartirovanie-mozga-kishinev/",
       "label": "3D-картирование мозга"
     },
     {
       "href": "/ru/meditsinskiy-tsentr-chekany-kishinev/",
       "label": "Медицинский центр на Чеканах"
-    },
-    {
-      "href": "/ru/detskiy-nevrolog-chekany-kishinev/",
-      "label": "Детский невролог на Чеканах"
     }
   ]
 };

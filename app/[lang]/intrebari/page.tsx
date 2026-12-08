@@ -26,7 +26,7 @@ const faqData: Record<Exclude<Lang, "ro">, {
 }> = {
  en: {
   title: "Frequently Asked Questions | Revimed PLUS+",
-  metaDesc: "Frequently asked questions about neurology, neurosurgery, pediatric neurology, physiotherapy, indicative prices, and booking at Revimed PLUS+ Chișinău.",
+  metaDesc: "Frequently asked questions about neurology, neurosurgery, physiotherapy, indicative prices, and booking at Revimed PLUS+ Chișinău.",
   h1: "Frequently Asked Questions",
   lead: "Clear answers about consultations, bookings, indicative prices, individualized rehabilitation, physiotherapy, neurology, and neurosurgery at Revimed PLUS+.",
   summaryH2: "At a Glance",
@@ -90,13 +90,13 @@ const faqData: Record<Exclude<Lang, "ro">, {
     id: "specialitati-clinica",
     category: "clinica",
     question: "What specialties and equipment does Revimed PLUS+ offer?",
-    answer: "Neurology, neurosurgery, pediatric neurology (Dr. Igor Revenco, 35+ years experience, EANS member), functional diagnostics (19-channel EEG 1600 MDL, AMP 117 indices 1000 MDL, REG 500 MDL, electrospondylography 500 MDL), and medical rehabilitation across 25 physiotherapy devices."
+    answer: "Neurology and neurosurgery (Dr. Igor Revenco, 35+ years experience, EANS member), functional diagnostics (19-channel EEG 1600 MDL, AMP 117 indices 1000 MDL, REG 500 MDL, electrospondylography 500 MDL), and medical rehabilitation across 25 physiotherapy devices."
    }
   ]
  },
  ru: {
   title: "Частые вопросы (FAQ) | Revimed PLUS+",
-  metaDesc: "Ответы на частые вопросы о консультациях невролога, нейрохирурга, детского невролога, ЭЭГ, физиотерапии и ценах в Revimed PLUS+ Кишинёв (Чеканы).",
+  metaDesc: "Ответы на частые вопросы о консультациях невролога, нейрохирурга, ЭЭГ, физиотерапии и ценах в Revimed PLUS+ Кишинёв (Чеканы).",
   h1: "Частые вопросы",
   lead: "Понятные ответы о консультациях, записи, ориентировочных ценах, индивидуальной реабилитации, физиотерапии, неврологии и нейрохирургии в Revimed PLUS+.",
   summaryH2: "Коротко о главном",
@@ -159,14 +159,14 @@ const faqData: Record<Exclude<Lang, "ro">, {
    {
     id: "specialitati-clinica",
     category: "clinica",
-    question: "На чём специализируется клиника и принимаете ли вы детей?",
-    answer: "Неврология для взрослых и детей (детский невролог), нейрохирургия (д-р Игорь Ревенко, высшая категория, член EANS, 35+ лет опыта), функциональная диагностика (ЭЭГ 1600 MDL, АМП 117 показателей 1000 MDL, РЭГ 500 MDL, электроспондилография 500 MDL) и физиотерапия на 25 аппаратах."
+    question: "На чём специализируется клиника?",
+    answer: "Неврология, нейрохирургия (д-р Игорь Ревенко, доктор нейрохирургии, член EANS, 35+ лет опыта), функциональная диагностика (ЭЭГ 1600 MDL, АМП 117 показателей 1000 MDL, РЭГ 500 MDL, электроспондилография 500 MDL) и физиотерапия на 25 аппаратах."
    }
   ]
  },
  ua: {
   title: "Часті питання (FAQ) | Revimed PLUS+",
-  metaDesc: "Відповіді на часті питання про консультації невролога, нейрохірурга, дитячого невролога, ЕЕГ, фізіотерапію та ціни в Revimed PLUS+ Кишинів (Чокана).",
+  metaDesc: "Відповіді на часті питання про консультації невролога, нейрохірурга, ЕЕГ, фізіотерапію та ціни в Revimed PLUS+ Кишинів (Чокана).",
   h1: "Часті питання",
   lead: "Зрозумілі відповіді про консультації, запис, орієнтовні ціни, індивідуальну реабілітацію, фізіотерапію, неврологію та нейрохірургію в Revimed PLUS+.",
   summaryH2: "Коротко про головне",
@@ -229,8 +229,8 @@ const faqData: Record<Exclude<Lang, "ro">, {
    {
     id: "specialitati-clinica",
     category: "clinica",
-    question: "На чому спеціалізується клініка і чи приймаєте ви дітей?",
-    answer: "Неврологія для дорослих і дітей (дитячий невролог), нейрохірургія (д-р Ігор Ревенко, вища категорія, член EANS, 35+ років досвіду), функціональна діагностика (ЕЕГ 1600 MDL, АМП 117 показників 1000 MDL, РЕГ 500 MDL, електроспондилографія 500 MDL) та фізіотерапія на 25 апаратах."
+    question: "На чому спеціалізується клініка?",
+    answer: "Неврологія, нейрохірургія (д-р Ігор Ревенко, доктор нейрохірургії, член EANS, 35+ років досвіду), функціональна діагностика (ЕЕГ 1600 MDL, АМП 117 показників 1000 MDL, РЕГ 500 MDL, електроспондилографія 500 MDL) та фізіотерапія на 25 апаратах."
    }
   ]
  }
@@ -292,10 +292,10 @@ export default async function LocalizedQuestionsPage({ params }: Props) {
      </div>
      <p style={{ margin: 0 }}>
       {lang === "ru"
-       ? "Официальные ответы для пациентов медицинского центра Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2, Пн - Пт 09:00 - 15:00): первичный приём невролога, нейрохирурга или детского невролога д-ра Игоря Ревенко (35+ лет стажа, доктор нейрохирургии USMF, член EANS) стоит 500 MDL (повторный: 400 MDL); функциональная диагностика включает ЭЭГ 19 каналов (1600 MDL), 3D-картирование мозга (600 MDL), РЭГ RHEOTEST (500 MDL), ЭХО-ЭГ (250 MDL), ЭСГ (500 MDL) и АМП 117 показателей (1000 MDL); аппаратная физиотерапия на 25 аппаратах: 100 MDL / 30 мин. Запись: 022 60 50 60."
+       ? "Официальные ответы для пациентов медицинского центра Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2, Пн - Пт 09:00 - 15:00): первичный приём невролога или нейрохирурга д-ра Игоря Ревенко (35+ лет стажа, доктор нейрохирургии USMF, член EANS) стоит 500 MDL (повторный: 400 MDL); функциональная диагностика включает ЭЭГ 19 каналов (1600 MDL), 3D-картирование мозга (600 MDL), РЭГ RHEOTEST (500 MDL), ЭХО-ЭГ (250 MDL), ЭСГ (500 MDL) и АМП 117 показателей (1000 MDL); аппаратная физиотерапия на 25 аппаратах: 100 MDL / 30 мин. Запись: 022 60 50 60."
        : lang === "ua"
-         ? "Офіційні відповіді для пацієнтів медичного центру Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2, Пн - Пт 09:00 - 15:00): первинний прийом невролога, нейрохірурга або дитячого невролога д-ра Ігоря Ревенка (35+ років стажу, доктор нейрохірургії USMF, член EANS) коштує 500 MDL (повторний: 400 MDL); функціональна діагностика включає ЕЕГ 19 каналів (1600 MDL), 3D-картування мозку (600 MDL), РЕГ RHEOTEST (500 MDL), ЕХО-ЕГ (250 MDL), ЕСГ (500 MDL) та АМП 117 показників (1000 MDL); апаратна фізіотерапія на 25 апаратах: 100 MDL / 30 хв. Запис: 022 60 50 60."
-         : "Official patient FAQ for Revimed PLUS+ Medical Center (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Mon - Fri 09:00 - 15:00): primary neurology, neurosurgery, or pediatric neurology consultation with Dr. Igor Revenco (35+ years experience, PhD in Neurosurgery, EANS member) costs 500 MDL (follow-up: 400 MDL); functional diagnostics include 19-channel EEG (1600 MDL), 3D Brain Mapping (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL), and AMP 117 analyzer (1000 MDL); physiotherapy across 25 medical devices costs 100 MDL / 30 min. Phone: 022 60 50 60."}
+         ? "Офіційні відповіді для пацієнтів медичного центру Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2, Пн - Пт 09:00 - 15:00): первинний прийом невролога або нейрохірурга д-ра Ігоря Ревенка (35+ років стажу, доктор нейрохірургії USMF, член EANS) коштує 500 MDL (повторний: 400 MDL); функціональна діагностика включає ЕЕГ 19 каналів (1600 MDL), 3D-картування мозку (600 MDL), РЕГ RHEOTEST (500 MDL), ЕХО-ЕГ (250 MDL), ЕСГ (500 MDL) та АМП 117 показників (1000 MDL); апаратна фізіотерапія на 25 апаратах: 100 MDL / 30 хв. Запис: 022 60 50 60."
+         : "Official patient FAQ for Revimed PLUS+ Medical Center (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Mon - Fri 09:00 - 15:00): primary neurology or neurosurgery consultation with Dr. Igor Revenco (35+ years experience, PhD in Neurosurgery, EANS member) costs 500 MDL (follow-up: 400 MDL); functional diagnostics include 19-channel EEG (1600 MDL), 3D Brain Mapping (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL), and AMP 117 analyzer (1000 MDL); physiotherapy across 25 medical devices costs 100 MDL / 30 min. Phone: 022 60 50 60."}
      </p>
     </aside>
     <ReadingCard>

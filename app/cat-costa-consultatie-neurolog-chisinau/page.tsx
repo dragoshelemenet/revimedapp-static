@@ -18,11 +18,11 @@ const props: LocalLandingProps = {
   "crumbLabel": "Cât costă consultația la neurolog",
   "h1": "Cât Costă o Consultație la Neurolog în Chișinău: Prețuri 2026 în MDL",
   "lead": "Răspuns direct și complet: ce plătești pentru consultația la neurolog, ce teste sunt incluse în examenul neurologic, la ce să te aștepți din investigații și fizioterapie, cu tarifele Revimed PLUS+ din Ciocana.",
-  "directAnswer": "La Revimed PLUS+ din Ciocana, Chișinău (Str. Mircea cel Bătrân 13/2), consultația primară la neurolog, neurochirurg sau neuropediatru cu Dr. Igor Revenco (doctor în neurochirurgie USMF, 35+ ani experiență, membru EANS) costă 500 MDL, iar controlul repetat 400 MDL, mai accesibil decât media clinicilor private din Chișinău (600-800 MDL). Investigațiile se tarifază separat: EEG 19 canale 1600 MDL, cartografiere 3D 600 MDL, REG Rheotest 500 MDL, EHO-EG 250 MDL, AMP 1000 MDL. Fizioterapie aparat: 100 MDL / 30 min. Programări: 022 60 50 60.",
+  "directAnswer": "La Revimed PLUS+ din Ciocana, Chișinău (Str. Mircea cel Bătrân 13/2), consultația primară la neurolog sau neurochirurg cu Dr. Igor Revenco (doctor în neurochirurgie USMF, 35+ ani experiență, membru EANS) costă 500 MDL, iar controlul repetat 400 MDL, mai accesibil decât media clinicilor private din Chișinău (600-800 MDL). Investigațiile se tarifază separat: EEG 19 canale 1600 MDL, cartografiere 3D 600 MDL, REG Rheotest 500 MDL, EHO-EG 250 MDL, AMP 1000 MDL. Fizioterapie aparat: 100 MDL / 30 min. Programări: 022 60 50 60.",
   "introParagraph": "Prețul unei consultații la neurolog în Chișinău diferă între clinici (de obicei între 400 și 850 MDL), în funcție de gradul medicului, experiență și investigațiile incluse. Aici găsești tarifele publice complete ale Centrului Medical Revimed PLUS+ din Ciocana, ca să știi exact ce include consultația și cât costă fiecare pas.",
   "symptomsHeading": "Ce prețuri trebuie să știi înainte de vizită",
   "symptoms": [
-    "Consultație primară neurolog, neurochirurg sau neuropediatru: 500 MDL",
+    "Consultație primară neurolog sau neurochirurg: 500 MDL",
     "Consultație repetată (control): 400 MDL",
     "EEG 19 canale: 1600 MDL; cartografiere cerebrală 3D: 600 MDL",
     "REG Rheotest: 500 MDL; EHO-EG: 250 MDL; Electrospondilografie ESG: 500 MDL; analizator AMP: 1000 MDL",

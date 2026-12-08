@@ -72,10 +72,6 @@ export default function RuKartirovanieMozgaKishinevPage() {
         "label": "ЭЭГ Кишинёв (1600 MDL)"
     },
     {
-        "href": "/ru/eeg-detyam-kishinev/",
-        "label": "ЭЭГ детям Кишинёв"
-    },
-    {
         "href": "/ru/reoentsefalografiya-kishinev/",
         "label": "РЭГ сосудов (500 MDL)"
     },

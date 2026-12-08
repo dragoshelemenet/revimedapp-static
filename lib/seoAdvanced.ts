@@ -42,7 +42,7 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
  ro: {
   home: {
    title: "Centru Medical Ciocana, Chișinău: Neurologie",
-   description: "Revimed PLUS+: centru medical în Ciocana, Chișinău (Mircea cel Bătrân 13/2): neurolog, neuropediatru, neurochirurg, ecografie, ECG, EEG și fizioterapie."
+   description: "Revimed PLUS+: centru medical în Ciocana, Chișinău (Mircea cel Bătrân 13/2): neurolog, neurochirurg, ecografie, ECG, EEG și fizioterapie."
   },
   services: {
    title: "Servicii medicale Revimed PLUS+ în Chișinău",
@@ -64,7 +64,7 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
  en: {
   home: {
    title: "Ciocana Medical Center Chișinău | Revimed",
-   description: "Revimed PLUS+ Medical Center in Ciocana, Chișinău (13/2 Mircea cel Bătrân): adult & pediatric neurology, neurosurgery, ultrasound, ECG, EEG & physiotherapy."
+   description: "Revimed PLUS+ Medical Center in Ciocana, Chișinău (13/2 Mircea cel Bătrân): neurology, neurosurgery, ultrasound, ECG, EEG & physiotherapy."
   },
   services: {
    title: "Medical services at Revimed PLUS+ Chisinau",
@@ -86,7 +86,7 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
  ru: {
   home: {
    title: "Медцентр Чеканы, Кишинёв: Невролог, УЗИ",
-   description: "Медицинский центр Revimed PLUS+ на Чеканах, Кишинёв (ул. Мирча чел Бэтрын 13/2): взрослый и детский невролог, нейрохирург, УЗИ, ЭКГ, ЭЭГ и физиотерапия."
+   description: "Медицинский центр Revimed PLUS+ на Чеканах, Кишинёв (ул. Мирча чел Бэтрын 13/2): невролог, нейрохирург, УЗИ, ЭКГ, ЭЭГ и физиотерапия."
   },
   services: {
    title: "Медицинские услуги Revimed PLUS+ в Кишиневе",
@@ -108,7 +108,7 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
  ua: {
   home: {
    title: "Медцентр Чекани, Кишинів: Невролог, УЗД",
-   description: "Медичний центр Revimed PLUS+ на Чеканах, Кишинів (вул. Мірча чел Бетрин 13/2): дорослий та дитячий невролог, нейрохірург, УЗД, ЕКГ, ЕЕГ та фізіотерапія."
+   description: "Медичний центр Revimed PLUS+ на Чеканах, Кишинів (вул. Мірча чел Бетрин 13/2): невролог, нейрохірург, УЗД, ЕКГ, ЕЕГ та фізіотерапія."
   },
   services: {
    title: "Медичні послуги Revimed PLUS+ у Кишиневі",

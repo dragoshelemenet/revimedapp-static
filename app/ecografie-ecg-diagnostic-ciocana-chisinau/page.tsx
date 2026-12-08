@@ -127,8 +127,8 @@ export default function EcografieEcgDiagnosticCiocanaChisinauPage() {
         "a": "Luni-Vineri între 09:00 și 15:00 pe str. Mircea cel Bătrân 13/2."
     },
     {
-        "q": "Aveți și ecografie pentru copii?",
-        "a": "Da, examinările ecografice și neurologice pediatrice sunt disponibile prin programare prealabilă."
+        "q": "Este necesară programarea prealabilă pentru ecografie sau ECG?",
+        "a": "Da, examinările ecografice, ECG și evaluările neurologice sunt disponibile cu programare prealabilă telefonică."
     }
 ]}
    relatedLinks={[

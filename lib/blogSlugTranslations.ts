@@ -26,12 +26,6 @@ export const blogSlugGroups: Record<string, Record<Lang, string>> = {
     ru: "golovnye-boli-migreni-golovokruzhenie-nevrolog-kishinev",
     ua: "holovni-boli-mihreni-zapamorochennya-nevroloh-kyshyniv"
   },
-  pediatricNeuro: {
-    ro: "neuropediatru-chisinau-cand-are-nevoie-copilul-de-consultatie",
-    en: "pediatric-neurologist-chisinau-when-your-child-needs-consultation",
-    ru: "detskiy-nevrolog-kishinev-kogda-pokazat-rebenka-vrachu",
-    ua: "dytyachyy-nevroloh-kyshyniv-koly-pokazaty-dytynu-likaryu"
-  },
   postStrokeRehab: {
     ro: "recuperare-dupa-avc-chisinau-neurolog-fizioterapie",
     en: "post-stroke-rehabilitation-chisinau-neurology-physiotherapy",
@@ -86,12 +80,6 @@ export const blogSlugGroups: Record<string, Record<Lang, string>> = {
     ru: "sheynyy-osteohondroz-golovokruzhenie-shum-v-ushah-reg-kishinev",
     ua: "shyynyy-osteohondroz-zapamorochennya-shum-u-vuhah-kyshyniv"
   },
-  pediatricTicsSchool: {
-    ro: "ticuri-nervoase-hiperexcitabilitate-dezadaptare-scolara-copii-chisinau",
-    en: "nervous-tics-hyperexcitability-children-eeg-pediatric-neurologist-chisinau",
-    ru: "nervnye-tiki-gipervozbudimost-u-detey-eeg-detskiy-nevrolog-kishinev",
-    ua: "nervovi-tyky-pidvyshchena-zbudlyvist-u-ditey-eeg-nevroloh-kyshyniv"
-  },
   endorphinsSerotoninTes: {
     ro: "endorfine-serotonina-dopamina-stres-depresie-transair-tes-chisinau",
     en: "boost-endorphins-serotonin-dopamine-transair-tes-electrosleep-chisinau",
@@ -134,24 +122,6 @@ export const blogSlugGroups: Record<string, Record<Lang, string>> = {
     ru: "bolezn-parkinsona-narusheniya-pamyati-nevrolog-reabilitaciya-kishinev",
     ua: "khvoroba-parkinsona-porushennya-pamyati-nevroloh-kyshyniv"
   },
-  childStutteringAdhd: {
-    ro: "logonevroza-balbaiala-adhd-anxietate-copii-eeg-electrosomn-chisinau",
-    en: "childhood-stuttering-adhd-anxiety-eeg-electrosleep-chisinau",
-    ru: "logonevroz-zaikanie-sdvg-trevozhnost-u-detey-eeg-elektroson-kishinev",
-    ua: "lohonevroz-zayikannya-rduh-tryvozhnist-u-ditey-eeg-elektroson-kyshyniv"
-  },
-  pediatricHeadTraumaNeuroendocrine: {
-    ro: "lovitura-la-cap-copil-modificari-hormonale-tsh-cortizol-comotie-chisinau",
-    en: "child-head-injury-concussion-tsh-cortisol-neuroendocrine-recovery-chisinau",
-    ru: "travma-golovy-u-rebenka-sotryasenie-ttg-kortizol-nevrolog-kishinev",
-    ua: "travma-holovy-u-dytyny-strus-tth-kortyzol-nevroloh-kyshyniv"
-  },
-  pediatricAsdEegUsfm2024: {
-    ro: "autism-tsa-intarziere-vorbire-copii-eeg-neuropediatru-usmf-chisinau",
-    en: "autism-asd-speech-delay-children-eeg-pediatric-neurologist-chisinau",
-    ru: "autizm-ras-zaderzhka-rechi-deti-eeg-detskiy-nevrolog-kishinev",
-    ua: "autyzm-ras-zatrymka-movlennya-dity-eeg-dytyachyy-nevroloh-kyshyniv"
-  },
   discHerniaConservativeVsSurgery: {
     ro: "hernie-de-disc-l4-l5-l5-s1-fara-operatie-vs-neurochirurg-chisinau",
     en: "disc-herniation-l4-l5-l5-s1-non-surgical-vs-neurosurgeon-chisinau",
@@ -175,12 +145,6 @@ export const blogSlugGroups: Record<string, Record<Lang, string>> = {
     en: "numbness-hands-feet-neuropathy-b12-carpal-tunnel-spine-chisinau",
     ru: "onemenie-ruk-i-nog-neyropatiya-b12-tunnelnyy-sindrom-pozvonochnik-kishinev",
     ua: "oniminnya-ruk-i-nih-neyropatiya-b12-tunelnyy-syndrom-khrebet-kyshyniv"
-  },
-  febrileSeizuresParentsEeg: {
-    ro: "convulsii-febrile-copii-prim-ajutor-cand-se-face-eeg-chisinau",
-    en: "febrile-seizures-children-first-aid-when-eeg-needed-chisinau",
-    ru: "febrilnye-sudorogi-u-detey-pervaya-pomoshch-kogda-nuzhna-eeg-kishinev",
-    ua: "febrylni-sudomy-u-ditey-persha-dopomoha-koly-potribna-eeg-kyshyniv"
   },
   migraineAuraVsOveruseHeadache: {
     ro: "migrena-cu-aura-vs-cefalee-abuz-medicamentos-neurolog-chisinau",
@@ -223,12 +187,6 @@ export const blogSlugGroups: Record<string, Record<Lang, string>> = {
     en: "sciatica-vs-piriformis-syndrome-lumbar-herniation-chisinau",
     ru: "ishias-ili-sindrom-grushevidnoy-myshtsy-gryzha-l5-s1-kishinev",
     ua: "ishias-chy-syndrom-hrushopodibnoho-m-yaza-hryzha-l5-s1-kyshyniv"
-  },
-  speechDelayVsAutismEeg: {
-    ro: "intarziere-vorbire-copii-vs-autism-semne-neurolog-pediatru-chisinau",
-    en: "toddler-speech-delay-vs-autism-signs-eeg-pediatric-neurologist-chisinau",
-    ru: "zaderzhka-rechi-u-detey-ili-autizm-priznaki-eeg-nevrolog-kishinev",
-    ua: "zatrymka-movlennya-u-ditey-chy-autyzm-oznaky-eeg-nevroloh-kyshyniv"
   }
 };
 
