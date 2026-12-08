@@ -138,7 +138,7 @@ export default function QuestionsPage() {
       <span className="rm-citable-date">12 Întrebări esențiale · Tarife 2026</span>
      </div>
      <p style={{ margin: 0 }}>
-      Întrebări frecvente și răspunsuri clinice oficiale pentru pacienții Centrului Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Luni - Vineri 09:00 - 15:00): consultația primară de neurologie, neurochirurgie sau neuropediatrie cu Dr. Igor Revenco (35+ ani experiență, doctor în neurochirurgie USMF, membru EANS) costă 500 MDL (control repetat: 400 MDL); diagnosticul funcțional include EEG 19 canale (1600 MDL), Cartografiere 3D (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (350 MDL), ESG (350 MDL) și AMP 117 indici (1600 MDL); ședințele de fizioterapie pe 25 de aparate costă 100 MDL / 30 min. Programări: 022 60 50 60.
+      Întrebări frecvente și răspunsuri clinice oficiale pentru pacienții Centrului Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Luni - Vineri 09:00 - 15:00): consultația primară de neurologie, neurochirurgie sau neuropediatrie cu Dr. Igor Revenco (35+ ani experiență, doctor în neurochirurgie USMF, membru EANS) costă 500 MDL (control repetat: 400 MDL); diagnosticul funcțional include EEG 19 canale (1600 MDL), Cartografiere 3D (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL) și AMP 117 indici (1000 MDL); ședințele de fizioterapie pe 25 de aparate costă 100 MDL / 30 min. Programări: 022 60 50 60.
      </p>
     </aside>
     <ReadingCard>
@@ -185,9 +185,15 @@ export default function QuestionsPage() {
     </ReadingCard>
 
     <ReadingCard>
-     <h2>Ghiduri clinice și consultații frecvente în Chișinău</h2>
+     <h2>Ghiduri clinice, Centru Medical Ciocana și întrebări căutate frecvent</h2>
      <div className="rm-quick-links-bar" style={{ marginTop: 10 }}>
-      {RO_CLINICAL_PAGES.slice(0, 24).map((cp) => (
+      <Link href="/centru-medical-ciocana-chisinau/" className="btn btn-outline-primary btn-sm">Centru Medical Ciocana</Link>
+      <Link href="/cat-costa-consultatie-neurolog-chisinau/" className="btn btn-outline-primary btn-sm">Cât costă consultația (500 MDL)</Link>
+      <Link href="/programare-neurolog-fara-bilet-trimitere-chisinau/" className="btn btn-outline-primary btn-sm">Programare fără trimitere</Link>
+      <Link href="/neurolog-sau-neurochirurg-ce-medic-aleg-chisinau/" className="btn btn-outline-primary btn-sm">Neurolog sau Neurochirurg</Link>
+      <Link href="/cand-merg-la-neurolog-simptome-chisinau/" className="btn btn-outline-primary btn-sm">Când merg la neurolog</Link>
+      <Link href="/hernie-de-disc-operatie-sau-fizioterapie-chisinau/" className="btn btn-outline-primary btn-sm">Hernie: operație sau fizioterapie</Link>
+      {RO_CLINICAL_PAGES.slice(0, 18).map((cp) => (
        <Link key={cp.href} href={cp.href} className="btn btn-outline-primary btn-sm">
         {cp.label}
        </Link>

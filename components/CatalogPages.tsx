@@ -64,12 +64,12 @@ export function CatalogList({base, labels, items}: Props & {items: Item[]}) {
     </div>
     <p style={{ margin: 0 }}>
      {base.startsWith("/en")
-      ? `Revimed PLUS+ Medical Center in Chișinău (Str. Mircea cel Bătrân 13/2, Ciocana) provides ${items.length} core medical directions led by Dr. Igor Revenco (35+ years experience, EANS member): neurology and neurosurgery consultations (500 MDL primary, 400 MDL follow-up), functional diagnostics (EEG 1600 MDL, REG RHEOTEST 500 MDL, AMP 1600 MDL), and physiotherapy rehabilitation (from 100 MDL / 30 min). Direct phone booking: 022 60 50 60.`
+      ? `Revimed PLUS+ Medical Center in Chișinău (Str. Mircea cel Bătrân 13/2, Ciocana) provides ${items.length} core medical directions led by Dr. Igor Revenco (35+ years experience, EANS member): neurology and neurosurgery consultations (500 MDL primary, 400 MDL follow-up), functional diagnostics (EEG 1600 MDL, REG RHEOTEST 500 MDL, AMP 1000 MDL), and physiotherapy rehabilitation (from 100 MDL / 30 min). Direct phone booking: 022 60 50 60.`
       : base.startsWith("/ru")
-        ? `Медицинский центр Revimed PLUS+ в Кишинёве (Чеканы, ул. Мирча чел Бэтрын 13/2) объединяет ${items.length} профильных направлений под руководством д-ра Игоря Ревенко (35+ лет опыта, член EANS): консультации невролога и нейрохирурга (500 MDL первичная, 400 MDL повторная), функциональную диагностику (ЭЭГ 1600 MDL, РЭГ RHEOTEST 500 MDL, АМП 1600 MDL) и физиотерапию (от 100 MDL / 30 мин). Запись: 022 60 50 60.`
+        ? `Медицинский центр Revimed PLUS+ в Кишинёве (Чеканы, ул. Мирча чел Бэтрын 13/2) объединяет ${items.length} профильных направлений под руководством д-ра Игоря Ревенко (35+ лет опыта, член EANS): консультации невролога и нейрохирурга (500 MDL первичная, 400 MDL повторная), функциональную диагностику (ЭЭГ 1600 MDL, РЭГ RHEOTEST 500 MDL, АМП 1000 MDL) и физиотерапию (от 100 MDL / 30 мин). Запись: 022 60 50 60.`
         : base.startsWith("/ua")
-          ? `Медичний центр Revimed PLUS+ у Кишиневі (Чокана, вул. Мірча чел Бетрин 13/2) об’єднує ${items.length} профільних напрямів під керівництвом д-ра Ігоря Ревенка (35+ років досвіду, член EANS): консультації невролога та нейрохірурга (500 MDL первинна, 400 MDL повторна), функціональну діагностику (ЕЕГ 1600 MDL, РЕГ RHEOTEST 500 MDL, АМП 1600 MDL) та фізіотерапію (від 100 MDL / 30 хв). Запис: 022 60 50 60.`
-          : `Centrul Medical Revimed PLUS+ din Chișinău (sectorul Ciocana, Str. Mircea cel Bătrân 13/2) reunește ${items.length} direcții clinice coordonate de Dr. Igor Revenco (35+ ani experiență, membru EANS): consultații neurologice și neurochirurgicale (500 MDL primară, 400 MDL repetată), diagnostic funcțional (EEG 1600 MDL, REG RHEOTEST 500 MDL, AMP 1600 MDL) și fizioterapie cu aparataj (100 MDL / 30 min). Programări: 022 60 50 60.`}
+          ? `Медичний центр Revimed PLUS+ у Кишиневі (Чокана, вул. Мірча чел Бетрин 13/2) об’єднує ${items.length} профільних напрямів під керівництвом д-ра Ігоря Ревенка (35+ років досвіду, член EANS): консультації невролога та нейрохірурга (500 MDL первинна, 400 MDL повторна), функціональну діагностику (ЕЕГ 1600 MDL, РЕГ RHEOTEST 500 MDL, АМП 1000 MDL) та фізіотерапію (від 100 MDL / 30 хв). Запис: 022 60 50 60.`
+          : `Centrul Medical Revimed PLUS+ din Chișinău (sectorul Ciocana, Str. Mircea cel Bătrân 13/2) reunește ${items.length} direcții clinice coordonate de Dr. Igor Revenco (35+ ani experiență, membru EANS): consultații neurologice și neurochirurgicale (500 MDL primară, 400 MDL repetată), diagnostic funcțional (EEG 1600 MDL, REG RHEOTEST 500 MDL, AMP 1000 MDL) și fizioterapie cu aparataj (100 MDL / 30 min). Programări: 022 60 50 60.`}
     </p>
    </aside>
    <SmartCatalogGrid
@@ -92,7 +92,7 @@ function getDetailLinks(base: string) {
 }
 
 function getCatalogItemFee(slug: string, isEquipment: boolean, priceBadge: string | undefined, lang: Lang): string {
- if (slug === "aparat-amp") return "1600 MDL";
+ if (slug === "aparat-amp") return "1000 MDL";
  if (slug === "rheotest") return "500 MDL";
  if (priceBadge) return priceBadge;
  if (isEquipment) {

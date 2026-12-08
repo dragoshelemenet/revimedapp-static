@@ -35,14 +35,14 @@ export const clinicSeo = {
  address: "Str. Mircea cel Bătrân 13/2",
  phone: "022 60 50 60",
  phone2: "+373 79 422 908",
- hours: "Luni–Vineri: 09:00–15:00"
+ hours: "Luni-Vineri: 09:00-15:00"
 };
 
 export const pageSeoText: Record<Lang, Record<string, { title: string; description: string }>> = {
  ro: {
   home: {
-   title: "Centru medical neurologie, recuperare și fizioterapie în Chișinău",
-   description: "Centrul Medical Revimed PLUS+ din Chișinău, Ciocana: consultații neurologice, neurochirurgie, recuperare medicală, fizioterapie, diagnostic funcțional, electroterapie și terapie balneară."
+   title: "Centru Medical Ciocana, Chișinău: Neurologie",
+   description: "Revimed PLUS+: centru medical în Ciocana, Chișinău (Mircea cel Bătrân 13/2): neurolog, neuropediatru, neurochirurg, ecografie, ECG, EEG și fizioterapie."
   },
   services: {
    title: "Servicii medicale Revimed PLUS+ în Chișinău",
@@ -53,8 +53,8 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
    description: "Prețuri orientative pentru consultații neurologice, neurochirurgie, fizioterapie, recuperare, diagnostic funcțional și terapii la Revimed PLUS+ Chișinău."
   },
   contact: {
-   title: "Contact Revimed PLUS+ Chișinău",
-   description: "Programează o consultație la Revimed PLUS+ Chișinău, Ciocana. Telefon, adresă, program de lucru și hartă."
+   title: "Contact Centru Medical Ciocana Chișinău",
+   description: "Programări la Centrul Medical Revimed PLUS+ din Ciocana, Chișinău (str. Mircea cel Bătrân 13/2). Telefon 022 60 50 60, program, hartă și rute transport Ciocana."
   },
   apps: {
    title: "Teste și instrumente medicale educaționale",
@@ -63,8 +63,8 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
  },
  en: {
   home: {
-   title: "Neurologist, Neurosurgeon & Physiotherapy Chișinău (Ciocana)",
-   description: "Revimed PLUS+ Medical Center in Chișinău: adult & pediatric neurology, neurosurgery (Dr. Igor Revenco, 35+ years experience), physiotherapy, 25 rehab devices & functional diagnostics."
+   title: "Ciocana Medical Center Chișinău | Revimed",
+   description: "Revimed PLUS+ Medical Center in Ciocana, Chișinău (13/2 Mircea cel Bătrân): adult & pediatric neurology, neurosurgery, ultrasound, ECG, EEG & physiotherapy."
   },
   services: {
    title: "Medical services at Revimed PLUS+ Chisinau",
@@ -75,8 +75,8 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
    description: "Indicative prices for neurology, neurosurgery, physiotherapy, recovery, functional diagnostics and therapies at Revimed PLUS+ Chisinau."
   },
   contact: {
-   title: "Contact Revimed PLUS+ Chisinau",
-   description: "Book a consultation at Revimed PLUS+ Chisinau. Phone, address, opening hours and map."
+   title: "Contact Ciocana Medical Center Chișinău",
+   description: "Book an appointment at Revimed PLUS+ Medical Center in Ciocana, Chișinău (13/2 Mircea cel Bătrân St). Phone 022 60 50 60, hours, map & transit routes."
   },
   apps: {
    title: "Educational medical tests and tools",
@@ -85,8 +85,8 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
  },
  ru: {
   home: {
-   title: "Невролог, Нейрохирург и Физиотерапия Кишинёв (Чеканы)",
-   description: "Медицинский центр Revimed PLUS+ в Кишинёве (Чеканы): взрослый и детский невролог, нейрохирург д-р Игорь Ревенко (опыт 35+ лет), физиотерапия, 25 аппаратов реабилитации и диагностика."
+   title: "Медцентр Чеканы, Кишинёв: Невролог, УЗИ",
+   description: "Медицинский центр Revimed PLUS+ на Чеканах, Кишинёв (ул. Мирча чел Бэтрын 13/2): взрослый и детский невролог, нейрохирург, УЗИ, ЭКГ, ЭЭГ и физиотерапия."
   },
   services: {
    title: "Медицинские услуги Revimed PLUS+ в Кишиневе",
@@ -97,8 +97,8 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
    description: "Ориентировочные цены на консультации, физиотерапию, восстановление, диагностику и процедуры в Revimed PLUS+ Кишинев."
   },
   contact: {
-   title: "Контакты Revimed PLUS+ Кишинев",
-   description: "Запишитесь на консультацию в Revimed PLUS+ Кишинев. Телефон, адрес, часы работы и карта."
+   title: "Контакты Медцентр Чеканы Кишинёв",
+   description: "Запись в медцентр Revimed PLUS+ на Чеканах, Кишинёв (ул. Мирча чел Бэтрын 13/2). Телефон 022 60 50 60, график работы, карта и транспорт."
   },
   apps: {
    title: "Образовательные медицинские тесты и инструменты",
@@ -107,8 +107,8 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
  },
  ua: {
   home: {
-   title: "Невролог, Нейрохірург та Фізіотерапія Кишинів (Чекани)",
-   description: "Медичний центр Revimed PLUS+ у Кишиневі (Чекани): дорослий і дитячий невролог, нейрохірург д-р Ігор Ревенко (досвід 35+ років), фізіотерапія, 25 апаратів реабілітації та діагностика."
+   title: "Медцентр Чекани, Кишинів: Невролог, УЗД",
+   description: "Медичний центр Revimed PLUS+ на Чеканах, Кишинів (вул. Мірча чел Бетрин 13/2): дорослий та дитячий невролог, нейрохірург, УЗД, ЕКГ, ЕЕГ та фізіотерапія."
   },
   services: {
    title: "Медичні послуги Revimed PLUS+ у Кишиневі",
@@ -119,8 +119,8 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
    description: "Орієнтовні ціни на консультації, фізіотерапію, відновлення, діагностику та процедури в Revimed PLUS+ Кишинів."
   },
   contact: {
-   title: "Контакти Revimed PLUS+ Кишинів",
-   description: "Запишіться на консультацію в Revimed PLUS+ Кишинів. Телефон, адреса, години роботи та карта."
+   title: "Контакти Медцентр Чекани Кишинів",
+   description: "Запис до медцентру Revimed PLUS+ на Чеканах, Кишинів (вул. Мірча чел Бетрин 13/2). Телефон 022 60 50 60, графік роботи, карта і транспорт."
   },
   apps: {
    title: "Освітні медичні тести та інструменти",
