@@ -87,20 +87,12 @@ const props: LocalLandingProps = {
       "label": "EEG Chișinău"
     },
     {
-      "href": "/eeg-copii-chisinau/",
-      "label": "EEG copii"
-    },
-    {
       "href": "/cartografierea-creierului-chisinau/",
       "label": "Cartografiere cerebrală 3D"
     },
     {
       "href": "/centru-medical-ciocana-chisinau/",
       "label": "Centru medical Ciocana"
-    },
-    {
-      "href": "/neuropediatru-ciocana-chisinau/",
-      "label": "Neuropediatru Ciocana"
     }
   ]
 };

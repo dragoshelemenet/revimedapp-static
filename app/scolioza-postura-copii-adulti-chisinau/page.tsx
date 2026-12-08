@@ -80,8 +80,8 @@ export default function ScoliozaPosturaCopiiAdultiChisinauPage() {
         "label": "Masaj Terapeutic"
     },
     {
-        "href": "/neuropediatru-chisinau/",
-        "label": "Neuropediatru Chișinău"
+        "href": "/neurolog-chisinau/",
+        "label": "Neurolog Chișinău"
     },
     {
         "href": "/preturi/",

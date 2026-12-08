@@ -30,7 +30,7 @@ const finderCopy: Record<
   }
 > = {
   ro: {
-    badge: "Orientare rapidă · Pacienți & Părinți",
+    badge: "Orientare rapidă · Consultații & Diagnostic",
     heading: "Nu știi ce consultație sau investigație ți se potrivește?",
     subtitle:
       "Alege simptomele de mai jos și vezi imediat recomandarea orientativă pentru consultație la Dr. Igor Revenco, investigația funcțională și tariful transparent.",
@@ -40,16 +40,6 @@ const finderCopy: Record<
     callBtn: "Sună acum: 022 60 50 60",
     pricesBtn: "Vezi toate prețurile (96)",
     groups: [
-      {
-        id: "pediatrie",
-        pill: "Copii · TSA / Vorbire / Somn",
-        title: "Neuropediatrie: întârziere de vorbire, TSA, ticuri, cefalee sau tulburări de somn la copii",
-        consultation: "Dr. Igor Revenco — Medic Neuropediatru, Neurochirurg consultant",
-        investigation: "EEG 19 canale pentru copii + evaluare neuropsihologică",
-        price: "Consultație 500 MDL · EEG 1600 MDL",
-        guideHref: "/autism-tsa-copii-neuropediatru-chisinau/",
-        guideLabel: "Ghid Neuropediatrie & TSA →"
-      },
       {
         id: "coloana",
         pill: "Coloană · Hernie / Sciatică",
@@ -83,7 +73,7 @@ const finderCopy: Record<
     ]
   },
   ru: {
-    badge: "Быстрый подбор · Взрослые и Дети",
+    badge: "Быстрый подбор · Приём и Диагностика",
     heading: "Не знаете, какая консультация или диагностика вам подходит?",
     subtitle:
       "Выберите симптомы ниже, чтобы сразу увидеть рекомендацию по приёму у д-ра Игоря Ревенко, нужное обследование и прозрачную стоимость.",
@@ -93,16 +83,6 @@ const finderCopy: Record<
     callBtn: "Позвонить: 022 60 50 60",
     pricesBtn: "Все цены (96 услуг)",
     groups: [
-      {
-        id: "pediatrie",
-        pill: "Дети · РАС / Речь / Сон",
-        title: "Детская неврология: задержка речи, РАС, тики, головные боли, энурез или нарушения сна",
-        consultation: "Д-р Игорь Ревенко — Детский невролог, нейрохирург-консультант",
-        investigation: "ЭЭГ 19 каналов для детей + нейропсихологическая оценка",
-        price: "Приём 500 MDL · ЭЭГ 1600 MDL",
-        guideHref: "/ru/autizm-ras-u-detey-nevrolog-kishinev/",
-        guideLabel: "Гид: Детская неврология и РАС →"
-      },
       {
         id: "coloana",
         pill: "Позвоночник · Грыжа / Ишиас",
@@ -136,7 +116,7 @@ const finderCopy: Record<
     ]
   },
   en: {
-    badge: "Quick Guide · Adults & Children",
+    badge: "Quick Guide · Neurology & Rehab",
     heading: "Not sure which consultation or diagnostic test fits your symptoms?",
     subtitle:
       "Select your symptom group below to see the recommended evaluation with Dr. Igor Revenco, functional diagnostics, and transparent MDL pricing.",
@@ -146,16 +126,6 @@ const finderCopy: Record<
     callBtn: "Call now: 022 60 50 60",
     pricesBtn: "View all prices (96)",
     groups: [
-      {
-        id: "pediatrie",
-        pill: "Children · ASD / Speech / Sleep",
-        title: "Pediatric neurology: speech delay, ASD, headaches, tics, or sleep disturbances",
-        consultation: "Dr. Igor Revenco — Pediatric Neurologist, Consultant Neurosurgeon",
-        investigation: "19-channel pediatric EEG + neuropsychological assessment",
-        price: "Consultation 500 MDL · EEG 1600 MDL",
-        guideHref: "/en/dr-igor-revenco/",
-        guideLabel: "Dr. Igor Revenco Profile →"
-      },
       {
         id: "coloana",
         pill: "Spine · Disc Hernia / Sciatica",
@@ -189,7 +159,7 @@ const finderCopy: Record<
     ]
   },
   ua: {
-    badge: "Швидкий підбір · Дорослі та Діти",
+    badge: "Швидкий підбір · Неврологія та Діагностика",
     heading: "Не знаєте, яка консультація чи діагностика вам підходить?",
     subtitle:
       "Оберіть симптоми нижче, щоб одразу побачити рекомендацію щодо прийому у д-ра Ігоря Ревенка, потрібне обстеження та прозору вартість.",
@@ -199,16 +169,6 @@ const finderCopy: Record<
     callBtn: "Зателефонувати: 022 60 50 60",
     pricesBtn: "Усі ціни (96 послуг)",
     groups: [
-      {
-        id: "pediatrie",
-        pill: "Діти · РАС / Мовлення / Сон",
-        title: "Дитяча неврологія: затримка мовлення, РАС, тики, головний біль або порушення сну",
-        consultation: "Д-р Ігор Ревенко — Дитячий невролог, нейрохірург-консультант",
-        investigation: "ЕЕГ 19 каналів для дітей + нейропсихологічна оцінка",
-        price: "Прийом 500 MDL · ЕЕГ 1600 MDL",
-        guideHref: "/ua/dr-igor-revenco/",
-        guideLabel: "Профіль д-ра Ігоря Ревенка →"
-      },
       {
         id: "coloana",
         pill: "Хребет · Грижа / Ішіас",

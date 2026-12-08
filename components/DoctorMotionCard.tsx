@@ -16,10 +16,10 @@ const doctorCopy: Record<
 > = {
   ro: {
     name: "Dr. Igor Revenco",
-    role: "Medic Neuropediatru, Neurochirurg consultant",
+    role: "Medic Neurolog, Neurochirurg consultant",
     expBadge: "35+ ani",
     credits: [
-      "Categorie superioară",
+      "Neurologie & Recuperare",
       "Dr. neurochirurgie (USMF)",
       "Membru EANS (Europa)",
       "Fondator Revimed PLUS+"
@@ -28,10 +28,10 @@ const doctorCopy: Record<
   },
   en: {
     name: "Dr. Igor Revenco",
-    role: "Pediatric Neurologist, Consultant Neurosurgeon",
+    role: "Neurologist, Consultant Neurosurgeon",
     expBadge: "35+ yrs",
     credits: [
-      "Superior Category",
+      "Neurology & Rehab",
       "PhD Neurosurgery (USMF)",
       "EANS Member (Europe)",
       "Founder, Revimed PLUS+"
@@ -40,10 +40,10 @@ const doctorCopy: Record<
   },
   ru: {
     name: "Д-р Игорь Ревенко",
-    role: "Детский невролог, Нейрохирург-консультант",
+    role: "Врач-невролог, Нейрохирург-консультант",
     expBadge: "35+ лет",
     credits: [
-      "Высшая категория",
+      "Неврология и реабилитация",
       "Д-р нейрохирургии (USMF)",
       "Член EANS (Европа)",
       "Основатель Revimed PLUS+"
@@ -52,10 +52,10 @@ const doctorCopy: Record<
   },
   ua: {
     name: "Д-р Ігор Ревенко",
-    role: "Дитячий невролог, Нейрохірург-консультант",
+    role: "Лікар-невролог, Нейрохірург-консультант",
     expBadge: "35+ років",
     credits: [
-      "Вища категорія",
+      "Неврологія та реабілітація",
       "Д-р нейрохірургії (USMF)",
       "Член EANS (Європа)",
       "Засновник Revimed PLUS+"

@@ -175,8 +175,8 @@ export default function LocalConditionLanding(p: LocalLandingProps) {
       <div className="rm-trust-banner-meta">
        <strong>Dr. Igor Revenco</strong> ·{" "}
        {isRu
-        ? "Высшая категория · Член EANS · 35+ лет опыта · Пн–Пт 09:00–15:00 · Чеканы"
-        : "Categorie superioară · Membru EANS · 35+ ani · Luni–Vineri 09:00–15:00 · Ciocana"}
+        ? "Невролог и нейрохирург · Член EANS · 35+ лет опыта · Пн–Пт 09:00–15:00 · Чеканы"
+        : "Medic Neurolog & Neurochirurg · Membru EANS · 35+ ani · Luni–Vineri 09:00–15:00 · Ciocana"}
       </div>
       <div className="rm-trust-banner-actions">
        <a href="tel:022605060" className="btn btn-primary btn-sm">

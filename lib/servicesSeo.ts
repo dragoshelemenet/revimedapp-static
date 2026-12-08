@@ -10,16 +10,16 @@ export type ServiceSeoUpgrade = {
 export const servicesSeo: Record<string, ServiceSeoUpgrade> = {
  "consultatii-neurologice": {
   metaTitle: {
-   ro: "Neurolog Chișinău — Consultații Neurologice Adulți & Copii",
-   en: "Neurologist Chișinău — Adult & Pediatric Neurology Consultations",
-   ru: "Невролог Кишинёв — Консультация невролога для взрослых и детей",
-   ua: "Невролог Кишинів — Консультація невролога для дорослих і дітей"
+   ro: "Neurolog Chișinău — Consultații Neurologice | Revimed PLUS+",
+   en: "Neurologist Chișinău — Clinical Neurology Consultations",
+   ru: "Невролог Кишинёв — Консультация врача-невролога",
+   ua: "Невролог Кишинів — Консультація лікаря-невролога"
   },
   metaDescription: {
-   ro: "Consultație la medic neurolog în Chișinău (Ciocana) — Dr. Igor Revenco, 35+ ani experiență, adulți și copii (neuropediatrie). Migrene, vertij, neuropatii, insomnie, recuperare. Programări: 022 60 50 60.",
-   en: "Neurology consultation in Chișinău (Ciocana) with Dr. Igor Revenco, 35+ years experience in adult & pediatric neurology. Migraines, vertigo, neuropathy, sleep disorders. Call 022 60 50 60.",
-   ru: "Консультация невролога в Кишинёве (Чеканы) — д-р Игорь Ревенко, опыт 35+ лет, взрослые и дети (детский невролог). Мигрени, головокружение, нейропатии, бессонница. Запись: 022 60 50 60.",
-   ua: "Консультація невролога в Кишиневі (Чекани) — д-р Ігор Ревенко, досвід 35+ років, дорослі та діти. Мігрені, запаморочення, нейропатії, безсоння. Запис: 022 60 50 60."
+   ro: "Consultație la medic neurolog în Chișinău (Ciocana) — Dr. Igor Revenco, 35+ ani experiență. Migrene, vertij, neuropatii, dureri de spate, insomnie, recuperare. Programări: 022 60 50 60.",
+   en: "Neurology consultation in Chișinău (Ciocana) with Dr. Igor Revenco, 35+ years experience. Migraines, vertigo, neuropathy, spine pain, sleep disorders. Call 022 60 50 60.",
+   ru: "Консультация невролога в Кишинёве (Чеканы) — д-р Игорь Ревенко, опыт 35+ лет. Мигрени, головокружение, нейропатии, боли в спине, бессонница. Запись: 022 60 50 60.",
+   ua: "Консультація невролога в Кишиневі (Чекани) — д-р Ігор Ревенко, досвід 35+ років. Мігрені, запаморочення, нейропатії, болі у спині, безсоння. Запис: 022 60 50 60."
   },
   extraSections: {
    ro: [
@@ -31,13 +31,13 @@ export const servicesSeo: Record<string, ServiceSeoUpgrade> = {
       "dureri de spate cervicale, toracale și lombare, radiculite și sciatică;",
       "polineuropatii, amorțeli în mâini și picioare, sindrom de tunel carpian;",
       "distonie neurovegetativă, insomnie, epuizare nervoasă și stres cronic;",
-      "neurologie pediatrică (neuropediatrie) și monitorizare după AVC sau traumatisme."
+      "recuperare neurologică după AVC sau traumatisme craniocerebrale."
      ]
     },
     {
      title: "De ce pacienții din Chișinău aleg Revimed PLUS+ (Ciocana)",
      body: [
-      "Consultațiile sunt conduse de Dr. Igor Revenco — medic neurolog, neurochirurg și neuropediatru de categorie superioară, doctor în neurochirurgie (USMF) și membru EANS, cu peste 35 de ani de practică clinică.",
+      "Consultațiile sunt conduse de Dr. Igor Revenco — medic neurolog și neurochirurg consultant, doctor în neurochirurgie (USMF) și membru EANS, cu peste 35 de ani de practică clinică.",
       "Pe lângă consultație, în aceeași clinică de pe Str. Mircea cel Bătrân 13/2 (sectorul Ciocana) sunt disponibile 25 de aparate de fizioterapie, diagnostic funcțional (RHEOTEST, AMP) și proceduri blânde de recuperare, astfel încât planul să poată fi aplicat coerent, cu acordul pacientului."
      ]
     }
@@ -50,13 +50,13 @@ export const servicesSeo: Record<string, ServiceSeoUpgrade> = {
       "dizziness, vertigo, balance issues, and cerebral circulation symptoms;",
       "cervical and lumbar spine pain, radiculopathy, and sciatica;",
       "peripheral neuropathy, numbness, tingling, and sleep or autonomic disorders;",
-      "pediatric neurology and post-stroke or post-traumatic clinical recovery."
+      "post-stroke and post-traumatic neurological clinical recovery."
      ]
     },
     {
      title: "Why patients choose Dr. Igor Revenco at Revimed PLUS+",
      body: [
-      "Consultations are led by Dr. Igor Revenco — Senior Neurologist, Neurosurgeon, and Pediatric Neurologist with 35+ years of clinical experience and EANS membership.",
+      "Consultations are led by Dr. Igor Revenco — Neurologist and Consultant Neurosurgeon (PhD in Neurosurgery, EANS Member) with 35+ years of clinical experience.",
       "Located in Ciocana (Str. Mircea cel Bătrân 13/2, Chișinău), the clinic combines neurological evaluation with 25 specialized physiotherapy and functional diagnostic devices under one roof."
      ]
     }
@@ -69,13 +69,13 @@ export const servicesSeo: Record<string, ServiceSeoUpgrade> = {
       "головокружение, шум в ушах, нарушения равновесия и мозгового кровообращения;",
       "боли в шее и пояснице, остеохондроз, радикулит и ишиас;",
       "онемение рук и ног, полинейропатии, нарушения сна и вегетативная дистония;",
-      "детская неврология (невропатолог для детей) и восстановление после инсульта или травм."
+      "неврологическое восстановление после инсульта или черепно-мозговых травм."
      ]
     },
     {
      title: "Почему пациенты в Кишинёве выбирают Revimed PLUS+ (Чеканы)",
      body: [
-      "Приём ведёт д-р Игорь Ревенко — невролог, нейрохирург и детский невролог высшей категории, доктор нейрохирургии (USMF), член EANS, с клиническим опытом более 35 лет.",
+      "Приём ведёт д-р Игорь Ревенко — врач-невролог и нейрохирург-консультант, доктор нейрохирургии (USMF), член EANS, с клиническим опытом более 35 лет.",
       "В клинике на ул. Мирча чел Бэтрын 13/2 (Чеканы) доступны консультация, функциональная диагностика (RHEOTEST, АМП) и 25 аппаратов физиотерапии и нейростимуляции в одном месте."
      ]
     }
@@ -88,13 +88,13 @@ export const servicesSeo: Record<string, ServiceSeoUpgrade> = {
       "запаморочення, порушення рівноваги та мозкового кровообігу;",
       "болі в шиї та попереку, остеохондроз, радикуліт та ішіас;",
       "оніміння кінцівок, полінейропатії, порушення сну та вегетативна дистонія;",
-      "дитяча неврологія та відновлення після інсульту або травм."
+      "неврологічне відновлення після інсульту або черепно-мозкових травм."
      ]
     },
     {
      title: "Чому пацієнти обирають Revimed PLUS+ (Чекани)",
      body: [
-      "Прийом проводить д-р Ігор Ревенко — невролог, нейрохірург і дитячий невролог вищої категорії з досвідом понад 35 років, член EANS.",
+      "Прийом проводить д-р Ігор Ревенко — лікар-невролог і нейрохірург-консультант, доктор нейрохірургії (USMF), член EANS з досвідом понад 35 років.",
       "У клініці на вул. Мірча чел Бетрин 13/2 поєднано неврологічну консультацію, функціональну діагностику та 25 апаратів фізіотерапії."
      ]
     }
@@ -107,8 +107,8 @@ export const servicesSeo: Record<string, ServiceSeoUpgrade> = {
      a: "Dacă aveți RMN, CT, radiografii, EEG, Doppler vascular sau analize recente, luați-le cu dumneavoastră (inclusiv imaginile pe CD/film). Dacă nu aveți investigații, medicul stabilește după consult ce este cu adevărat necesar."
     },
     {
-     q: "Oferiți consultații neurologice și pentru copii în Chișinău?",
-     a: "Da. Dr. Igor Revenco are competență și peste 35 de ani experiență atât în neurologia adulților, cât și în neurologie pediatrică (neuropediatrie)."
+     q: "Se pot combina consultația la neurolog și fizioterapia în aceeași zi?",
+     a: "Da. Dr. Igor Revenco are peste 35 de ani de experiență în neurologie, neurochirurgie și recuperare medicală, iar procedurile pe cele 25 de aparate de fizioterapie se fac în aceeași clădire."
     },
     {
      q: "Cum mă programez la neurolog la Revimed PLUS+ Ciocana?",
@@ -121,8 +121,8 @@ export const servicesSeo: Record<string, ServiceSeoUpgrade> = {
      a: "Bring any prior MRI, CT, X-ray, EEG, Doppler, or blood test results if available. If you have none, the doctor will recommend only what is clinically necessary."
     },
     {
-     q: "Do you offer pediatric neurology consultations in Chișinău?",
-     a: "Yes. Dr. Igor Revenco has 35+ years of clinical experience in both adult neurology and pediatric neurology."
+     q: "Are functional diagnostics and physiotherapy available on site?",
+     a: "Yes. Consultation, MRI/CT interpretation, functional brain/spine diagnostics, and 25 physiotherapy devices are located in the same medical center in Ciocana."
     },
     {
      q: "How do I book an appointment?",
@@ -135,8 +135,8 @@ export const servicesSeo: Record<string, ServiceSeoUpgrade> = {
      a: "Возьмите имеющиеся МРТ, КТ, рентген, ЭЭГ, допплер сосудов и выписки. Если обследований нет, врач назначит только действительно нужные после осмотра."
     },
     {
-     q: "Принимаете ли вы детей (детский невролог)?",
-     a: "Да, д-р Игорь Ревенко имеет более 35 лет опыта во взрослой и детской неврологии."
+     q: "Можно ли пройти диагностику и физиотерапию в той же клинике?",
+     a: "Да. В центре на ул. Мирча чел Бэтрын 13/2 (Чеканы) в одном здании проводятся приём невролога/нейрохирурга, функциональная диагностика и 25 видов аппаратной физиотерапии."
     },
     {
      q: "Как записаться к неврологу в Revimed PLUS+ (Чеканы)?",
@@ -149,8 +149,8 @@ export const servicesSeo: Record<string, ServiceSeoUpgrade> = {
      a: "Візьміть наявні МРТ, КТ, рентген, ЕЕГ або виписки. Якщо їх немає, лікар порадить лише справді необхідні."
     },
     {
-     q: "Чи приймаєте дітей (дитячий невролог)?",
-     a: "Так, д-р Ігор Ревенко має понад 35 років досвіду у дорослій та дитячій неврології."
+     q: "Чи доступні функціональна діагностика та фізіотерапія в одній клініці?",
+     a: "Так. У центрі на вул. Мірча чел Бетрин 13/2 в одній будівлі проводяться консультація невролога/нейрохірурга, діагностика та 25 методів апаратної фізіотерапії."
     },
     {
      q: "Як записатися до невролога у Revimed PLUS+?",

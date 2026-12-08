@@ -33,11 +33,6 @@ export default function Header() {
     if (target === "ru") return "/ru/fizioterapiya-kishinev";
     return withLang("/servicii/fizioterapie-si-reabilitare", target);
   }
-  if (currentCleanPath === "/neuropediatru-chisinau" || currentCleanPath === "/detskiy-nevrolog-kishinev") {
-    if (target === "ro") return "/neuropediatru-chisinau";
-    if (target === "ru") return "/ru/detskiy-nevrolog-kishinev";
-    return withLang("/servicii/consultatii-neurologice", target);
-  }
   if (currentCleanPath === "/hernie-de-disc-chisinau" || currentCleanPath === "/gryzha-diska-kishinev") {
     if (target === "ro") return "/hernie-de-disc-chisinau";
     if (target === "ru") return "/ru/gryzha-diska-kishinev";
@@ -75,7 +70,6 @@ export default function Header() {
     ["/electrospondilografie-chisinau", "/elektrospondilografiya-kishinev", "/servicii/diagnostic-functional"],
     ["/magnetoterapie-laser-chisinau", "/magnitoterapiya-lazer-kishinev", "/servicii/fizioterapie-si-reabilitare"],
     ["/ozonoterapie-darsonval-chisinau", "/ozonoterapiya-darsonval-kishinev", "/servicii/fizioterapie-si-reabilitare"],
-    ["/eeg-copii-chisinau", "/eeg-detyam-kishinev", "/servicii/diagnostic-functional"],
     ["/fizioterapie-ciocana-chisinau", "/fizioterapiya-chekany-kishinev", "/servicii/fizioterapie-si-reabilitare"],
     ["/camera-salina-bai-namol-chisinau", "/solyanaya-peshchera-gryazevye-vanny-kishinev", "/servicii/terapie-balneara"],
     ["/fitoterapeut-chisinau", "/fitoterapevt-kishinev", "/servicii"],
@@ -84,7 +78,6 @@ export default function Header() {
     ["/cartografierea-creierului-chisinau", "/kartirovanie-mozga-kishinev", "/servicii/diagnostic-functional"],
     ["/nevralgie-trigemen-pareza-faciala-chisinau", "/nevralgiya-troynichnogo-nerva-kishinev", "/servicii/consultatii-neurologice"],
     ["/tunel-carpian-amorteli-maini-chisinau", "/tunnelnyy-sindrom-onemenie-ruk-kishinev", "/servicii/consultatii-neurologice"],
-    ["/ticuri-nervoase-balbaiala-copii-chisinau", "/nervnye-tiki-zaikanie-detyam-kishinev", "/servicii/consultatii-neurologice"],
     ["/reabilitare-medicala-neurologica-chisinau", "/meditsinskaya-reabilitatsiya-kishinev", "/servicii/fizioterapie-si-reabilitare"],
     ["/scolioza-postura-copii-adulti-chisinau", "/lechenie-skolioza-kishinev", "/servicii/fizioterapie-si-reabilitare"],
     ["/pinten-calcanean-artroza-chisinau", "/pyatochnaya-shpora-artroz-kishinev", "/servicii/fizioterapie-si-reabilitare"],
@@ -98,24 +91,18 @@ export default function Header() {
     ["/hernie-cervicala-c5-c6-dureri-gat-ameteli-chisinau", "/gryzha-sheynogo-otdela-c5-c6-golovokruzhenie-kishinev", "/servicii/consultatii-neurochirurgie"],
     ["/amorteli-picioare-polineuropatie-chisinau", "/onemenie-nog-polineyropatiya-kishinev", "/servicii/consultatii-neurologice"],
     ["/contraindicatii-fizioterapie-siguranta-chisinau", "/protivopokazaniya-k-fizioterapii-kishinev", "/servicii/fizioterapie-si-reabilitare"],
-    ["/enurezis-nocturn-copii-neuropediatru-chisinau", "/enurez-u-detey-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
     ["/spasmofilie-crize-hiperexcitabilitate-chisinau", "/spazmofiliya-sudorogi-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
     ["/recuperare-comotie-cerebrala-traumatism-chisinau", "/sotryasenie-mozga-vosstanovlenie-kishinev", "/servicii/consultatii-neurochirurgie"],
-    ["/intarziere-vorbire-copii-neuropediatru-chisinau", "/zaderzhka-rechi-u-rebenka-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
-    ["/autism-tsa-copii-neuropediatru-chisinau", "/autizm-ras-u-detey-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
     ["/paralizie-nerv-facial-bell-chisinau", "/nevrit-litsevogo-nerva-paralich-bella-kishinev", "/servicii/consultatii-neurologice"],
     ["/atacuri-de-panica-anxietate-neurolog-chisinau", "/panicheskie-ataki-trevoga-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
     ["/tremor-esential-tremur-maini-neurolog-chisinau", "/essentsialnyy-tremor-drozh-v-rukah-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
-    ["/dureri-de-cap-copii-neuropediatru-chisinau", "/golovnye-boli-u-detey-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
     ["/durere-umar-periartrita-plexita-chisinau", "/bol-v-pleche-periartroz-pleksit-kishinev", "/servicii/fizioterapie-si-reabilitare"],
     ["/lumbago-blocaj-spate-acut-chisinau", "/lyumbago-prostrel-v-poyasnitse-kishinev", "/servicii/consultatii-neurochirurgie"],
-    ["/tulburari-de-somn-copii-neuropediatru-chisinau", "/narusheniya-sna-u-detey-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
     ["/spondiloza-cervicala-sindrom-artera-vertebrala-chisinau", "/sindrom-pozvonochnoy-arterii-spondilez-kishinev", "/servicii/consultatii-neurologice"],
     ["/tulburari-de-memorie-dementa-neurolog-chisinau", "/narusheniya-pamyati-dementsiya-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
     ["/stenoza-canal-spinal-lombar-neurochirurg-chisinau", "/stenoz-pozvonochnogo-kanala-neyrohirurg-kishinev", "/servicii/consultatii-neurochirurgie"],
     ["/neuropatie-diabetica-arsuri-talpi-chisinau", "/diabeticheskaya-neyropatiya-zhzhenie-stop-kishinev", "/servicii/consultatii-neurologice"],
     ["/torticolis-gat-intepenit-fizioterapie-chisinau", "/krivosheya-zaklinilo-sheyu-nevrolog-kishinev", "/servicii/fizioterapie-si-reabilitare"],
-    ["/convulsii-febrile-copii-eeg-neuropediatru-chisinau", "/febrilnye-sudorogi-u-detey-eeg-kishinev", "/servicii/consultatii-neurologice"],
     ["/eho-encefalografie-chisinau", "/ehoentsefalografiya-eho-eg-kishinev", "/servicii/diagnostic-functional"],
     ["/evaluare-neuropsihologica-testare-cognitiva-chisinau", "/neyropsihologicheskoe-obsledovanie-pamyat-mmpi-kishinev", "/servicii/diagnostic-functional"],
     ["/terapie-ultrasunete-epicondilita-tendinita-chisinau", "/ultrazvukovaya-terapiya-fonoforez-epikondilit-kishinev", "/servicii/fizioterapie-si-reabilitare"],
@@ -123,7 +110,6 @@ export default function Header() {
     ["/tensiune-intracraniana-simptome-neurolog-chisinau", "/vnutricherepnoe-davlenie-simptomy-nevrolog-kishinev", "/servicii/consultatii-neurochirurgie"],
     ["/sindrom-piriform-durere-fesa-picior-chisinau", "/sindrom-grushevidnoy-myshtsy-bol-yagoditsa-kishinev", "/servicii/fizioterapie-si-reabilitare"],
     ["/sindromul-picioarelor-nelinistite-neurolog-chisinau", "/sindrom-bespokoynyh-nog-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
-    ["/adhd-hiperactivitate-copii-neuropediatru-chisinau", "/sdvg-giperaktivnost-u-detey-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
     ["/nevralgie-occipitala-arnold-durere-ceafa-chisinau", "/nevralgiya-zatylochnogo-nerva-arnolda-kishinev", "/servicii/consultatii-neurologice"],
     ["/zona-zoster-nevralgie-postherpetica-chisinau", "/postgerpeticheskaya-nevralgiya-lishay-kishinev", "/servicii/consultatii-neurologice"],
     ["/dureri-spate-sciatica-sarcina-chisinau", "/bol-v-spine-ishias-pri-beremennosti-kishinev", "/servicii/consultatii-neurologice"],
@@ -133,7 +119,6 @@ export default function Header() {
     ["/gonartroza-coxartroza-fizioterapie-recuperare-chisinau", "/gonartroz-koksartroz-fizioterapiya-kishinev", "/servicii/fizioterapie-si-reabilitare"],
     ["/cefalee-abuz-medicamentos-cluster-neurolog-chisinau", "/abuzusnaya-golovnaya-bol-klasternaya-nevrolog-kishinev", "/servicii/consultatii-neurologice"],
     ["/centru-medical-ciocana-chisinau", "/meditsinskiy-tsentr-chekany-kishinev", "/contact"],
-    ["/neuropediatru-ciocana-chisinau", "/detskiy-nevrolog-chekany-kishinev", "/servicii/consultatii-neurologice"],
     ["/ecografie-ecg-diagnostic-ciocana-chisinau", "/uzi-ekg-diagnostika-chekany-kishinev", "/servicii/diagnostic-functional"],
     ["/eeg-diagnostic-cerebral-ciocana-chisinau", "/eeg-diagnostika-mozga-chekany-kishinev", "/servicii/diagnostic-functional"],
     ["/neurochirurg-hernie-dureri-spate-ciocana-chisinau", "/neyrohirurg-gryzha-boli-spine-chekany-kishinev", "/servicii/consultatii-neurochirurgie"],

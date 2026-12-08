@@ -10,23 +10,23 @@ export const metadata = makeMetadata({
  path: "/neurolog-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/neurolog-chisinau/", ru: "/ru/nevrolog-kishinev/", "x-default": "/neurolog-chisinau/" },
- title: "Neurolog Chișinău (500 MDL) — Adulți & Copii | Dr. Igor Revenco",
+ title: "Neurolog Chișinău (500 MDL) — Dr. Igor Revenco | Revimed PLUS+",
  description:
-  "Consultație la medic neurolog în Chișinău (Ciocana) — Dr. Igor Revenco, 35+ ani experiență, adulți și neuropediatrie (500 MDL). EEG, REG, AMP, fizioterapie. Programări: 022 60 50 60."
+  "Consultație la medic neurolog în Chișinău (Ciocana) — Dr. Igor Revenco, 35+ ani experiență, neurologie și neurochirurgie (500 MDL). EEG, REG, AMP, fizioterapie. Programări: 022 60 50 60."
 });
 
 const faqs = [
  {
   q: "Cât costă o consultație la medic neurolog în Chișinău la Revimed PLUS+?",
-  a: "Consultația primară la medic neurolog (adulți sau copii) costă 500 MDL, iar consultația repetată 400 MDL. Consultația la medic neurochirurg (a doua opinie pe RMN/CT pentru hernie de disc) costă 300 MDL."
+  a: "Consultația primară la medic neurolog costă 500 MDL, iar consultația repetată 400 MDL. Consultația la medic neurochirurg (a doua opinie pe RMN/CT pentru hernie de disc) costă 500 MDL."
  },
  {
   q: "Unde pot face o consultație la neurolog în Chișinău fără cozi lungi?",
   a: "La Centrul Medical Revimed PLUS+ din sectorul Ciocana (Str. Mircea cel Bătrân 13/2, MD-2044, Chișinău). Programările se fac direct telefonic la 022 60 50 60 sau WhatsApp +373 79 422 908, de luni până vineri, 09:00–15:00, fără bilet de trimitere."
  },
  {
-  q: "Consultați atât adulți, cât și copii (neuropediatru Chișinău)?",
-  a: "Da. Dr. Igor Revenco are peste 35 de ani de practică clinică în neurologie pentru adulți, neurochirurgie și neurologie pediatrică (neuropediatrie)."
+  q: "Este disponibilă evaluarea neurochirurgicală (RMN/CT) în aceeași clinică?",
+  a: "Da. Dr. Igor Revenco este medic neurolog și neurochirurg consultant, doctor în neurochirurgie (USMF), membru EANS, cu peste 35 de ani de practică clinică."
  },
  {
   q: "Ce investigații neurologice pot face pe loc în aceeași zi?",
@@ -79,10 +79,10 @@ export default function NeurologChisinauPage() {
    <PageHeading>
     <div>
      <p><Link href="/">Acasă</Link> / Neurolog Chișinău</p>
-     <h1>Neurolog Chișinău — Consultații Neurologice Adulți &amp; Copii</h1>
+     <h1>Neurolog Chișinău — Consultații Neurologice</h1>
      <p>
-      Evaluare neurologică completă în Chișinău cu Dr. Igor Revenco — medic de categorie
-      superioară cu 35+ ani experiență clinică, diagnostic funcțional pe loc (EEG, REG, AMP)
+      Evaluare neurologică completă în Chișinău cu Dr. Igor Revenco — medic neurolog și
+      neurochirurg consultant cu 35+ ani experiență clinică, diagnostic funcțional pe loc (EEG, REG, AMP)
       și 25 de aparate de fizioterapie în aceeași clinică.
      </p>
     </div>
@@ -91,7 +91,7 @@ export default function NeurologChisinauPage() {
     <ReadingCard>
      <div className="rm-trust-banner">
       <div className="rm-trust-banner-meta">
-       <strong>Dr. Igor Revenco</strong> · Categorie superioară · Doctor în neurochirurgie USMF · Membru EANS · 35+ ani
+       <strong>Dr. Igor Revenco</strong> · Neurologie &amp; Recuperare · Doctor în neurochirurgie USMF · Membru EANS · 35+ ani
       </div>
       <div className="rm-trust-banner-actions">
        <a href="tel:022605060" className="btn btn-primary btn-sm">Sună: 022 60 50 60</a>
@@ -124,7 +124,7 @@ export default function NeurologChisinauPage() {
        La Centrul Medical Revimed PLUS+ din Chișinău (sectorul Ciocana, Str. Mircea cel Bătrân 13/2),
        consultația primară la medic neurolog costă <strong>500 MDL</strong>, iar consultația repetată{" "}
        <strong>400 MDL</strong>. Evaluarea este realizată de <strong>Dr. Igor Revenco</strong> (35+ ani experiență,
-       categorie superioară, membru EANS), cu diagnostic funcțional pe loc (EEG 1600 MDL, REG 500 MDL, AMP 1000 MDL)
+       neurolog și neurochirurg consultant, membru EANS), cu diagnostic funcțional pe loc (EEG 1600 MDL, REG 500 MDL, AMP 1000 MDL)
        și fizioterapie (150 MDL/ședință) în aceeași clinică. Programări fără trimitere: <strong>022 60 50 60</strong>.
       </p>
      </aside>
@@ -141,7 +141,7 @@ export default function NeurologChisinauPage() {
       <li><strong>Dureri de coloană și compresii nervoase</strong>: dureri cervicale, lombare, sciatică, hernie de disc, protuzii și osteocondroză;</li>
       <li><strong>Simptome senzitive și motorii</strong>: amorțeli, furnicături sau arsuri în mâini și picioare, slăbiciune musculară, polineuropatii;</li>
       <li><strong>Somn, stres și sistem nervos vegetativ</strong>: insomnie cronică, epuizare nervoasă (burnout), distonie neurovegetativă și anxietate somatică;</li>
-      <li><strong>Epilepsie, sincope și recuperare</strong>: pierderi de cunoștință, convulsii, recuperare după AVC sau traumatisme craniene și <Link href="/neuropediatru-chisinau/">neurologie pediatrică</Link>.</li>
+      <li><strong>Epilepsie, sincope și recuperare</strong>: pierderi de cunoștință, convulsii și recuperare după AVC sau traumatisme craniene.</li>
      </ul>
 
      <h2>Cum decurge pas cu pas consultația cu Dr. Igor Revenco</h2>

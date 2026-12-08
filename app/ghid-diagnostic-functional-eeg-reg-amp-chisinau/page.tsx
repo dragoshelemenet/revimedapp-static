@@ -26,7 +26,7 @@ export default function GhidDiagnosticFunctionalEegRegAmpChisinauPage() {
    symptoms={[
     "Diagnosticul funcțional măsoară cum funcționează organul (activitate electrică, circulație, tonus vegetativ), completând — dar fără a înlocui — imagistica anatomică (RMN/CT) sau analizele de laborator atunci când acestea sunt indicate;",
     "Toate investigațiile sunt neinvazive, fără raze X și fără durere, putând fi repetate în siguranță pentru monitorizarea evoluției;",
-    "Rezultatele sunt corelate direct cu examenul clinic al Dr. Igor Revenco (35+ ani experiență în neurologie, neurochirurgie și neuropediatrie)."
+    "Rezultatele sunt corelate direct cu examenul clinic al Dr. Igor Revenco (35+ ani experiență în neurologie și neurochirurgie)."
 ]}
    approachHeading="Cum alegi investigația potrivită fără cheltuieli inutile"
    approachParagraphs={[

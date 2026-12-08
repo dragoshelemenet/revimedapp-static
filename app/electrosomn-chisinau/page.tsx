@@ -69,7 +69,7 @@ export default function ElectrosomnChisinauPage() {
     <ReadingCard>
      <div className="rm-trust-banner">
       <div className="rm-trust-banner-meta">
-       <strong>Dr. Igor Revenco</strong> · Categorie superioară · Membru EANS · 35+ ani · Luni - Vineri 09:00 - 15:00 · Ciocana
+       <strong>Dr. Igor Revenco</strong> · Medic Neurolog & Neurochirurg · Membru EANS · 35+ ani · Luni - Vineri 09:00 - 15:00 · Ciocana
       </div>
       <div className="rm-trust-banner-actions">
        <a href="tel:022605060" className="btn btn-primary btn-sm">Sună: 022 60 50 60</a>

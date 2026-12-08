@@ -45,7 +45,7 @@ export default function ProgramarePreturiCentruMedicalCiocanaChisinauPage() {
     "rows": [
         [
             "Consultație specialist",
-            "Neurolog / Neurochirurg / Neuropediatru",
+            "Neurolog / Neurochirurg",
             "Primară / Repetată",
             "500 MDL / 400 MDL"
         ],

@@ -18,8 +18,8 @@ export default function EegChisinauPage() {
    lang="ro"
    path="/eeg-chisinau"
    crumbLabel="EEG Chișinău"
-   h1="Electroencefalografie (EEG) în Chișinău — Adulți și Copii"
-   lead="Investigație EEG neinvazivă în Chișinău (Ciocana) cu interpretare clinică integrată de Dr. Igor Revenco (35+ ani experiență în neurologie și neuropediatrie)."
+   h1="Electroencefalografie (EEG) 19 canale în Chișinău"
+   lead="Investigație EEG neinvazivă în Chișinău (Ciocana) cu interpretare clinică integrată de Dr. Igor Revenco (35+ ani experiență în neurologie și neurochirurgie)."
    directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), electroencefalografia (EEG) costă 1600 MDL, cartografierea cerebrală computerizată 600 MDL, iar consultația primară la medic neurolog (Dr. Igor Revenco, 35+ ani) costă 500 MDL. Procedura este neinvazivă și nedureroasă. Programări: 022 60 50 60."
    introParagraph="Electroencefalografia (EEG) la Revimed PLUS+ utilizează un sistem digital pe 19 canale (sistemul internațional 10–20 cu electrozi Fastclip, rată de eșantionare 1000 Hz, filtru 300 Hz), cu probe funcționale (hiperventilație și foto-fonostimulare), analiză spectrală DSA pentru studiul epilepsiei și Brain Mapping 3D (cartografiere cerebrală tridimensională pentru localizarea focarelor). Rezultatul este corelat direct cu examinarea neurologică a Dr. Igor Revenco."
    symptomsHeading="Când este recomandată o investigație EEG (19 canale + Brain Mapping 3D)"
@@ -28,11 +28,11 @@ export default function EegChisinauPage() {
     "Migrene severe, cefalee frecventă și tulburări de somn (insomnie, treziri nocturne, parasomnii);",
     "Amețeli, vertij, tulburări de memorie, atenție sau concentrare;",
     "Evaluare după traumatisme cranio-cerebrale, neuroinfecții sau accident vascular cerebral (AVC);",
-    "Monitorizare neuropediatrică la copii (ticuri nervoase, hiperexcitabilitate, întârzieri de dezvoltare, dezadaptare școlară)."
+    "Distonie neurovegetativă, stări de epuizare nervoasă și monitorizarea eficienței tratamentului neurologic."
 ]}
    approachHeading="Avantajul EEG 19 canale la Revimed PLUS+ (Chișinău, Ciocana)"
    approachParagraphs={[
-    "Nu primești doar o foaie cu grafice greu de înțeles: Dr. Igor Revenco (medic de categorie superioară, doctor în neurochirurgie USMF, membru EANS, 35+ ani experiență) interpretează traseul EEG pe 19 canale, răspunsul la foto-fonostimulare și harta Brain Mapping 3D în contextul simptomelor tale reale.",
+    "Nu primești doar o foaie cu grafice greu de înțeles: Dr. Igor Revenco (medic neurolog și neurochirurg consultant, doctor în neurochirurgie USMF, membru EANS, 35+ ani experiență) interpretează traseul EEG pe 19 canale, răspunsul la foto-fonostimulare și harta Brain Mapping 3D în contextul simptomelor tale reale.",
     "La nevoie, investigația poate fi completată pe loc cu reoencefalografie vasculară (REG — 500 MDL), cartografiere cerebrală computerizată (600 MDL), screening neinvaziv AMP (1000 MDL) sau program personalizat de recuperare."
 ]}
    equipmentHeading="Diagnostic funcțional disponibil în clinică"
@@ -74,10 +74,6 @@ export default function EegChisinauPage() {
     {
         "href": "/neurolog-chisinau/",
         "label": "Neurolog Chișinău"
-    },
-    {
-        "href": "/neuropediatru-chisinau/",
-        "label": "Neuropediatru Chișinău"
     },
     {
         "href": "/reoencefalografie-chisinau/",

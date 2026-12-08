@@ -72,10 +72,6 @@ export default function CartografiereaCreieruluiChisinauPage() {
         "label": "EEG Chișinău (1600 MDL)"
     },
     {
-        "href": "/eeg-copii-chisinau/",
-        "label": "EEG Copii Chișinău"
-    },
-    {
         "href": "/reoencefalografie-chisinau/",
         "label": "Reoencefalografie REG (500 MDL)"
     },

@@ -11,7 +11,7 @@ export const metadata = makeMetadata({
  localized: true,
  title: "Întrebări frecvente | Revimed PLUS+",
  description:
-  "Întrebări frecvente despre consultații, programări, prețuri, tratament individual, fizioterapie, neurologie, neurochirurgie și neuropediatrie la Revimed PLUS+ Chișinău."
+  "Întrebări frecvente despre consultații, programări, prețuri, tratament individual, fizioterapie, neurologie, neurochirurgie și recuperare medicală la Revimed PLUS+ Chișinău."
 });
 
 const faqs: FaqEntry[] = [
@@ -83,14 +83,14 @@ const faqs: FaqEntry[] = [
   category: "clinica",
   question: "Cu ce se ocupă Revimed PLUS+?",
   answer:
-   "Clinica este orientată spre neurologie, neurochirurgie, neuropediatrie, fizioterapie, recuperare medicală, diagnostic funcțional și proceduri medicale complementare cu aparataj modern (25 de dispozitive)."
+   "Clinica este orientată spre neurologie, neurochirurgie, fizioterapie, recuperare medicală, diagnostic funcțional și proceduri medicale complementare cu aparataj modern (25 de dispozitive)."
  },
  {
-  id: "neuropediatrie-copii",
+  id: "investigatii-pe-loc",
   category: "clinica",
-  question: "Se oferă consultații și pentru copii (neuropediatrie)?",
+  question: "Ce investigații neurologice și de diagnostic funcțional se fac pe loc?",
   answer:
-   "Da. Dr. Igor Revenco are specializare și experiență clinică de peste 35 de ani în neurologie, neurochirurgie și neurologie pediatrică, fiind medic de categorie superioară și membru EANS."
+   "În clinică se efectuează EEG 19 canale (1600 MDL), Cartografiere 3D a creierului (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL), ecografie (250 MDL), ECG (200 MDL) și screening AMP 117 indici (1000 MDL), interpretate direct de Dr. Igor Revenco."
  },
  {
   id: "limbi-vorbite",
@@ -138,7 +138,7 @@ export default function QuestionsPage() {
       <span className="rm-citable-date">12 Întrebări esențiale · Tarife 2026</span>
      </div>
      <p style={{ margin: 0 }}>
-      Întrebări frecvente și răspunsuri clinice oficiale pentru pacienții Centrului Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Luni - Vineri 09:00 - 15:00): consultația primară de neurologie, neurochirurgie sau neuropediatrie cu Dr. Igor Revenco (35+ ani experiență, doctor în neurochirurgie USMF, membru EANS) costă 500 MDL (control repetat: 400 MDL); diagnosticul funcțional include EEG 19 canale (1600 MDL), Cartografiere 3D (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL) și AMP 117 indici (1000 MDL); ședințele de fizioterapie pe 25 de aparate costă 100 MDL / 30 min. Programări: 022 60 50 60.
+      Întrebări frecvente și răspunsuri clinice oficiale pentru pacienții Centrului Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Luni - Vineri 09:00 - 15:00): consultația primară de neurologie sau neurochirurgie cu Dr. Igor Revenco (35+ ani experiență, doctor în neurochirurgie USMF, membru EANS) costă 500 MDL (control repetat: 400 MDL); diagnosticul funcțional include EEG 19 canale (1600 MDL), Cartografiere 3D (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL) și AMP 117 indici (1000 MDL); ședințele de fizioterapie pe 25 de aparate costă 100 MDL / 30 min. Programări: 022 60 50 60.
      </p>
     </aside>
     <ReadingCard>
@@ -172,7 +172,7 @@ export default function QuestionsPage() {
       <div style={{ padding: "14px 16px", borderRadius: 14, background: "rgba(16, 185, 129, 0.08)", border: "1px solid rgba(16, 185, 129, 0.25)" }}>
        <strong style={{ display: "block", color: "#065f46", marginBottom: 6 }}>✓ Potrivit pentru ambulatoriul Revimed PLUS+</strong>
        <p style={{ margin: 0, fontSize: "0.93rem" }}>
-        Dureri de spate, cervicalgie, sciatică și hernii/protruzii discale fără paralizie acută; migrene, cefalee, amețeli, vertij și tinitus; tulburări de somn, anxietate, distonie neurovegetativă; evaluări neuropediatrice (întârziere de vorbire, ticuri, ADHD, EEG copii); a doua opinie neurochirurgicală și recuperare post-AVC sau post-operatorie.
+        Dureri de spate, cervicalgie, sciatică și hernii/protruzii discale fără paralizie acută; migrene, cefalee, amețeli, vertij și tinitus; tulburări de somn, anxietate, distonie neurovegetativă; nevralgii periferice și polineuropatii; a doua opinie neurochirurgicală și recuperare post-AVC sau post-operatorie.
        </p>
       </div>
       <div style={{ padding: "14px 16px", borderRadius: 14, background: "rgba(239, 68, 68, 0.08)", border: "1px solid rgba(239, 68, 68, 0.25)" }}>

@@ -69,8 +69,8 @@ const props: LocalLandingProps = {
       "a": "500 MDL consultația primară și 400 MDL cea repetată, plătibile în MDL la recepție."
     },
     {
-      "q": "Se poate programa și un copil?",
-      "a": "Da. Consultația la neuropediatru costă tot 500 MDL și se programează la aceleași numere."
+      "q": "Cât costă consultația fără bilet de trimitere?",
+      "a": "Consultația primară la medic neurolog sau neurochirurg costă 500 MDL (control repetat: 400 MDL) și se programează la aceleași numere."
     },
     {
       "q": "Ce aduc la consultație?",

@@ -14,22 +14,22 @@ const seoOverrides: Partial<Record<SectionPath, Record<Lang, { title: string; de
   ro: {
    title: "Prețuri Neurolog, Neurochirurg & Fizioterapie Chișinău",
    description:
-    "Lista orientativă de prețuri pentru 96 servicii medicale la Revimed PLUS+ Chișinău (Ciocana): consultație neurolog, neurochirurg, neuropediatru, fizioterapie și recuperare, cu convertor MDL/EUR/RON."
+    "Lista orientativă de prețuri pentru 96 servicii medicale la Revimed PLUS+ Chișinău (Ciocana): consultație neurolog, neurochirurg, fizioterapie și recuperare, cu convertor MDL/EUR/RON."
   },
   en: {
    title: "Prices — Neurology, Neurosurgery & Physiotherapy Chișinău",
    description:
-    "Indicative price list for 96 medical services at Revimed PLUS+ Chișinău: neurology, neurosurgery, pediatric neurology, physiotherapy, and rehabilitation with MDL/EUR/USD converter."
+    "Indicative price list for 96 medical services at Revimed PLUS+ Chișinău: neurology, neurosurgery, physiotherapy, and rehabilitation with MDL/EUR/USD converter."
   },
   ru: {
    title: "Цены: Невролог, Нейрохирург и Физиотерапия Кишинёв",
    description:
-    "Ориентировочные цены на 96 медицинских услуг в Revimed PLUS+ Кишинёв (Чеканы): консультация невролога, нейрохирурга, детского невролога, физиотерапия и реабилитация с конвертером валют."
+    "Ориентировочные цены на 96 медицинских услуг в Revimed PLUS+ Кишинёв (Чеканы): консультация невролога, нейрохирурга, физиотерапия и реабилитация с конвертером валют."
   },
   ua: {
    title: "Ціни: Невролог, Нейрохірург і Фізіотерапія Кишинів",
    description:
-    "Орієнтовні ціни на 96 медичних послуг в Revimed PLUS+ Кишинів (Чекани): консультація невролога, нейрохірурга, дитячого невролога, фізіотерапія та реабілітація з конвертером валют."
+    "Орієнтовні ціни на 96 медичних послуг в Revimed PLUS+ Кишинів (Чекани): консультація невролога, нейрохірурга, фізіотерапія та реабілітація з конвертером валют."
   }
  },
  "/contact": {
@@ -58,22 +58,22 @@ const seoOverrides: Partial<Record<SectionPath, Record<Lang, { title: string; de
   ro: {
    title: "Despre Centrul Medical Revimed PLUS+ Chișinău",
    description:
-    "Peste 20 de ani de activitate clinică în Chișinău și peste 35 de ani experiență Dr. Igor Revenco în neurologie, neurochirurgie, neuropediatrie, fizioterapie și recuperare medicală."
+    "Peste 20 de ani de activitate clinică în Chișinău și peste 35 de ani experiență Dr. Igor Revenco în neurologie, neurochirurgie, fizioterapie și recuperare medicală."
   },
   en: {
    title: "About Revimed PLUS+ Medical Center Chișinău",
    description:
-    "Over 20 years of clinical care in Chișinău led by Dr. Igor Revenco (35+ years experience in neurology, neurosurgery, pediatric neurology, and medical rehabilitation)."
+    "Over 20 years of clinical care in Chișinău led by Dr. Igor Revenco (35+ years experience in neurology, neurosurgery, and medical rehabilitation)."
   },
   ru: {
    title: "О медицинском центре Revimed PLUS+ Кишинёв",
    description:
-    "Более 20 лет клинической практики в Кишинёве под руководством д-ра Игоря Ревенко (35+ лет опыта в неврологии, нейрохирургии, детской неврологии и физиотерапии)."
+    "Более 20 лет клинической практики в Кишинёве под руководством д-ра Игоря Ревенко (35+ лет опыта в неврологии, нейрохирургии и физиотерапии)."
   },
   ua: {
    title: "Про медичний центр Revimed PLUS+ Кишинів",
    description:
-    "Понад 20 років клінічної практики в Кишиневі під керівництвом д-ра Ігоря Ревенка (35+ років досвіду в неврології, нейрохірургії, дитячій неврології та фізіотерапії)."
+    "Понад 20 років клінічної практики в Кишиневі під керівництвом д-ра Ігоря Ревенка (35+ років досвіду в неврології, нейрохірургії та фізіотерапії)."
   }
  }
 };
