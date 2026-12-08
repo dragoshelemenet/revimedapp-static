@@ -17,3 +17,7 @@ data/*.sqlite-journal
 out/
 node_modules/
 .vercel/
+*.zip
+.env*
+*.db
+*.db-*
