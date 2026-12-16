@@ -102,10 +102,26 @@ export default function CookieConsentAndMeta() {
     window.openRevimedCookieSettings = () => setConsent("unknown");
     setMounted(true);
 
-    // 100% cookieless, zero-IP aggregate counter -> wsod.cloud/api/public/pulse-hit
+    // 100% cookieless, zero-IP aggregate counter -> wsod.cloud/api/public/pulse-hit (Pulse v2)
     const startTs = Date.now();
     const curPath = window.location.pathname || "/";
-    const sendPulse = (ev: "view" | "leave" | "call" | "lead", dur?: number) => {
+    const sid = Math.random().toString(36).slice(2, 10);
+    const qs = new URLSearchParams(window.location.search);
+    const utm = [qs.get("utm_source"), qs.get("utm_campaign"), qs.get("utm_content")]
+      .filter(Boolean)
+      .join(" / ")
+      .slice(0, 60);
+    const vw = `${window.screen.width || window.innerWidth}x${window.screen.height || window.innerHeight}`;
+    const lg = navigator.language || "";
+    let maxScroll = 0;
+    const measureScroll = () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      if (h > 0) {
+        const p = Math.min(100, Math.round((window.scrollY / h) * 100));
+        if (p > maxScroll) maxScroll = p;
+      }
+    };
+    const sendPulse = (ev: "view" | "leave" | "call" | "lead" | "click", dur?: number, lb?: string) => {
       try {
         const payload = JSON.stringify({
           s: "revimed",
@@ -113,34 +129,50 @@ export default function CookieConsentAndMeta() {
           p: curPath,
           r: ev === "view" ? document.referrer || "" : "",
           d: dur || 0,
+          sc: ev === "leave" ? maxScroll : 0,
+          lg,
+          vw,
+          utm: ev === "view" ? utm : "",
+          lb: lb || "",
+          sid,
         });
-        navigator.sendBeacon?.("https://wsod.cloud/api/public/pulse-hit", payload);
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon("https://wsod.cloud/api/public/pulse-hit", new Blob([payload], { type: "text/plain" }));
+        } else {
+          fetch("https://wsod.cloud/api/public/pulse-hit", { method: "POST", body: payload, keepalive: true, mode: "cors" });
+        }
       } catch {
         // ignore
       }
     };
-    sendPulse("view");
+    sendPulse("view", 0, "");
+    window.addEventListener("scroll", measureScroll, { passive: true });
     let sentLeave = false;
     const onLeave = () => {
       if (sentLeave) return;
       sentLeave = true;
+      measureScroll();
       const secs = Math.round((Date.now() - startTs) / 1000);
-      if (secs >= 1) sendPulse("leave", secs);
+      if (secs >= 1) sendPulse("leave", secs, "");
     };
     const onVis = () => {
       if (document.visibilityState === "hidden") onLeave();
     };
     const onPulseClick = (e: MouseEvent) => {
-      const a = (e.target as HTMLElement | null)?.closest("a");
-      if (!a) return;
-      const h = a.getAttribute("href") || "";
-      if (h.startsWith("tel:")) sendPulse("call");
-      else if (h.includes("wa.me") || h.includes("whatsapp.com") || h.includes("viber")) sendPulse("lead");
+      const el = (e.target as HTMLElement | null)?.closest("a,button");
+      if (!el) return;
+      const h = el.getAttribute("href") || "";
+      const txt = (el.textContent || "").trim().replace(/\s+/g, " ").slice(0, 36);
+      if (h.startsWith("tel:")) sendPulse("call", 0, "Telefon");
+      else if (h.includes("wa.me") || h.includes("whatsapp.com")) sendPulse("lead", 0, "WhatsApp");
+      else if (h.includes("viber")) sendPulse("lead", 0, "Viber");
+      else if (txt && el.tagName === "BUTTON") sendPulse("click", 0, txt);
     };
     document.addEventListener("visibilitychange", onVis);
     window.addEventListener("pagehide", onLeave);
     document.addEventListener("click", onPulseClick, { passive: true });
     return () => {
+      window.removeEventListener("scroll", measureScroll);
       document.removeEventListener("visibilitychange", onVis);
       window.removeEventListener("pagehide", onLeave);
       document.removeEventListener("click", onPulseClick);
