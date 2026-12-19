@@ -38,9 +38,9 @@ const cookiesCopy: Record<Exclude<Lang, "ro">, {
     ]
    },
    {
-    h2: "2. Prior Consent (Opt-In) for Analytics & Advertising (Google / Meta)",
+    h2: "2. Prior Consent (Opt-In) for Analytics & Advertising (Google / Meta / Microsoft Clarity)",
     paragraphs: [
-     "By default, when you access the website, all third-party analytics and advertising measurement modules (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — max 90 days) are disabled (denied). They are activated exclusively if you explicitly click 'Accept' in the consent banner (stored locally in revimed_cookie_consent_v2). If you choose 'Essential Only', no marketing or analytics cookies are loaded."
+     "By default, when you access the website, all third-party analytics and advertising measurement modules (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — max 90 days / Microsoft Clarity _clck, _clsk — up to 12 months, heatmaps & anonymised navigation replay with forms masked, loaded with delay only after Accept) are disabled (denied). They are activated exclusively if you explicitly click 'Accept' in the consent banner (stored locally in revimed_cookie_consent_v2). If you choose 'Essential Only', no marketing or analytics cookies are loaded."
     ]
    },
    {
@@ -86,9 +86,9 @@ const cookiesCopy: Record<Exclude<Lang, "ro">, {
     ]
    },
    {
-    h2: "2. Предварительное согласие (Opt-In) на аналитику и рекламу (Google / Meta)",
+    h2: "2. Предварительное согласие (Opt-In) на аналитику и рекламу (Google / Meta / Microsoft Clarity)",
     paragraphs: [
-     "По умолчанию при входе на сайт все модули аналитики и оценки рекламы (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — до 90 дней) отключены (denied). Они активируются исключительно при явном нажатии кнопки «Принять» в панели согласия (выбор сохраняется локально в revimed_cookie_consent_v2). При выборе «Только необходимые» рекламные и аналитические cookies не загружаются."
+     "По умолчанию при входе на сайт все модули аналитики и оценки рекламы (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — до 90 дней / Microsoft Clarity _clck, _clsk — до 12 месяцев, тепловая карта и анонимизированная запись навигации с маскированием форм, загружается с задержкой только после «Принять») отключены (denied). Они активируются исключительно при явном нажатии кнопки «Принять» в панели согласия (выбор сохраняется локально в revimed_cookie_consent_v2). При выборе «Только необходимые» рекламные и аналитические cookies не загружаются."
     ]
    },
    {
@@ -134,9 +134,9 @@ const cookiesCopy: Record<Exclude<Lang, "ro">, {
     ]
    },
    {
-    h2: "2. Попередня згода (Opt-In) на аналітику та рекламу (Google / Meta)",
+    h2: "2. Попередня згода (Opt-In) на аналітику та рекламу (Google / Meta / Microsoft Clarity)",
     paragraphs: [
-     "За замовчуванням під час входу на сайт усі модулі аналітики та вимірювання реклами (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — до 90 днів) вимкнені (denied). Вони активуються виключно після явного натискання кнопки «Прийняти» на панелі згоди (вибір зберігається локально у revimed_cookie_consent_v2). Якщо ви обираєте «Лише необхідні», маркетингові cookies не завантажуються."
+     "За замовчуванням під час входу на сайт усі модулі аналітики та вимірювання реклами (Google Consent Mode v2 / Google Analytics 4 _ga / Google Ads _gcl_au / Meta Pixel _fbp, _fbc — до 90 днів / Microsoft Clarity _clck, _clsk — до 12 місяців, теплова карта та анонімізований запис навігації з маскуванням форм, завантажується із затримкою лише після «Прийняти») вимкнені (denied). Вони активуються виключно після явного натискання кнопки «Прийняти» на панелі згоди (вибір зберігається локально у revimed_cookie_consent_v2). Якщо ви обираєте «Лише необхідні», маркетингові cookies не завантажуються."
     ]
    },
    {
@@ -223,14 +223,14 @@ export default async function LocalizedCookiesPage({ params }: Props) {
      <aside className="rm-citable-summary" style={{ marginBottom: 20 }}>
       <div className="rm-citable-summary-head">
        <span className="rm-citable-pill">{copy.h1} · Revimed PLUS+</span>
-       <span className="rm-citable-date">IDNO 1011600011964 · Zero tracking</span>
+       <span className="rm-citable-date">IDNO 1011600011964 · Opt-In strict</span>
       </div>
       <p style={{ margin: 0 }}>
        {lang === "en"
-        ? "revimed.site (S.R.L. REVIMED PLUS, IDNO 1011600011964, Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2) is a static informational site with zero Google Analytics, zero Meta Pixel, and zero advertising cookies. Interactive self-assessment tools run strictly locally in your browser. Privacy inquiries: 022 60 50 60."
+        ? "revimed.site (S.R.L. REVIMED PLUS, IDNO 1011600011964, Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2) is a static informational site with zero advertising cookies; optional Microsoft Clarity (_clck, _clsk) loads only after explicit consent. Interactive self-assessment tools run strictly locally in your browser. Privacy inquiries: 022 60 50 60."
         : lang === "ru"
-          ? "revimed.site (S.R.L. REVIMED PLUS, IDNO 1011600011964, Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2): статический информационный сайт без Google Analytics, Meta Pixel и рекламных cookies. Интерактивные тесты работают локально в браузере. Контакт по конфиденциальности: 022 60 50 60."
-          : "revimed.site (S.R.L. REVIMED PLUS, IDNO 1011600011964, Кишинів, Чокана, вул. Мірча чел Бетрин 13/2): статичний інформаційний сайт без Google Analytics, Meta Pixel та рекламних cookies. Інтерактивні тести працюють локально у браузері. Контакт щодо конфіденційності: 022 60 50 60."}
+          ? "revimed.site (S.R.L. REVIMED PLUS, IDNO 1011600011964, Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2): статический информационный сайт без рекламных cookies; необязательный Microsoft Clarity (_clck, _clsk) загружается только после явного согласия. Интерактивные тесты работают локально в браузере. Контакт по конфиденциальности: 022 60 50 60."
+          : "revimed.site (S.R.L. REVIMED PLUS, IDNO 1011600011964, Кишинів, Чокана, вул. Мірча чел Бетрин 13/2): статичний інформаційний сайт без рекламних cookie; необовʼязковий Microsoft Clarity (_clck, _clsk) завантажується лише після явної згоди. Інтерактивні тести працюють локально у браузері. Контакт щодо конфіденційності: 022 60 50 60."}
       </p>
      </aside>
      {copy.sections.map((sec) => (

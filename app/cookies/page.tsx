@@ -47,7 +47,7 @@ export default function CookiesPage() {
        <span className="rm-citable-date">Legea nr. 133/2011 RM · Opt-In Strict</span>
       </div>
       <p style={{ margin: 0 }}>
-       Site-ul revimed.site (S.R.L. „REVIMED PLUS”, IDNO 1011600011964, Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2) nu colectează date medicale prin formulare online. Orice modul de statistică sau măsurare a campaniilor (Google Consent Mode v2 / GA4 / Meta Pixel) este blocat implicit (denied) și se activează exclusiv cu consimțământul dvs. explicit („Acceptă”). Contact confidențialitate: 022 60 50 60 · Autoritate: CNPDCP (datepersonale.md).
+       Site-ul revimed.site (S.R.L. „REVIMED PLUS”, IDNO 1011600011964, Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2) nu colectează date medicale prin formulare online. Orice modul de statistică sau măsurare a campaniilor (Google Consent Mode v2 / GA4 / Meta Pixel / Microsoft Clarity) este blocat implicit (denied) și se activează exclusiv cu consimțământul dvs. explicit („Acceptă”). Contact confidențialitate: 022 60 50 60 · Autoritate: CNPDCP (datepersonale.md).
       </p>
      </aside>
      <h2>1. Protecția datelor cu caracter personal (Legea nr. 133/2011)</h2>
@@ -63,15 +63,15 @@ export default function CookiesPage() {
       protecția datelor cu caracter personal</strong> a Republicii Moldova.
      </p>
 
-     <h2>2. Consimțământ prealabil (Opt-In) pentru Analiză &amp; Campanii (Google / Meta)</h2>
+     <h2>2. Consimțământ prealabil (Opt-In) pentru Analiză &amp; Campanii (Google / Meta / Microsoft Clarity)</h2>
      <p>
       În mod implicit, la accesarea site-ului, orice modul de analiză statistică sau măsurare a campaniilor publicitare
-      (Google Analytics 4 / Google Consent Mode v2 / Meta Pixel) este <strong>dezactivat (denied)</strong>. Aceste
+      (Google Analytics 4 / Google Consent Mode v2 / Meta Pixel / Microsoft Clarity) este <strong>dezactivat (denied)</strong>. Aceste
       module se activează exclusiv dacă apăsați explicit butonul <strong>„Acceptă”</strong> din bara de consimțământ:
      </p>
      <ul>
       <li><strong>Stocare tehnică necesară:</strong> <code>revimed_cookie_consent_v2</code> (reține local în browser opțiunea dvs. „accepted” sau „rejected”).</li>
-      <li><strong>Cookies opționale (doar după „Acceptă”):</strong> <code>_ga</code> (Google Analytics 4 — statistici anonime de trafic, max. 13–24 luni), <code>_gcl_au</code> (Google Ads — măsurare conversii, 90 zile) și <code>_fbp</code> / <code>_fbc</code> (Meta Pixel — măsurarea eficienței campaniilor pe Facebook/Instagram și numărul de apeluri inițiate, 90 zile).</li>
+      <li><strong>Cookies opționale (doar după „Acceptă”):</strong> <code>_ga</code> (Google Analytics 4 — statistici anonime de trafic, max. 13–24 luni), <code>_gcl_au</code> (Google Ads — măsurare conversii, 90 zile) și <code>_fbp</code> / <code>_fbc</code> (Meta Pixel — măsurarea eficienței campaniilor pe Facebook/Instagram și numărul de apeluri inițiate, 90 zile), precum și <code>_clck</code> / <code>_clsk</code> (Microsoft Clarity — hartă termică și reluare anonimizată a navigării, cu mascarea completă a formularelor și câmpurilor, până la 12 luni; se încarcă amânat, doar după „Acceptă”).</li>
      </ul>
      <p>
       Dacă alegeți <strong>„Doar Necesare”</strong>, nu se încarcă niciun script de marketing sau analiză terță, iar eventualele cookies sunt șterse automat. Vă puteți retrage sau modifica oricând opțiunea din setările browserului sau redeschizând bara de consimțământ.
@@ -112,7 +112,7 @@ export default function CookiesPage() {
 
      <h2>Политика конфиденциальности и Cookies (RU)</h2>
      <p>
-      Сайт <strong>revimed.site</strong> не собирает медицинские персональные данные через онлайн-формы. По умолчанию любые аналитические или рекламные модули (Google Consent Mode v2 / GA4 <code>_ga</code> / Meta Pixel <code>_fbp</code>, <code>_fbc</code> — до 90 дней) заблокированы (<code>denied</code>) и активируются исключительно при явном нажатии кнопки «Принять» (хранится в <code>revimed_cookie_consent_v2</code>). При выборе «Только необходимые» сторонние cookies не устанавливаются и удаляются. Интерактивные тесты работают строго локально в браузере. По вопросам защиты персональных данных (Закон РМ № 133/2011, надзорный орган CNPDCP — datepersonale.md) обращайтесь по тел. <strong>022 60 50 60</strong>.
+      Сайт <strong>revimed.site</strong> не собирает медицинские персональные данные через онлайн-формы. По умолчанию любые аналитические или рекламные модули (Google Consent Mode v2 / GA4 <code>_ga</code> / Meta Pixel <code>_fbp</code>, <code>_fbc</code> — до 90 дней / Microsoft Clarity <code>_clck</code>, <code>_clsk</code> — до 12 месяцев) заблокированы (<code>denied</code>) и активируются исключительно при явном нажатии кнопки «Принять» (хранится в <code>revimed_cookie_consent_v2</code>). При выборе «Только необходимые» сторонние cookies не устанавливаются и удаляются. Интерактивные тесты работают строго локально в браузере. По вопросам защиты персональных данных (Закон РМ № 133/2011, надзорный орган CNPDCP — datepersonale.md) обращайтесь по тел. <strong>022 60 50 60</strong>.
      </p>
 
      <div className="rm-quick-links-bar">
