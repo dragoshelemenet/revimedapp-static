@@ -23,7 +23,7 @@ declare global {
 const ENV_META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID?.trim() || "";
 const ENV_GA4_ID = process.env.NEXT_PUBLIC_GA4_ID?.trim() || "";
 const ENV_GOOGLE_ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID?.trim() || "";
-const ENV_CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID?.trim() || "";
+const ENV_CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID?.trim() || "zvlzer2nmn";
 
 const CONSENT_KEY = "revimed_cookie_consent_v2";
 const CONSENT_TS_KEY = "revimed_cookie_consent_ts";
@@ -328,8 +328,8 @@ export default function CookieConsentAndMeta() {
                 {isRu ? "Конфиденциальность · Закон № 133/2011" : "Confidențialitate · Legea nr. 133/2011"}
               </span>
               {isRu
-                ? "Используем только технически необходимые настройки и, с вашего согласия, анонимную статистику (Google / Meta)."
-                : "Folosim stocare tehnică necesară și, doar cu acordul dvs., statistici anonime (Google / Meta)."}{" "}
+                ? "Используем только технически необходимые настройки и, с вашего согласия, анонимную статистику и запись навигации (Google / Meta / Microsoft Clarity)."
+                : "Folosim stocare tehnică necesară și, doar cu acordul dvs., statistici anonime și reluare a navigării (Google / Meta / Microsoft Clarity)."}{" "}
               <Link
                 href={isRu ? "/ru/cookies/" : "/cookies/"}
                 style={{ color: "#0b8fd8", textDecoration: "underline", fontWeight: 700 }}
