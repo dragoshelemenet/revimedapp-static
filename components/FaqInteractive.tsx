@@ -142,7 +142,7 @@ export default function FaqInteractive({ items, lang = "ro" }: { items: FaqEntry
      )}
     </div>
 
-    <div className="rm-faq-cats" role="tablist" aria-label={ui.ariaCats}>
+    <div className="rm-faq-cats" role="group" aria-label={ui.ariaCats}>
      {categories.map((cat) => {
       const active = category === cat.id;
       const count =
@@ -153,8 +153,7 @@ export default function FaqInteractive({ items, lang = "ro" }: { items: FaqEntry
        <button
         key={cat.id}
         type="button"
-        role="tab"
-        aria-selected={active}
+        aria-pressed={active}
         onClick={() => setCategory(cat.id)}
         className={`rm-faq-cat-pill${active ? " is-active" : ""}`}
        >
@@ -193,11 +192,9 @@ export default function FaqInteractive({ items, lang = "ro" }: { items: FaqEntry
           {isOpen ? "−" : "+"}
          </span>
         </button>
-        {isOpen && (
-         <div className="rm-faq-answer">
+        <div className="rm-faq-answer" hidden={!isOpen}>
           <p>{item.answer}</p>
          </div>
-        )}
        </div>
       );
      })}

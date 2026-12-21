@@ -2,13 +2,12 @@
 
 Website oficial: **[https://revimed.site/](https://revimed.site/)**
 
-Centrul Medical **Revimed PLUS+** (*Revimed Plus SRL*, Chișinău, sectorul Ciocana, Str. Mircea cel Bătrân 13/2, MD-2044) oferă de peste 20 de ani consultații de **neurologie, neurochirurgie, neuropediatrie, diagnostic funcțional și fizioterapie** pe 25 de aparate medicale dedicate, sub coordonarea **Dr. Igor Revenco** (medic de categorie superioară, doctor în neurochirurgie USMF „Nicolae Testemițanu”, membru EANS, 35+ ani experiență).
+Centrul Medical **Revimed PLUS+** (*Revimed Plus SRL*, Chișinău, sectorul Ciocana, Str. Mircea cel Bătrân 13/2, MD-2044) oferă de peste 20 de ani consultații de **neurologie, neurochirurgie, diagnostic funcțional și fizioterapie** pe 25 de aparate medicale dedicate, sub coordonarea **Dr. Igor Revenco** (doctor în neurochirurgie USMF „Nicolae Testemițanu”, membru EANS, 35+ ani experiență).
 
 ## Pagini și servicii principale (2026)
 
 - [Neurolog Chișinău (500 MDL)](https://revimed.site/neurolog-chisinau/) · [Невролог Кишинёв](https://revimed.site/ru/nevrolog-kishinev/)
 - [Neurochirurg Chișinău — Evaluare RMN Hernie de Disc (300 MDL)](https://revimed.site/neurochirurg-chisinau/) · [Нейрохирург Кишинёв](https://revimed.site/ru/neyrohirurg-kishinev/)
-- [Neuropediatru Chișinău — Neurolog Copii](https://revimed.site/neuropediatru-chisinau/) · [Детский невролог Кишинёв](https://revimed.site/ru/detskiy-nevrolog-kishinev/)
 - [Fizioterapie Chișinău — 25 Aparate Medicale (150 MDL)](https://revimed.site/fizioterapie-chisinau/) · [Физиотерапия Кишинёв](https://revimed.site/ru/fizioterapiya-kishinev/)
 - [Terapia Electrosomn & Transair TES (150 MDL/oră)](https://revimed.site/electrosomn-chisinau/)
 - [Electroencefalografie EEG 19 Canale (1400 MDL)](https://revimed.site/eeg-chisinau/) · [ЭЭГ Кишинёв](https://revimed.site/ru/eeg-kishinev/)
