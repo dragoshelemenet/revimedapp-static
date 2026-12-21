@@ -20,14 +20,14 @@ export default function FizioterapieCiocanaChisinauPage() {
    crumbLabel="Fizioterapie Ciocana"
    h1="Fizioterapie, Kinetoterapie și Masaj Terapeutic în Sectorul Ciocana, Chișinău"
    lead="Centru medical de recuperare pentru maturi și copii pe bd. Mircea cel Bătrân 13/2 (Ciocana): 25 de aparate de fizioterapie la 100 MDL / 30 min, masaj terapeutic 200 MDL și kinetoterapie 250 MDL, sub coordonarea neurologului și neurochirurgului Dr. Igor Revenco."
-   directAnswer="Centrul Medical Revimed PLUS+ este situat în sectorul Ciocana, Chișinău (Str. Mircea cel Bătrân 13/2, MD-2044). Cele 43 de proceduri cu aparataj (electroforeză medicamentoasă, Amplipuls SMT, magnetoterapie, laser Spectr-LC, Electrosomn, Transair TES, Bi-LENAR, ultrasunete, Bioptron, JAD-masaj) au tariful orientativ de 100 MDL / 30 min (curs 5 ședințe: 500 MDL; 10 ședințe: 1000 MDL), masajul terapeutic 200 MDL / 60 min și kinetoterapia 250 MDL. Consultația la specialist costă 500 MDL (repetată 400 MDL). Programări: 022 60 50 60."
+   directAnswer="Centrul Medical Revimed PLUS+ este situat în sectorul Ciocana, Chișinău (Str. Mircea cel Bătrân 13/2, MD-2044). Cele 43 de proceduri cu aparataj (electroforeză medicamentoasă, Amplipuls SMT, magnetoterapie, laser Spectr-LC, Electrosomn, Transair TES, Bi-LENAR, ultrasunete, Bioptron, JAD-masaj) au tariful orientativ de 100 MDL / 30 min (curs 5 ședințe: 500 MDL, 10 ședințe: 1000 MDL), masajul terapeutic 200 MDL / 60 min și kinetoterapia 250 MDL. Consultația la specialist costă 500 MDL (repetată 400 MDL). Programări: 022 60 50 60."
    introParagraph="În sectorul Ciocana există mai multe săli de kinetoterapie sau masaj fără medic neurolog pe loc. La Revimed PLUS+, locuitorii din Ciocana, Rîșcani și Poșta Veche beneficiază în aceeași clădire de consultație neurologică și neurochirurgicală (evaluare RMN/CT), diagnostic funcțional (EEG, REG, EHO-EG, ESG) și o bază medicală completă cu 25 de aparate de fizioterapie."
    symptomsHeading="Proceduri de fizioterapie și recuperare disponibile în Ciocana"
    symptoms={[
-    "Electroterapie și neurostimulare: Electroforeză medicamentoasă, Amplipuls-4/5/6, Electrosomn-3/4T, Transair TES, Bi-LENAR, MDM (100 MDL / 30 min);",
-    "Magnetoterapie, laserterapie Spectr-LC, fototerapie Bioptron, Lampa Solux, ultrasunete și Darsonvalizare (100 MDL / 30 min);",
-    "Masaj terapeutic profund (200 MDL / 60 min), pat cu pietre de jad, vibromasaj KDJ (100 MDL / 30 min) și kinetoterapie (250 MDL);",
-    "Recuperare pentru dureri de spate, hernie de disc, sciatică, post-AVC, gonartroză, coxartroză, scolioză și neuropatii;",
+    "Electroterapie și neurostimulare: Electroforeză medicamentoasă, Amplipuls-4/5/6, Electrosomn-3/4T, Transair TES, Bi-LENAR, MDM (100 MDL / 30 min)",
+    "Magnetoterapie, laserterapie Spectr-LC, fototerapie Bioptron, Lampa Solux, ultrasunete și Darsonvalizare (100 MDL / 30 min)",
+    "Masaj terapeutic profund (200 MDL / 60 min), pat cu pietre de jad, vibromasaj KDJ (100 MDL / 30 min) și kinetoterapie (250 MDL)",
+    "Recuperare pentru dureri de spate, hernie de disc, sciatică, post-AVC, gonartroză, coxartroză, scolioză și neuropatii",
     "Acupunctură, reflexoterapie, peșteră de sare (100 MDL/oră) și băi curative cu nămol Saki (150 MDL/sesiune)."
    ]}
    approachHeading="Acces rapid cu transportul public în Ciocana (Str. Mircea cel Bătrân 13/2)"
@@ -63,7 +63,7 @@ export default function FizioterapieCiocanaChisinauPage() {
      [
       "Fizioterapie aparat (25 dispozitive medicale)",
       "Amplipuls, Electroforeză, Electrosomn, Laser, Magnet, Ultrasunete, Solux",
-      "100 MDL / 30 min (5 ședințe: 500 MDL; 10 ședințe: 1000 MDL)"
+      "100 MDL / 30 min (5 ședințe: 500 MDL, 10 ședințe: 1000 MDL)"
      ],
      [
       "Masaj terapeutic & Kinetoterapie",
@@ -79,7 +79,7 @@ export default function FizioterapieCiocanaChisinauPage() {
    }}
    faqs={[
     { q: "Unde exact în Ciocana se află centrul de fizioterapie Revimed PLUS+?", a: "Ne aflăm pe Str. Mircea cel Bătrân 13/2, MD-2044, sectorul Ciocana, Chișinău. Telefon recepție: 022 60 50 60 / +373 79 422 908." },
-    { q: "Cât costă procedurile de fizioterapie și kinetoterapie în Ciocana?", a: "Procedurile pe cele 25 de aparate medicale costă 100 MDL / 30 min (curs de 5 ședințe: 500 MDL; 10 ședințe: 1000 MDL). Masajul terapeutic de 60 min costă 200 MDL, iar kinetoterapia 250 MDL." },
+    { q: "Cât costă procedurile de fizioterapie și kinetoterapie în Ciocana?", a: "Procedurile pe cele 25 de aparate medicale costă 100 MDL / 30 min (curs de 5 ședințe: 500 MDL, 10 ședințe: 1000 MDL). Masajul terapeutic de 60 min costă 200 MDL, iar kinetoterapia 250 MDL." },
     { q: "Ce diferențiază Revimed PLUS+ de un cabinet obișnuit de kinetoterapie sau masaj?", a: "La Revimed PLUS+ procedurile se fac sub supravegherea unui medic neurolog și neurochirurg cu 35+ ani de experiență, având pe loc atât 25 de aparate de electro/magneto/laser-terapie, cât și evaluare clinică a imaginilor RMN." },
     { q: "Oferiți recuperare pentru maturi și copii?", a: "Da. Pregătim protocoale adaptate atât pentru maturi (hernie de disc, sciatică, recuperare post-AVC, artroză), cât și pentru copii (postură, scolioză, somn)." },
     { q: "Pot veni la fizioterapie fără consult inițial dacă am deja prescripție?", a: "Da, puteți aduce prescripția medicului dumneavoastră curant sau puteți programa o evaluare completă la Dr. Igor Revenco (500 MDL)." },

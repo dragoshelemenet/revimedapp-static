@@ -8,9 +8,9 @@ export const metadata = makeMetadata({
  path: "/dureri-de-spate-sciatica-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/dureri-de-spate-sciatica-chisinau/", ru: "/ru/boli-v-spine-ishias-kishinev/", "x-default": "/dureri-de-spate-sciatica-chisinau/" },
- title: "Dureri de Spate & Sciatică Chișinău — Neurolog & Fizioterapie",
+ title: "Dureri de Spate & Sciatică Chișinău: Neurolog & Fizioterapie",
  description:
-  "Tratament pentru dureri lombare, cervicale și sciatică în Chișinău (Ciocana) — evaluare neurolog/neurochirurg Dr. Igor Revenco, Amplipuls SMT, electroforeză și terapie Solux."
+  "Tratament pentru dureri lombare, cervicale și sciatică în Chișinău (Ciocana), evaluare neurolog/neurochirurg Dr. Igor Revenco, Amplipuls SMT, electroforeză și terapie Solux."
 });
 
 export default function Page() {
@@ -25,10 +25,10 @@ export default function Page() {
    introParagraph="Durerile de spate lombare sau cervicale și crizele de sciatică pot bloca complet activitatea zilnică. La Revimed PLUS+ Chișinău combinăm diagnosticul precis cu proceduri fizioterapeutice care reduc rapid inflamația și spasmul muscular."
    symptomsHeading="Când este indicat consultul de specialitate"
    symptoms={[
-    "Durere lombară acută sau cronică (lumbago) care revine frecvent;",
-    "Durere ascuțită care coboară pe fesă și picior (sciatică);",
-    "Durere cervicală cu iradiere în umăr, braț sau cu amețeli;",
-    "Rigiditate matinală și contracturi musculare dureroase;",
+    "Durere lombară acută sau cronică (lumbago) care revine frecvent",
+    "Durere ascuțită care coboară pe fesă și picior (sciatică)",
+    "Durere cervicală cu iradiere în umăr, braț sau cu amețeli",
+    "Rigiditate matinală și contracturi musculare dureroase",
     "Amorțeli sau furnicături la nivelul membrelor."
    ]}
    approachHeading="De ce combinăm neurologia cu fizioterapia pe loc"

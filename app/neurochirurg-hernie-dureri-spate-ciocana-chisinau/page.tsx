@@ -24,9 +24,9 @@ export default function NeurochirurgHernieDureriSpateCiocanaChisinauPage() {
    introParagraph="Majoritatea pacienților cu hernie sau protruzie discală L4-L5, L5-S1 ori C5-C6 doresc în primul rând o opinie clară: este nevoie de operație sau se poate recupera conservator? La Revimed PLUS+ evaluăm clinic și pe imaginea RMN dacă tratamentul nechirurgical este sigur și eficient."
    symptomsHeading="Afecțiuni vertebrale tratate și monitorizate în Ciocana"
    symptoms={[
-    "Protruzii și hernii de disc lombare (L4-L5, L5-S1) cu durere radiantă pe picior (sciatică);",
-    "Hernie cervicală (C5-C6, C6-C7) cu durere de gât, amețeli sau amorțeli în degete și braț;",
-    "Lumbago acut, spondilolistezis, stenoză spinală, sindrom piriform și dureri intercostale;",
+    "Protruzii și hernii de disc lombare (L4-L5, L5-S1) cu durere radiantă pe picior (sciatică)",
+    "Hernie cervicală (C5-C6, C6-C7) cu durere de gât, amețeli sau amorțeli în degete și braț",
+    "Lumbago acut, spondilolistezis, stenoză spinală, sindrom piriform și dureri intercostale",
     "Recuperare postoperatorie a coloanei vertebrale (220 MDL/ședință) și kinetoterapie (300 MDL)."
 ]}
    approachHeading="Protocol integrat fără operație când nu există compresie critică"
@@ -88,15 +88,15 @@ export default function NeurochirurgHernieDureriSpateCiocanaChisinauPage() {
    preparationChecklist={{
     "heading": "Ce să aduci la consultația de neurochirurgie",
     "steps": [
-        "Discul CD/DVD/stick sau imaginile RMN/CT și concluzia scrisă (este esențial pentru evaluare completă);",
-        "Extrasele de spitalizare sau operații anterioare, dacă au existat;",
+        "Discul CD/DVD/stick sau imaginile RMN/CT și concluzia scrisă (este esențial pentru evaluare completă)",
+        "Extrasele de spitalizare sau operații anterioare, dacă au existat",
         "Încălțăminte și haine comode pentru testarea reflexelor și mobilității coloanei."
     ]
 }}
    redFlagsNotice={{
     "heading": "Urgențe spinale: apelează 112 imediat",
     "items": [
-        "Pierderea bruscă a controlului urinar sau intestinal însoțită de amorțeală perineală (sindrom cauda equina);",
+        "Pierderea bruscă a controlului urinar sau intestinal însoțită de amorțeală perineală (sindrom cauda equina)",
         "Slăbiciune bruscă severă la unul sau ambele picioare ori după un traumatism de coloană: apelează 112."
     ]
 }}

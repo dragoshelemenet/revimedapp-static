@@ -24,10 +24,10 @@ export default function ProgramarePreturiCentruMedicalCiocanaChisinauPage() {
    introParagraph="Transparența costurilor înainte de vizită este unul dintre cele mai căutate criterii pentru pacienții din Ciocana. Mai jos găsești centralizate categoriile reale de tarife ale clinicii și răspunsurile la întrebările practice privind programarea."
    symptomsHeading="Structura completă a tarifelor orientative pe categorii (96 servicii)"
    symptoms={[
-    "Consultații de specialitate: Neurolog / Neurochirurg / Reflexolog / Acupuncturist 500 MDL primară (400 MDL repetată), Fitoterapeut 500 MDL;",
-    "Diagnostic funcțional: ECG (200 MDL), Uro-test (200 MDL), Ecografie organe interne (250 MDL), EHO-Encefalografie (250 MDL), REG Rheotest (500 MDL), Electrospondilografie ESG (500 MDL), RUNO (500 MDL), Cartografiere creier 3D (600 MDL), Evaluare neuropsihologică (700 MDL), Testare cognitivă (800 MDL), Analizator AMP 117 indici (1000 MDL), EEG (1600 MDL);",
-    "Fizioterapie, Kinetoterapie & Terapie Balneară: Ședință fizioterapie 30 min (150 MDL), Fizioterapie manuală 45 min (180 MDL), Masaj terapeutic 60 min (200 MDL), Reabilitare post-operatorie (220 MDL), Programe exerciții (300 MDL), Băi cu nămol (150 MDL), Hidroterapie (200 MDL/oră), Saună terapeutică (250 MDL/oră), Masaj cu nămol (300 MDL);",
-    "43 Echipamente și metode curative: Amplipuls, electroforeză, Electrosomn, Transair, Bi-LENAR, MDM, laser Spectr-LC, magnetoterapie, ultrasunete, ozonoterapie, acupunctură, Bioptron, KDJ/jad: 100 MDL / 30 min; Peștera de sare: 100 MDL / oră."
+    "Consultații de specialitate: Neurolog / Neurochirurg / Reflexolog / Acupuncturist 500 MDL primară (400 MDL repetată), Fitoterapeut 500 MDL",
+    "Diagnostic funcțional: ECG (200 MDL), Uro-test (200 MDL), Ecografie organe interne (250 MDL), EHO-Encefalografie (250 MDL), REG Rheotest (500 MDL), Electrospondilografie ESG (500 MDL), RUNO (500 MDL), Cartografiere creier 3D (600 MDL), Evaluare neuropsihologică (700 MDL), Testare cognitivă (800 MDL), Analizator AMP 117 indici (1000 MDL), EEG (1600 MDL)",
+    "Fizioterapie, Kinetoterapie & Terapie Balneară: Ședință fizioterapie 30 min (150 MDL), Fizioterapie manuală 45 min (180 MDL), Masaj terapeutic 60 min (200 MDL), Reabilitare post-operatorie (220 MDL), Programe exerciții (300 MDL), Băi cu nămol (150 MDL), Hidroterapie (200 MDL/oră), Saună terapeutică (250 MDL/oră), Masaj cu nămol (300 MDL)",
+    "43 Echipamente și metode curative: Amplipuls, electroforeză, Electrosomn, Transair, Bi-LENAR, MDM, laser Spectr-LC, magnetoterapie, ultrasunete, ozonoterapie, acupunctură, Bioptron, KDJ/jad: 100 MDL / 30 min, Peștera de sare: 100 MDL / oră."
 ]}
    approachHeading="Cum decurge programarea și plata la Revimed PLUS+"
    approachParagraphs={[
@@ -99,8 +99,8 @@ export default function ProgramarePreturiCentruMedicalCiocanaChisinauPage() {
    preparationChecklist={{
     "heading": "Informații esențiale înainte să suni pentru programare",
     "steps": [
-        "Pregătește motivul principal al vizitei (consultație adulți/copii, RMN hernie, ecografie/ECG sau recuperare);",
-        "Verifică programul clinicii: Luni-Vineri 09:00-15:00 pe str. Mircea cel Bătrân 13/2, Ciocana;",
+        "Pregătește motivul principal al vizitei (consultație adulți/copii, RMN hernie, ecografie/ECG sau recuperare)",
+        "Verifică programul clinicii: Luni-Vineri 09:00-15:00 pe str. Mircea cel Bătrân 13/2, Ciocana",
         "Păstrează numerele directe ale recepției: 022 60 50 60 și +373 79 422 908."
     ]
 }}
@@ -121,7 +121,7 @@ export default function ProgramarePreturiCentruMedicalCiocanaChisinauPage() {
     },
     {
         "q": "Prețurile de pe site sunt finale?",
-        "a": "Tarifele afișate pe site au caracter orientativ și nu constituie ofertă publică fermă; planul exact se confirmă după evaluarea medicului."
+        "a": "Tarifele afișate pe site au caracter orientativ și nu constituie ofertă publică fermă, planul exact se confirmă după evaluarea medicului."
     },
     {
         "q": "Cât costă pachetul complet consultație + ecografie + fizioterapie?",

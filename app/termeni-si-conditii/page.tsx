@@ -60,7 +60,7 @@ export default function TermsPage() {
      <p>
       Prin accesarea și utilizarea acestui site acceptați integral prezentii Termeni și Condiții. Navigarea pe site,
       citirea articolelor, utilizarea aplicațiilor sau apelul telefonic informativ <strong>nu constituie un act medical,
-      nu creează o relație medic–pacient și nu reprezintă un contract sau o ofertă publică fermă</strong>.
+      nu creează o relație medic-pacient și nu reprezintă un contract sau o ofertă publică fermă</strong>.
      </p>
 
      <h2>2. Lipsa garanțiilor și neasumarea corespondenței în timp real cu realitatea</h2>
@@ -86,9 +86,9 @@ export default function TermsPage() {
       de orice vizitator, pacient sau terț pentru:
      </p>
      <ul>
-      <li>orice diferență sau neconcordanță între informațiile, prețurile, aparatele ori fotografiile de pe site și situația faptică din realitate la sediul clinicii;</li>
-      <li>orice decizie luată pe baza textelor, articolelor, testelor, calculatoarelor sau exercițiilor de pe site, inclusiv automedicația, modificarea unui tratament sau amânarea prezentării la medic;</li>
-      <li>orice așteptare privind obținerea unui anumit rezultat medical sau de vindecare (rezultatele variază individual și nu sunt niciodată garantate);</li>
+      <li>orice diferență sau neconcordanță între informațiile, prețurile, aparatele ori fotografiile de pe site și situația faptică din realitate la sediul clinicii</li>
+      <li>orice decizie luată pe baza textelor, articolelor, testelor, calculatoarelor sau exercițiilor de pe site, inclusiv automedicația, modificarea unui tratament sau amânarea prezentării la medic</li>
+      <li>orice așteptare privind obținerea unui anumit rezultat medical sau de vindecare (rezultatele variază individual și nu sunt niciodată garantate)</li>
       <li>eventuale erori de redactare, omisiuni, întârzieri de actualizare, diferențe de traducere între RO / EN / RU / UA (versiunea în limba română și confirmarea de la recepție prevalează) sau întreruperi tehnice ale site-ului.</li>
      </ul>
 

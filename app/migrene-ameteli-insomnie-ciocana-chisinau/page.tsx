@@ -24,9 +24,9 @@ export default function MigreneAmeteliInsomnieCiocanaChisinauPage() {
    introParagraph="Durerile de cap persistente și vertijul afectează sever randamentul zilnic, iar abuzul de analgezice întreține frecvent cefaleea de rebound. În clinica noastră din Ciocana combinăm diagnosticarea cauzei (vasculară, cervicală sau vegetativă) cu terapii non-medicamentoase blânde."
    symptomsHeading="Simptome frecvent evaluate în Ciocana"
    symptoms={[
-    "Migrene cu sau fără aură, cefalee de tensiune și cefalee prin abuz medicamentos;",
-    "Amețeli, instabilitate la mers, vertij cervical și sindromul arterei vertebrale;",
-    "Zgomote în urechi (tinitus), sensibilitate la lumină/sunete și oboseală matinală;",
+    "Migrene cu sau fără aură, cefalee de tensiune și cefalee prin abuz medicamentos",
+    "Amețeli, instabilitate la mers, vertij cervical și sindromul arterei vertebrale",
+    "Zgomote în urechi (tinitus), sensibilitate la lumină/sunete și oboseală matinală",
     "Insomnie cronică, distonie neurovegetativă, atacuri de panică și epuizare (burnout)."
 ]}
    approachHeading="Neuromodulare și refacere neurovegetativă pe loc"
@@ -83,15 +83,15 @@ export default function MigreneAmeteliInsomnieCiocanaChisinauPage() {
    preparationChecklist={{
     "heading": "Sfaturi utile înainte de consultația pentru migrene sau amețeli",
     "steps": [
-        "Ține un scurt jurnal de 3-5 zile cu ora durerii, intensitatea și analgezicele luate;",
-        "Notează valorile tensiunii arteriale măsurate dimineața și seara;",
+        "Ține un scurt jurnal de 3-5 zile cu ora durerii, intensitatea și analgezicele luate",
+        "Notează valorile tensiunii arteriale măsurate dimineața și seara",
         "Evită cofeina în exces în ziua testării REG și Electrosomn."
     ]
 }}
    redFlagsNotice={{
     "heading": "Semne de alarmă la cefalee sau vertij: sună 112",
     "items": [
-        "Cefalee bruscă maximală în câteva secunde, febră cu ceafă înțepenită sau vedere dublă bruscă;",
+        "Cefalee bruscă maximală în câteva secunde, febră cu ceafă înțepenită sau vedere dublă bruscă",
         "Vertij brusc însoțit de vorbire neclară sau slăbiciune pe o parte a corpului: apelează 112."
     ]
 }}

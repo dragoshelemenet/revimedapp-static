@@ -25,9 +25,9 @@ export default function Page() {
    introParagraph="Locuiești în Ciocana, Rîșcani, Poșta Veche sau în suburbiile apropiate (Bubuieci, Colonița, Tohatin, Vadul lui Vodă) și cauți un neurolog fără săptămâni de așteptare la policlinică sau drumuri prin tot Chișinăul? Revimed PLUS+ oferă evaluarea neurologică, investigațiile funcționale și fizioterapia pe același bulevard Mircea cel Bătrân 13/2."
    symptomsHeading="Ce rezolvi într-un singur loc la cabinetul de neurologie din Ciocana"
    symptoms={[
-    "Consultații neurologice: dureri de cap, migrene, amețeli, amorțeli, insomnie, nevralgii, dureri de spate și sciatică;",
-    "Consultații de neurochirurgie cu analiza directă a imaginilor RMN/CT (hernie de disc, stenoză, a doua opinie);",
-    "Diagnostic funcțional neinvaziv pe loc: EEG 19 canale (1600 MDL), Cartografiere 3D (600 MDL), REG Rheotest (500 MDL), EHO-EG (250 MDL), AMP (1000 MDL);",
+    "Consultații neurologice: dureri de cap, migrene, amețeli, amorțeli, insomnie, nevralgii, dureri de spate și sciatică",
+    "Consultații de neurochirurgie cu analiza directă a imaginilor RMN/CT (hernie de disc, stenoză, a doua opinie)",
+    "Diagnostic funcțional neinvaziv pe loc: EEG 19 canale (1600 MDL), Cartografiere 3D (600 MDL), REG Rheotest (500 MDL), EHO-EG (250 MDL), AMP (1000 MDL)",
     "Fizioterapie cu 25 de aparate (100 MDL / 30 min), masaj terapeutic (200 MDL / 60 min) și kinetoterapie (250 MDL) sub supraveghere medicală."
    ]}
    approachHeading="Acces rapid din Ciocana și tot Chișinăul (Str. Mircea cel Bătrân 13/2)"

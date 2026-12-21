@@ -175,8 +175,8 @@ export default function LocalConditionLanding(p: LocalLandingProps) {
       <div className="rm-trust-banner-meta">
        <strong>Dr. Igor Revenco</strong> ·{" "}
        {isRu
-        ? "Невролог и нейрохирург · Член EANS · 35+ лет опыта · Пн–Пт 09:00–15:00 · Чеканы"
-        : "Medic Neurolog & Neurochirurg · Membru EANS · 35+ ani · Luni–Vineri 09:00–15:00 · Ciocana"}
+        ? "Невролог и нейрохирург · Член EANS · 35+ лет опыта · Пн-Пт 09:00-15:00 · Чеканы"
+        : "Medic Neurolog & Neurochirurg · Membru EANS · 35+ ani · Luni-Vineri 09:00-15:00 · Ciocana"}
       </div>
       <div className="rm-trust-banner-actions">
        <a href="tel:022605060" className="btn btn-primary btn-sm">
@@ -217,15 +217,15 @@ export default function LocalConditionLanding(p: LocalLandingProps) {
       </div>
      </div>
 
-     <aside className="rm-citable-summary" aria-label={isRu ? "Краткий ответ и цены" : "Pe scurt — date cheie și prețuri"}>
+     <aside className="rm-citable-summary" aria-label={isRu ? "Краткий ответ и цены" : "Pe scurt: date cheie și prețuri"}>
       <div className="rm-citable-summary-head">
-       <span className="rm-citable-pill">{isRu ? "Кратко — ключевые факты" : "Pe scurt — date cheie Revimed PLUS+"}</span>
+       <span className="rm-citable-pill">{isRu ? "Кратко: ключевые факты" : "Pe scurt: date cheie Revimed PLUS+"}</span>
        <span className="rm-citable-date">{isRu ? "Обновлено: Ноябрь 2026" : "Actualizat medical: Noiembrie 2026"}</span>
       </div>
       <p style={{ margin: 0 }}>
        {p.directAnswer ||
         (isRu
-         ? `В медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2) первичный приём невролога стоит 500 MDL (повторный — 400 MDL), нейрохирурга — 500 MDL (повторный — 400 MDL), процедуры из раздела лечебных методов (Электросон, Амплипульс, Электрофорез) — 100 MDL / 30 мин. Приём ведёт д-р Игорь Ревенко (35+ лет опыта, член EANS). Запись: 022 60 50 60.`
+         ? `В медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2) первичный приём невролога стоит 500 MDL (повторный 400 MDL), нейрохирурга 500 MDL (повторный 400 MDL), а процедуры из раздела лечебных методов (Электросон, Амплипульс, Электрофорез) стоят 100 MDL / 30 мин. Приём ведёт д-р Игорь Ревенко (35+ лет опыта, член EANS). Запись: 022 60 50 60.`
          : `La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), consultația primară la neurolog costă 500 MDL (repetată 400 MDL), la neurochirurg 500 MDL (repetată 400 MDL), iar procedurile din lista de metode curative (Electrosomn, Amplipuls, Electroforeză) costă 100 MDL / 30 min. Consultațiile sunt realizate de Dr. Igor Revenco (35+ ani experiență, membru EANS). Programări: 022 60 50 60.`)}
       </p>
      </aside>
@@ -269,12 +269,12 @@ export default function LocalConditionLanding(p: LocalLandingProps) {
       ))}
      </div>
 
-     <h2>{isRu ? "Прозрачная стоимость курса (2026) — без скрытых доплат" : "Cost estimativ transparent (2026) — fără costuri ascunse"}</h2>
+     <h2>{isRu ? "Ориентировочная стоимость курса (2026)" : "Cost estimativ transparent (2026)"}</h2>
      <div className="rm-price-advantage-grid">
       <div className="rm-price-adv-card">
        <span className="rm-adv-tag">{isRu ? "Консультация" : "Consultație"}</span>
        <strong>500 / 400 MDL</strong>
-       <span>{isRu ? "Первичный приём 500 MDL · Повторный 400 MDL (ниже среднего по Кишинёву 600–650 MDL)" : "Consultație primară 500 MDL · Repetată 400 MDL (sub media din Chișinău 600–650 MDL)"}</span>
+       <span>{isRu ? "Первичный приём 500 MDL · Повторный 400 MDL (ниже среднего по Кишинёву 600-650 MDL)" : "Consultație primară 500 MDL · Repetată 400 MDL (sub media din Chișinău 600-650 MDL)"}</span>
       </div>
       <div className="rm-price-adv-card">
        <span className="rm-adv-tag">{isRu ? "Курс 5 сеансов" : "Curs 5 ședințe"}</span>
@@ -284,40 +284,64 @@ export default function LocalConditionLanding(p: LocalLandingProps) {
       <div className="rm-price-adv-card">
        <span className="rm-adv-tag">{isRu ? "Курс 10 сеансов" : "Curs 10 ședințe"}</span>
        <strong>1000 MDL</strong>
-       <span>{isRu ? "Курс из 10 аппаратных процедур (100 MDL / 30 мин) · Лечебный массаж — 200 MDL" : "Curs de 10 proceduri aparat (100 MDL / 30 min) · Masaj terapeutic 60 min — 200 MDL"}</span>
+       <span>{isRu ? "Курс из 10 аппаратных процедур (100 MDL / 30 мин) · Лечебный массаж 200 MDL" : "Curs de 10 proceduri aparat (100 MDL / 30 min) · Masaj terapeutic 60 min: 200 MDL"}</span>
       </div>
      </div>
 
-     <h2>{decisionTable.heading}</h2>
-     <div className="rm-decision-table-wrap">
-      <table className="rm-decision-table">
-       <thead>
-        <tr>
-         {decisionTable.columns.map((col) => (
-          <th key={col}>{col}</th>
-         ))}
-        </tr>
-       </thead>
-       <tbody>
-        {decisionTable.rows.map((row, rIdx) => (
-         <tr key={rIdx} style={rIdx < decisionTable.rows.length - 1 ? { borderBottom: "1px solid rgba(11, 143, 216, 0.14)" } : undefined}>
-          {row.map((cell, cIdx) => (
-           <td key={cIdx} style={{ padding: "10px 12px" }}>
-            {cIdx === 0 ? <strong>{cell}</strong> : cell}
-           </td>
+     <details
+      style={{
+       marginBottom: 14,
+       padding: "12px 14px",
+       borderRadius: 14,
+       background: "rgba(240, 248, 255, 0.72)",
+       border: "1px solid rgba(11, 143, 216, 0.16)"
+      }}
+     >
+      <summary style={{ fontWeight: 700, color: "#08234a", cursor: "pointer", fontSize: "1.08rem" }}>
+       {decisionTable.heading}
+      </summary>
+      <div className="rm-decision-table-wrap" style={{ marginTop: 12 }}>
+       <table className="rm-decision-table">
+        <thead>
+         <tr>
+          {decisionTable.columns.map((col) => (
+           <th key={col}>{col}</th>
           ))}
          </tr>
-        ))}
-       </tbody>
-      </table>
-     </div>
+        </thead>
+        <tbody>
+         {decisionTable.rows.map((row, rIdx) => (
+          <tr key={rIdx} style={rIdx < decisionTable.rows.length - 1 ? { borderBottom: "1px solid rgba(11, 143, 216, 0.14)" } : undefined}>
+           {row.map((cell, cIdx) => (
+            <td key={cIdx} style={{ padding: "10px 12px" }}>
+             {cIdx === 0 ? <strong>{cell}</strong> : cell}
+            </td>
+           ))}
+          </tr>
+         ))}
+        </tbody>
+       </table>
+      </div>
+     </details>
 
-     <h2>{prepChecklist.heading}</h2>
-     <ol style={{ paddingLeft: 20, marginBottom: 20 }}>
-      {prepChecklist.steps.map((step) => (
-       <li key={step} style={{ marginBottom: 6 }}>{step}</li>
-      ))}
-     </ol>
+     <details
+      style={{
+       marginBottom: 20,
+       padding: "12px 14px",
+       borderRadius: 14,
+       background: "rgba(240, 248, 255, 0.72)",
+       border: "1px solid rgba(11, 143, 216, 0.16)"
+      }}
+     >
+      <summary style={{ fontWeight: 700, color: "#08234a", cursor: "pointer", fontSize: "1.08rem" }}>
+       {prepChecklist.heading}
+      </summary>
+      <ol style={{ paddingLeft: 20, marginTop: 10, marginBottom: 4 }}>
+       {prepChecklist.steps.map((step) => (
+        <li key={step} style={{ marginBottom: 6 }}>{step}</li>
+       ))}
+      </ol>
+     </details>
 
      <aside
       className="rm-citable-summary"
@@ -343,8 +367,8 @@ export default function LocalConditionLanding(p: LocalLandingProps) {
      <div className="rm-home-services-grid" style={{ marginBottom: 22 }}>
       {(isRu
        ? [
-          { name: "R. R.", text: "Место, где тебя действительно слышат. Д-р Игорь Ревенко — настоящий профессионал, внимательный и терпеливый, подробно объяснил каждый шаг лечения." },
-          { name: "I. B.", text: "Профессионализм, чуткость и заметный результат! Д-р Ревенко — отличный специалист по проблемам позвоночника, индивидуальный план помог даже при грыже диска." },
+          { name: "R. R.", text: "Место, где тебя действительно слышат. Д-р Игорь Ревенко внимательный и терпеливый специалист, подробно объяснил каждый шаг лечения." },
+          { name: "I. B.", text: "Профессионализм, чуткость и заметный результат! Д-р Ревенко отличный специалист по проблемам позвоночника, индивидуальный план помог даже при грыже диска." },
           { name: "D. T.", text: "Очень опытный невролог. Для нашей семьи это врач, который реально помог детям нормально развиваться и чувствовать себя уверенно." }
          ]
        : revimedReviews.slice(0, 3)
@@ -357,7 +381,7 @@ export default function LocalConditionLanding(p: LocalLandingProps) {
        >
         <span className="rm-home-service-badge">★★★★★ · Google</span>
         <p style={{ fontStyle: "italic" }}>„{rev.text}”</p>
-        <footer style={{ fontSize: 12.5, fontWeight: 700, color: "#075f9e" }}>— {rev.name}</footer>
+        <footer style={{ fontSize: 12.5, fontWeight: 700, color: "#075f9e" }}>{rev.name}</footer>
        </blockquote>
       ))}
      </div>

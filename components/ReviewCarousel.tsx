@@ -15,9 +15,9 @@ const reviews: Review[] = [
     rating: 5,
     text: {
       ro: "Un loc unde te simți cu adevărat ascultat. Medicul Igor Revenco este un adevărat profesionist, empatic și răbdător. A explicat fiecare pas al procedurii și tratamentului, ceea ce mi-a oferit multă siguranță.",
-      en: "A place where you truly feel heard. Dr. Igor Revenco is a genuine professional — empathetic and patient. He explained every step of the procedure and treatment, giving me real peace of mind.",
-      ru: "Место, где тебя действительно слышат. Доктор Игорь Ревенко — настоящий профессионал, чуткий и терпеливый. Он объяснил каждый этап процедур и лечения, что дало полную уверенность.",
-      ua: "Місце, де тебе справді чують. Лікар Ігор Ревенко — справжній професіонал, чуйний і терплячий. Він пояснив кожен етап процедур і лікування, що дало повну впевненість."
+      en: "A place where you truly feel heard. Dr. Igor Revenco is a genuine professional, empathetic and patient. He explained every step of the procedure and treatment, giving me real peace of mind.",
+      ru: "Место, где тебя действительно слышат. Доктор Игорь Ревенко, настоящий профессионал, чуткий и терпеливый. Он объяснил каждый этап процедур и лечения, что дало полную уверенность.",
+      ua: "Місце, де тебе справді чують. Лікар Ігор Ревенко, справжній професіонал, чуйний і терплячий. Він пояснив кожен етап процедур і лікування, що дало повну впевненість."
     }
   },
   {
@@ -26,8 +26,8 @@ const reviews: Review[] = [
     text: {
       ro: "Profesionalism, empatie și rezultate vizibile! Domnul doctor Revenco este un specialist desăvârșit în problemele coloanei vertebrale. Tratamentul personalizat a dat roade rapid, chiar și în caz de hernie de disc.",
       en: "Professionalism, empathy, and visible results! Dr. Revenco is an outstanding spine specialist. The personalized treatment worked quickly, even in a difficult herniated disc case.",
-      ru: "Профессионализм, чуткость и заметный результат! Доктор Ревенко — прекрасный специалист по проблемам позвоночника. Индивидуальное лечение помогло быстро даже при грыже диска.",
-      ua: "Професіоналізм, чуйність і помітний результат! Лікар Ревенко — чудовий спеціаліст із проблем хребта. Індивідуальне лікування швидко допомогло навіть при грижі диска."
+      ru: "Профессионализм, чуткость и заметный результат! Доктор Ревенко, прекрасный специалист по проблемам позвоночника. Индивидуальное лечение помогло быстро даже при грыже диска.",
+      ua: "Професіоналізм, чуйність і помітний результат! Лікар Ревенко, чудовий спеціаліст із проблем хребта. Індивідуальне лікування швидко допомогло навіть при грижі диска."
     }
   },
   {
@@ -46,8 +46,8 @@ const reviews: Review[] = [
     text: {
       ro: "Un neurolog foarte bun, cu multă experiență. Pentru familia mea, este unicul medic care mi-a ajutat copiii să se dezvolte normal și să se integreze la grădiniță și la școală.",
       en: "A highly experienced neurologist. For my family, he is the only doctor who truly helped my children develop well and thrive in kindergarten and school.",
-      ru: "Очень опытный невролог. Для моей семьи он — единственный врач, который помог моим детям нормально развиваться и адаптироваться в детском саду и школе.",
-      ua: "Дуже досвідчений невролог. Для моєї родини він — єдиний лікар, який допоміг моїм дітям нормально розвиватися та адаптуватися в садочку й школі."
+      ru: "Очень опытный невролог. Для моей семьи он, единственный врач, который помог моим детям нормально развиваться и адаптироваться в детском саду и школе.",
+      ua: "Дуже досвідчений невролог. Для моєї родини він, єдиний лікар, який допоміг моїм дітям нормально розвиватися та адаптуватися в садочку й школі."
     }
   },
   {
@@ -66,8 +66,8 @@ const reviews: Review[] = [
     text: {
       ro: "Un neurolog excepțional în Chișinău. Am fost la mulți medici, dar nimeni nu a pus diagnosticul corect ca domnul Igor. Clinica dispune și de echipamentul necesar pentru investigații pe loc.",
       en: "An exceptional neurologist in Chișinău. After visiting many doctors with no clear diagnosis, Dr. Igor identified the exact cause. Conveniently, the clinic also has the needed diagnostic equipment on site.",
-      ru: "Исключительный невролог в Кишинёве. До этого были у многих врачей, но только доктор Игорь поставил верный диагноз. Клиника оснащена необходимым оборудованием — всё удобно на месте.",
-      ua: "Винятковий невролог у Кишиневі. До цього зверталися до багатьох лікарів, але лише доктор Ігор поставив точний діагноз. Клініка оснащена необхідним обладнанням — усе зручно на місці."
+      ru: "Исключительный невролог в Кишинёве. До этого были у многих врачей, но только доктор Игорь поставил верный диагноз. Клиника оснащена необходимым оборудованием, всё удобно на месте.",
+      ua: "Винятковий невролог у Кишиневі. До цього зверталися до багатьох лікарів, але лише доктор Ігор поставив точний діагноз. Клініка оснащена необхідним обладнанням, усе зручно на місці."
     }
   },
   {
@@ -94,10 +94,10 @@ const reviews: Review[] = [
     name: "I. I.",
     rating: 5,
     text: {
-      ro: "Unul dintre cei mai calificați doctori de până acum — empatic, devotat profesiei, ascultător și calm. Recomandări clare pentru un tratament individualizat.",
-      en: "One of the most qualified doctors I have ever met — empathetic, dedicated, calm, and attentive, always offering clear guidance for individualized treatment.",
-      ru: "Один из самых квалифицированных врачей — чуткий, преданный профессии, спокойный и внимательный. Всегда даёт понятные рекомендации для индивидуального лечения.",
-      ua: "Один із найкваліфікованіших лікарів — чуйний, відданий професії, спокійний і уважний. Завжди надає зрозумілі рекомендації для індивідуального лікування."
+      ro: "Unul dintre cei mai calificați doctori de până acum, empatic, devotat profesiei, ascultător și calm. Recomandări clare pentru un tratament individualizat.",
+      en: "One of the most qualified doctors I have ever met, empathetic, dedicated, calm, and attentive, always offering clear guidance for individualized treatment.",
+      ru: "Один из самых квалифицированных врачей, чуткий, преданный профессии, спокойный и внимательный. Всегда даёт понятные рекомендации для индивидуального лечения.",
+      ua: "Один із найкваліфікованіших лікарів, чуйний, відданий професії, спокійний і уважний. Завжди надає зрозумілі рекомендації для індивідуального лікування."
     }
   },
   {
@@ -176,8 +176,8 @@ const reviews: Review[] = [
     text: {
       ro: "Un medic profesionist care își face munca de nota 10. Indiferent de oră, găsește timp să ofere răspunsul potrivit. Foarte mulțumită de clinica Revimed.",
       en: "A 10/10 professional who always takes time to answer questions thoughtfully. Very satisfied with the Revimed clinic.",
-      ru: "Профессионал на 10 из 10 — всегда находит время ответить на вопросы. Очень довольна клиникой Revimed.",
-      ua: "Професіонал на 10 із 10 — завжди знаходить час відповісти на запитання. Дуже задоволена клінікою Revimed."
+      ru: "Профессионал на 10 из 10, всегда находит время ответить на вопросы. Очень довольна клиникой Revimed.",
+      ua: "Професіонал на 10 із 10, завжди знаходить час відповісти на запитання. Дуже задоволена клінікою Revimed."
     }
   },
   {
@@ -185,7 +185,7 @@ const reviews: Review[] = [
     rating: 5,
     text: {
       ro: "Sunt fără cuvinte, în sfârșit un medic competent! Mi-a rezolvat o problemă foarte veche la care nimeni nu găsea soluția. Mergeți cu toată încrederea.",
-      en: "Speechless — finally a truly competent doctor! He solved a very old health issue no one else could figure out. Go with full confidence.",
+      en: "Speechless, finally a truly competent doctor! He solved a very old health issue no one else could figure out. Go with full confidence.",
       ru: "Наконец-то по-настоящему компетентный врач! Решил давнюю проблему, с которой никто не мог справиться. Рекомендую с полной уверенностью.",
       ua: "Нарешті по-справжньому компетентний лікар! Вирішив давню проблему, з якою ніхто не міг впоратися. Рекомендую з повною впевненістю."
     }
@@ -195,9 +195,9 @@ const reviews: Review[] = [
     rating: 5,
     text: {
       ro: "Clinica este super, de la intrare ești întâmpinat cu zâmbet, iar medicul este un profesionist cum rar vezi. Recomand cu încredere.",
-      en: "Great clinic — welcomed with a smile from the moment you walk in, and the doctor is a rare true professional. Warmly recommend.",
-      ru: "Отличная клиника — встречают с улыбкой, а врач — редкий профессионал. Искренне рекомендую.",
-      ua: "Чудова клініка — зустрічають із посмішкою, а лікар — рідкісний професіонал. Искренне рекомендую."
+      en: "Great clinic, welcomed with a smile from the moment you walk in, and the doctor is a rare true professional. Warmly recommend.",
+      ru: "Отличная клиника, встречают с улыбкой, а врач, редкий профессионал. Искренне рекомендую.",
+      ua: "Чудова клініка, зустрічають із посмішкою, а лікар, рідкісний професіонал. Искренне рекомендую."
     }
   },
   {
@@ -216,8 +216,8 @@ const reviews: Review[] = [
     text: {
       ro: "Domnul Revenco e medicul familiei mele încă din copilărie. Am urmat tratament recent la el și mă simt mult mai bine deja de 2 săptămâni.",
       en: "Dr. Revenco has been my family’s doctor since childhood. I recently completed treatment with him and have felt much better for two weeks already.",
-      ru: "Доктор Ревенко — наш семейный врач ещё с детства. Недавно прошёл у него курс лечения и уже 2 недели чувствую себя намного лучше.",
-      ua: "Лікар Ревенко — наш сімейний лікар ще з дитинства. Нещодавно пройшов у нього курс лікування й уже 2 тижні почуваюся значно краще."
+      ru: "Доктор Ревенко, наш семейный врач ещё с детства. Недавно прошёл у него курс лечения и уже 2 недели чувствую себя намного лучше.",
+      ua: "Лікар Ревенко, наш сімейний лікар ще з дитинства. Нещодавно пройшов у нього курс лікування й уже 2 тижні почуваюся значно краще."
     }
   }
 ];

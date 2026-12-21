@@ -24,9 +24,9 @@ const props: LocalLandingProps = {
   "symptoms": [
     "Consultație primară neurolog sau neurochirurg: 500 MDL",
     "Consultație repetată (control): 400 MDL",
-    "EEG 19 canale: 1600 MDL; cartografiere cerebrală 3D: 600 MDL",
-    "REG Rheotest: 500 MDL; EHO-EG: 250 MDL; Electrospondilografie ESG: 500 MDL; analizator AMP: 1000 MDL",
-    "Ședință de fizioterapie cu aparat: 100 MDL / 30 min (curs 5 ședințe: 500 MDL); masaj terapeutic 200 MDL / 60 min; kinetoterapie 250 MDL"
+    "EEG 19 canale: 1600 MDL, cartografiere cerebrală 3D: 600 MDL",
+    "REG Rheotest: 500 MDL, EHO-EG: 250 MDL, Electrospondilografie ESG: 500 MDL, analizator AMP: 1000 MDL",
+    "Ședință de fizioterapie cu aparat: 100 MDL / 30 min (curs 5 ședințe: 500 MDL), masaj terapeutic 200 MDL / 60 min, kinetoterapie 250 MDL"
   ],
   "approachHeading": "Ce teste neurologice sunt incluse și cum eviți costurile ascunse",
   "approachParagraphs": [
@@ -70,7 +70,7 @@ const props: LocalLandingProps = {
     },
     {
       "q": "Cât costă fizioterapia și recuperarea?",
-      "a": "O ședință cu aparat costă 100 MDL / 30 min (curs 5 ședințe 500 MDL; 10 ședințe 1000 MDL), masajul terapeutic 200 MDL / 60 min și kinetoterapia 250 MDL."
+      "a": "O ședință cu aparat costă 100 MDL / 30 min (curs 5 ședințe 500 MDL, 10 ședințe 1000 MDL), masajul terapeutic 200 MDL / 60 min și kinetoterapia 250 MDL."
     },
     {
       "q": "Se plătește în MDL sau este nevoie de asigurare?",

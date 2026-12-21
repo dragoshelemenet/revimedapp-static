@@ -8,7 +8,7 @@ export const metadata = makeMetadata({
  path: "/nevralgie-trigemen-pareza-faciala-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/nevralgie-trigemen-pareza-faciala-chisinau/", ru: "/ru/nevralgiya-troynichnogo-nerva-kishinev/", "x-default": "/nevralgie-trigemen-pareza-faciala-chisinau/" },
- title: "Nevralgie de Trigemen & Pareză Facială Chișinău — Tratament & Fizioterapie",
+ title: "Nevralgie de Trigemen & Pareză Facială Chișinău: Tratament & Fizioterapie",
  description: "Diagnostic și recuperare pentru nevralgie de trigemen, nevrită/pareză facială și nevralgie occipitală în Chișinău (Ciocana) cu Dr. Igor Revenco. Fizioterapie 100 MDL. 022 60 50 60."
 });
 
@@ -21,12 +21,12 @@ export default function NevralgieTrigemenParezaFacialaChisinauPage() {
    h1="Tratament Nevralgie de Trigemen și Pareză (Nevrită) Facială în Chișinău"
    lead="Evaluare neurologică și neurochirurgicală specializată pentru nervii cranieni (V și VII) și fizioterapie blândă țintită la Centrul Medical Revimed PLUS+ (Ciocana)."
    directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), consultația primară la medicul neurolog sau neurochirurg Dr. Igor Revenco (35+ ani experiență, membru EANS) costă 500 MDL (repetată 400 MDL), iar procedurile fizioterapeutice pentru nervii cranieni și periferici (electroforeză, laser, Bioptron, ultrasunete, acupunctură) costă 100 MDL / 30 min (tarife orientative). Programări: 022 60 50 60."
-   introParagraph="Afectarea nervului trigemen (dureri fulgerătoare în obraz, maxilar sau frunte, declanșate de masticație, vorbit ori curent de aer) și neuropatia nervului facial (pareza Bell — asimetria feței, imposibilitatea închiderii complete a ochiului) necesită diagnostic diferențial riguros și dozare extrem de atentă a fizioterapiei."
+   introParagraph="Afectarea nervului trigemen (dureri fulgerătoare în obraz, maxilar sau frunte, declanșate de masticație, vorbit ori curent de aer) și neuropatia nervului facial (pareza Bell, asimetria feței, imposibilitatea închiderii complete a ochiului) necesită diagnostic diferențial riguros și dozare extrem de atentă a fizioterapiei."
    symptomsHeading="Simptome evaluate la consultația pentru nervii cranieni"
    symptoms={[
-    "Dureri paroxistice, ca un „șoc electric”, pe o jumătate a feței, maxilar sau zona oculară (nevralgie de trigemen);",
-    "Slăbiciune sau asimetrie a musculaturii faciale, lăcrimare și dificultate la închiderea pleoapei (pareză facială periferică);",
-    "Durere iradiată din ceafă spre creștetul capului și tâmple (nevralgie occipitală Arnold);",
+    "Dureri paroxistice, ca un „șoc electric”, pe o jumătate a feței, maxilar sau zona oculară (nevralgie de trigemen)",
+    "Slăbiciune sau asimetrie a musculaturii faciale, lăcrimare și dificultate la închiderea pleoapei (pareză facială periferică)",
+    "Durere iradiată din ceafă spre creștetul capului și tâmple (nevralgie occipitală Arnold)",
     "Amorțeli faciale, hipersensibilitate cutanată sau contracturi reziduale după un episod de nevrită facială."
 ]}
    approachHeading="De ce contează experiența neurochirurgicală și fizioterapia fin dozată"
@@ -40,19 +40,19 @@ export default function NevralgieTrigemenParezaFacialaChisinauPage() {
         "slug": "lampa-solux",
         "title": "Fototerapie Bioptron & Solux",
         "image": "/images/equipment/lampa-solux.webp",
-        "desc": "Lumină polarizată neinvazivă pentru reducerea edemului perineural — 100 MDL / 30 min."
+        "desc": "Lumină polarizată neinvazivă pentru reducerea edemului perineural, 100 MDL / 30 min."
     },
     {
         "slug": "aparat-electroforeza-medicamentoasa",
         "title": "Electroforeză Medicală",
         "image": "/images/equipment/aparat-electroforeza-medicamentoasa.webp",
-        "desc": "Administrare transdermică blândă în nevralgii — 100 MDL / 30 min."
+        "desc": "Administrare transdermică blândă în nevralgii, 100 MDL / 30 min."
     },
     {
         "slug": "spectr-lc",
         "title": "Spectr-LC (Laser Terapeutic)",
         "image": "/images/equipment/spectr-lc.webp",
-        "desc": "Biostimulare laser pentru regenerarea fibrelor nervoase — 100 MDL / 30 min."
+        "desc": "Biostimulare laser pentru regenerarea fibrelor nervoase, 100 MDL / 30 min."
     }
 ]}
    faqs={[
@@ -62,7 +62,7 @@ export default function NevralgieTrigemenParezaFacialaChisinauPage() {
     },
     {
         "q": "Când trebuie mers de urgență la spital (112) în cazul unei asimetrii faciale?",
-        "a": "Dacă asimetria feței apare brusc împreună cu slăbiciune în braț/picior sau tulburare de vorbire, poate fi semn de AVC — apelați imediat 112."
+        "a": "Dacă asimetria feței apare brusc împreună cu slăbiciune în braț/picior sau tulburare de vorbire, poate fi semn de AVC, apelați imediat 112."
     }
 ]}
    relatedLinks={[

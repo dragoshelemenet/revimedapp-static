@@ -24,9 +24,9 @@ export default function EvaluareAmpScreeningFaraAcCiocanaChisinauPage() {
    introParagraph="Mulți pacienți: inclusiv copii sau persoane cu teamă de ace: caută în Ciocana o metodă orientativă de evaluare rapidă a echilibrului metabolic și vascular fără stres. Senzorii AMP analizează parametrii biofizici în câteva minute."
    symptomsHeading="Ce evaluează orientativ sistemul Biopromin AMP-Tech (117 indici)"
    symptoms={[
-    "Indicatori orientativi ai circulației centrale, periferice și microcirculației;",
-    "Profil orientativ metabolic, electrolitic, oxigenare tisulară și echilibru hidric;",
-    "Parametri funcționali de stres oxidativ, capacitate de adaptare și sistem nervos vegetativ;",
+    "Indicatori orientativi ai circulației centrale, periferice și microcirculației",
+    "Profil orientativ metabolic, electrolitic, oxigenare tisulară și echilibru hidric",
+    "Parametri funcționali de stres oxidativ, capacitate de adaptare și sistem nervos vegetativ",
     "Suport informațional rapid pentru orientarea spre consultație neurologică, ecografie (250 MDL) sau analize țintite."
 ]}
    approachHeading="Transparență clinică: rolul complementar al evaluării AMP"
@@ -88,15 +88,15 @@ export default function EvaluareAmpScreeningFaraAcCiocanaChisinauPage() {
    preparationChecklist={{
     "heading": "Cum te pregătești pentru evaluarea AMP",
     "steps": [
-        "Evită consumul de cafea, alcool și mese grele cu 2-3 ore înainte de măsurare;",
-        "Îndepărtează accesoriile metalice (ceas, brățări) de pe zonele de contact ale senzorilor;",
+        "Evită consumul de cafea, alcool și mese grele cu 2-3 ore înainte de măsurare",
+        "Îndepărtează accesoriile metalice (ceas, brățări) de pe zonele de contact ale senzorilor",
         "Stai liniștit 10 minute înainte de înregistrare pentru valori stabile."
     ]
 }}
    redFlagsNotice={{
     "heading": "Atenție la stările acute: apelează 112",
     "items": [
-        "Evaluarea AMP nu este destinată urgențelor medicale (dureri toracice acute, sângerări, pierderi de cunoștință);",
+        "Evaluarea AMP nu este destinată urgențelor medicale (dureri toracice acute, sângerări, pierderi de cunoștință)",
         "Pentru orice urgență medicală sunați imediat la 112."
     ]
 }}

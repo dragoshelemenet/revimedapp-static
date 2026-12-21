@@ -58,7 +58,7 @@ const props: LocalLandingProps = {
   "faqs": [
     {
       "q": "Cât costă fizioterapia și kinetoterapia în Ciocana la Revimed PLUS+?",
-      "a": "O ședință de fizioterapie cu aparat costă 100 MDL / 30 min (curs de 5 ședințe: 500 MDL; 10 ședințe: 1000 MDL). Masajul terapeutic de 60 min costă 200 MDL, iar kinetoterapia 250 MDL."
+      "a": "O ședință de fizioterapie cu aparat costă 100 MDL / 30 min (curs de 5 ședințe: 500 MDL, 10 ședințe: 1000 MDL). Masajul terapeutic de 60 min costă 200 MDL, iar kinetoterapia 250 MDL."
     },
     {
       "q": "Prin ce diferă recuperarea la Revimed PLUS+ față de un cabinet obișnuit de masaj sau fitness?",

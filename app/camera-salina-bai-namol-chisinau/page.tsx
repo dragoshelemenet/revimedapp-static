@@ -9,7 +9,7 @@ export const metadata = makeMetadata({
  localized: false,
  alternatesLanguages: { ro: "/camera-salina-bai-namol-chisinau/", ru: "/ru/solyanaya-peshchera-gryazevye-vanny-kishinev/", "x-default": "/camera-salina-bai-namol-chisinau/" },
  title: "Cameră Salină (100 MDL) & Băi cu Nămol Saki (150 MDL) Chișinău",
- description: "Aeroionoterapie în peștera de sare (cameră salină — 100 MDL/oră), băi curative cu nămol din Saki (150 MDL) și saună cu plante (250 MDL) în Chișinău (Ciocana). 022 60 50 60."
+ description: "Aeroionoterapie în peștera de sare (cameră salină, 100 MDL/oră), băi curative cu nămol din Saki (150 MDL) și saună cu plante (250 MDL) în Chișinău (Ciocana). 022 60 50 60."
 });
 
 export default function CameraSalinaBaiNamolChisinauPage() {
@@ -24,15 +24,15 @@ export default function CameraSalinaBaiNamolChisinauPage() {
    introParagraph="Procedurile balneare și aeroionoterapia în camera salină completează programele de recuperare neurologică, articulară și respiratorie, oferind pacienților din Chișinău acces la aplicații cu nămol de Saki și microclimat salin fără deplasare în stațiuni balneare."
    symptomsHeading="Proceduri balneare și de haloterapie în lista clinicii"
    symptoms={[
-    "Aeroionoterapie în peștera de sare (cameră salină pentru adulți și copii) — 100 MDL/oră;",
-    "Băi curative cu nămol din Saki, hidrosulfurice, cu magneziu, IodoBrom, terebentină sau extract de pin — 150 MDL/sesiune;",
-    "Saună curativă cu plante medicinale — 250 MDL/oră și hidroterapie — 200 MDL/oră;",
-    "Masaj cu nămol (60 min) — 300 MDL și tratament combinat hidroterapie + masaj — 400 MDL/oră."
+    "Aeroionoterapie în peștera de sare (cameră salină pentru adulți și copii), 100 MDL/oră",
+    "Băi curative cu nămol din Saki, hidrosulfurice, cu magneziu, IodoBrom, terebentină sau extract de pin, 150 MDL/sesiune",
+    "Saună curativă cu plante medicinale, 250 MDL/oră și hidroterapie, 200 MDL/oră",
+    "Masaj cu nămol (60 min), 300 MDL și tratament combinat hidroterapie + masaj, 400 MDL/oră."
 ]}
    approachHeading="Recomandare medicală și verificarea disponibilității la recepție"
    approachParagraphs={[
     "Băile calde cu nămol și sauna au contraindicații specifice (hipertensiune necontrolată, afecțiuni cardiace decompensate, stări febrile, sarcină, afecțiuni oncologice sau dermatologice acute), motiv pentru care se efectuează după consult medical.",
-    "Toate tarifele și procedurile afișate pe site au caracter orientativ; disponibilitatea programărilor pentru procedurile balneare se confirmă telefonic la recepția clinicii (022 60 50 60)."
+    "Toate tarifele și procedurile afișate pe site au caracter orientativ, disponibilitatea programărilor pentru procedurile balneare se confirmă telefonic la recepția clinicii (022 60 50 60)."
 ]}
    equipmentHeading="Terapie balneară și recuperare complementară"
    equipmentCards={[

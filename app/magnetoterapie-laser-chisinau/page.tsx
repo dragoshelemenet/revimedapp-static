@@ -9,7 +9,7 @@ export const metadata = makeMetadata({
  localized: false,
  alternatesLanguages: { ro: "/magnetoterapie-laser-chisinau/", ru: "/ru/magnitoterapiya-lazer-kishinev/", "x-default": "/magnetoterapie-laser-chisinau/" },
  title: "Magnetoterapie, Laseroterapie & Bioptron Chișinău (100 MDL / 30 min)",
- description: "Magnetoterapie, terapie cu laser, fototerapie Bioptron și ultrasunete în Chișinău (Ciocana) la Revimed PLUS+ — 100 MDL / 30 min. Dureri articulare, coloană, recuperare. 022 60 50 60."
+ description: "Magnetoterapie, terapie cu laser, fototerapie Bioptron și ultrasunete în Chișinău (Ciocana) la Revimed PLUS+, 100 MDL / 30 min. Dureri articulare, coloană, recuperare. 022 60 50 60."
 });
 
 export default function MagnetoterapieLaserChisinauPage() {
@@ -18,15 +18,15 @@ export default function MagnetoterapieLaserChisinauPage() {
    lang="ro"
    path="/magnetoterapie-laser-chisinau"
    crumbLabel="Magnetoterapie & Laser Chișinău"
-   h1="Magnetoterapie, Terapie cu Laser și Fototerapie Bioptron în Chișinău — 100 MDL / 30 min"
+   h1="Magnetoterapie, Terapie cu Laser și Fototerapie Bioptron în Chișinău, 100 MDL / 30 min"
    lead="Proceduri fizioterapeutice neinvazive pentru reducerea inflamației, stimularea microcirculației și recuperarea coloanei și articulațiilor la Centrul Medical Revimed PLUS+ (Ciocana)."
    directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), ședințele de magnetoterapie, terapie cu laser, fototerapie Bioptron, fotocataliză magnetică și terapie cu ultrasunete din secțiunea echipamente și metode curative au tariful orientativ de 100 MDL / 30 min, iar consultația primară la medic specialist costă 500 MDL (repetată 400 MDL). Programări: 022 60 50 60."
    introParagraph="Combinația dintre câmpul magnetic de joasă frecvență (magnetoterapie), radiația laser terapeutică / fototerapia polarizată (Spectr-LC, Bioptron, Lampa Solux) și ultrasunete este utilizată în recuperarea medicală pentru efectul trofic, decontracturant și de susținere a regenerării tisulare."
    symptomsHeading="Indicații uzuale stabilite de medicul specialist"
    symptoms={[
-    "Artroze (gonartroză, coxartroză, artroză sacroiliacă), artrite și dureri articulare;",
-    "Osteocondroză cervicală și lombară, hernie de disc, spondiloză și radiculopatii;",
-    "Tendinite, periartrită scapulo-humerală (umăr înghețat), sindrom de tunel carpian și pinten calcanean;",
+    "Artroze (gonartroză, coxartroză, artroză sacroiliacă), artrite și dureri articulare",
+    "Osteocondroză cervicală și lombară, hernie de disc, spondiloză și radiculopatii",
+    "Tendinite, periartrită scapulo-humerală (umăr înghețat), sindrom de tunel carpian și pinten calcanean",
     "Recuperare post-traumatică, post-operatorie și neuropatii periferice."
 ]}
    approachHeading="Protocol fizioterapeutic personalizat și verificarea contraindicațiilor"
@@ -40,19 +40,19 @@ export default function MagnetoterapieLaserChisinauPage() {
         "slug": "spectr-lc",
         "title": "Spectr-LC (Laser & Fotocataliză)",
         "image": "/images/equipment/spectr-lc.webp",
-        "desc": "Terapie fotomagnetică și laser pentru inflamații și dureri — 100 MDL / 30 min."
+        "desc": "Terapie fotomagnetică și laser pentru inflamații și dureri, 100 MDL / 30 min."
     },
     {
         "slug": "lampa-solux",
         "title": "Fototerapie Solux & Bioptron",
         "image": "/images/equipment/lampa-solux.webp",
-        "desc": "Fototerapie cu lumină polarizată și infraroșu terapeutic — 100 MDL / 30 min."
+        "desc": "Fototerapie cu lumină polarizată și infraroșu terapeutic, 100 MDL / 30 min."
     },
     {
         "slug": "kandadzia-kang-da-jia-lqx-2000a",
         "title": "Recuperare Fizioterapeutică",
         "image": "/images/equipment/kandadzia-kang-da-jia-lqx-2000a.webp",
-        "desc": "Combinare cu vibromasaj și electroterapie — 100 MDL / 30 min."
+        "desc": "Combinare cu vibromasaj și electroterapie, 100 MDL / 30 min."
     }
 ]}
    faqs={[

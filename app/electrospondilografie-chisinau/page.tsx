@@ -8,8 +8,8 @@ export const metadata = makeMetadata({
  path: "/electrospondilografie-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/electrospondilografie-chisinau/", ru: "/ru/elektrospondilografiya-kishinev/", "x-default": "/electrospondilografie-chisinau/" },
- title: "Electrospondilografie Chișinău (500 MDL) — Diagnostic Funcțional Coloană",
- description: "Examinare computerizată cu electrospondilografie a coloanei vertebrale în Chișinău (Ciocana) la Revimed PLUS+ — 500 MDL. Evaluare neinvazivă fără radiații. 022 60 50 60."
+ title: "Electrospondilografie Chișinău (500 MDL): Diagnostic Funcțional Coloană",
+ description: "Examinare computerizată cu electrospondilografie a coloanei vertebrale în Chișinău (Ciocana) la Revimed PLUS+, 500 MDL. Evaluare neinvazivă fără radiații. 022 60 50 60."
 });
 
 export default function ElectrospondilografieChisinauPage() {
@@ -18,15 +18,15 @@ export default function ElectrospondilografieChisinauPage() {
    lang="ro"
    path="/electrospondilografie-chisinau"
    crumbLabel="Electrospondilografie Chișinău"
-   h1="Examinare Computerizată cu Electrospondilografie în Chișinău — 500 MDL"
+   h1="Examinare Computerizată cu Electrospondilografie în Chișinău, 500 MDL"
    lead="Evaluare funcțională computerizată, neinvazivă și fără radiații a segmentelor coloanei vertebrale și a rădăcinilor nervoase spinale la Centrul Medical Revimed PLUS+ (Ciocana)."
    directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), examinarea computerizată cu electrospondilografie costă 500 MDL, iar consultația primară la medic neurolog sau neurochirurg (Dr. Igor Revenco, 35+ ani experiență, membru EANS) costă 500 MDL (repetată 400 MDL, tarife orientative). Programări: 022 60 50 60."
    introParagraph="Electrospondilografia (ESG) este o metodă de diagnostic funcțional computerizat care evaluează starea funcțională a segmentelor vertebrale (cervicale, toracale, lombare și sacrale) și reactivitatea radiculară, completând examenul neurologic și investigațiile imagistice (RMN/CT)."
    symptomsHeading="Când este utilă electrospondilografia coloanei (500 MDL)"
    symptoms={[
-    "Dureri cervicale, toracale sau lombare recurente, osteocondroză și spondiloză;",
-    "Radiculopatii, sciatică, amorțeli sau furnicături pe braț ori picior;",
-    "Monitorizarea neinvazivă (fără radiații) a evoluției în timpul cursului de fizioterapie și kinetoterapie;",
+    "Dureri cervicale, toracale sau lombare recurente, osteocondroză și spondiloză",
+    "Radiculopatii, sciatică, amorțeli sau furnicături pe braț ori picior",
+    "Monitorizarea neinvazivă (fără radiații) a evoluției în timpul cursului de fizioterapie și kinetoterapie",
     "Evaluare funcțională complementară la pacienții cu hernie de disc sau tulburări de postură."
 ]}
    approachHeading="Cum decurge examinarea și cum se integrează în planul de recuperare"
@@ -46,13 +46,13 @@ export default function ElectrospondilografieChisinauPage() {
         "slug": "amplipuls-5",
         "title": "Amplipuls-5 / Amplipuls-6",
         "image": "/images/equipment/amplipuls-5.webp",
-        "desc": "Electroterapie sinusoidală modulată pentru decompresie musculară — 100 MDL / 30 min."
+        "desc": "Electroterapie sinusoidală modulată pentru decompresie musculară, 100 MDL / 30 min."
     },
     {
         "slug": "aparat-electroforeza-medicamentoasa",
         "title": "Electroforeză Medicală",
         "image": "/images/equipment/aparat-electroforeza-medicamentoasa.webp",
-        "desc": "Terapie locală antiinflamatoare pe segmentul vertebral — 100 MDL / 30 min."
+        "desc": "Terapie locală antiinflamatoare pe segmentul vertebral, 100 MDL / 30 min."
     }
 ]}
    faqs={[

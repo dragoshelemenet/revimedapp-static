@@ -10,7 +10,7 @@ export const metadata = makeMetadata({
  alternatesLanguages: { ro: "/hernie-de-disc-chisinau/", ru: "/ru/gryzha-diska-kishinev/", "x-default": "/hernie-de-disc-chisinau/" },
  title: "Tratament Hernie de Disc fără Operație Chișinău | Neurochirurg",
  description:
-  "Evaluare RMN și tratament conservator pentru hernie de disc lombară și cervicală în Chișinău (Ciocana) — Dr. Igor Revenco, neurochirurg membru EANS, 35+ ani experiență, fizioterapie SMT."
+  "Evaluare RMN și tratament conservator pentru hernie de disc lombară și cervicală în Chișinău (Ciocana), Dr. Igor Revenco, neurochirurg membru EANS, 35+ ani experiență, fizioterapie SMT."
 });
 
 export default function Page() {
@@ -25,10 +25,10 @@ export default function Page() {
    introParagraph="Diagnosticul de hernie de disc lombară, cervicală sau toracală nu înseamnă automat operație. La Centrul Medical Revimed PLUS+ din Chișinău (sectorul Ciocana), analizăm direct secțiunile RMN și examenul clinic pentru a alege cea mai sigură direcție: tratament conservator și fizioterapie țintită sau, doar când este strict necesar, recomandare chirurgicală."
    symptomsHeading="Simptome care indică necesitatea evaluării herniei de disc"
    symptoms={[
-    "Durere lombară sau cervicală persistentă care se agravează la șezut ori mișcare;",
-    "Durere care iradiază pe picior (sciatică) sau pe braț până în degete;",
-    "Amorțeli, furnicături sau senzație de arsură pe traiectul nervului;",
-    "Contractură musculară paravertebrală și limitarea mobilității;",
+    "Durere lombară sau cervicală persistentă care se agravează la șezut ori mișcare",
+    "Durere care iradiază pe picior (sciatică) sau pe braț până în degete",
+    "Amorțeli, furnicături sau senzație de arsură pe traiectul nervului",
+    "Contractură musculară paravertebrală și limitarea mobilității",
     "Slăbiciune musculară sau oboseală rapidă la mers."
    ]}
    approachHeading="Cum abordăm hernia de disc la Revimed PLUS+ Chișinău"
@@ -45,7 +45,7 @@ export default function Page() {
    faqs={[
     { q: "Pot evita operația dacă am hernie de disc L4-L5 sau L5-S1?", a: "Da, în majoritatea cazurilor fără deficit motor sever progresiv, tratamentul conservator și fizioterapia țintită oferă ameliorare stabilă fără intervenție chirurgicală." },
     { q: "Ce trebuie să aduc la consultația pentru hernie de disc?", a: "Aduceți neapărat imaginile RMN sau CT pe CD/film (nu doar concluzia scrisă) și lista tratamentelor încercate anterior." },
-    { q: "Câte ședințe de fizioterapie sunt necesare?", a: "Un curs orientativ cuprinde 5–10 ședințe stabilite individual de medic." }
+    { q: "Câte ședințe de fizioterapie sunt necesare?", a: "Un curs orientativ cuprinde 5-10 ședințe stabilite individual de medic." }
    ]}
    relatedLinks={[
     { href: "/blog/recuperare-kinetoterapie-dupa-operatie-coloana-hernie-disc-chisinau/", label: "Ghid: Recuperare după operație de coloană" },

@@ -74,7 +74,7 @@ const props: LocalLandingProps = {
     },
     {
       "q": "Cum ajung din Ciocana sau Rîșcani la clinică?",
-      "a": "Direct pe bd. Mircea cel Bătrân 13/2 (troleibuze 12, 13, 23, 24, 26; autobuze 5, 23; microbuze 113, 191)."
+      "a": "Direct pe bd. Mircea cel Bătrân 13/2 (troleibuze 12, 13, 23, 24, 26, autobuze 5, 23, microbuze 113, 191)."
     },
     {
       "q": "Este nevoie de bilet de trimitere?",

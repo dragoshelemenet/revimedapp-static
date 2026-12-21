@@ -106,7 +106,7 @@ const copyByLang: Record<Lang, ProfileCopy> = {
         year: "2023",
         type: "Articol · IBN",
         title: "Trauma craniocerebrală la copii: teste radioimunologice",
-        authors: "Igor Revenco, Svetlana Hadjiu (USMF „Nicolae Testemițanu”; IMSP Institutul Mamei și Copilului)",
+        authors: "Igor Revenco, Svetlana Hadjiu (USMF „Nicolae Testemițanu”, IMSP Institutul Mamei și Copilului)",
         venue:
           "Conferința „Cercetarea în biomedicină și sănătate”, Ed. 1, 18-20 octombrie 2023, Chișinău, p. 392",
         identifier: "ISSN 2345-1476",
@@ -202,7 +202,7 @@ const copyByLang: Record<Lang, ProfileCopy> = {
         year: "2023",
         type: "Paper · IBN",
         title: "Cranio-cerebral trauma in children: radioimmunological tests",
-        authors: "Igor Revenco, Svetlana Hadjiu (USMF “Nicolae Testemițanu”; Mother and Child Institute)",
+        authors: "Igor Revenco, Svetlana Hadjiu (USMF “Nicolae Testemițanu”, Mother and Child Institute)",
         venue:
           "Conference “Research in Biomedicine and Health”, 1st Ed., Oct 18-20, 2023, Chișinău, p. 392",
         identifier: "ISSN 2345-1476",
@@ -298,7 +298,7 @@ const copyByLang: Record<Lang, ProfileCopy> = {
         year: "2023",
         type: "Статья · IBN",
         title: "Черепно-мозговая травма у детей: радиоиммунологические тесты",
-        authors: "Игорь Ревенко, Светлана Хаджиу (USMF им. Н. Тестемицану; Институт матери и ребёнка)",
+        authors: "Игорь Ревенко, Светлана Хаджиу (USMF им. Н. Тестемицану, Институт матери и ребёнка)",
         venue:
           "Конференция «Cercetarea în biomedicină și sănătate», 1-е изд., 18-20 октября 2023, Кишинёв, с. 392",
         identifier: "ISSN 2345-1476",
@@ -394,7 +394,7 @@ const copyByLang: Record<Lang, ProfileCopy> = {
         year: "2023",
         type: "Стаття · IBN",
         title: "Черепно-мозкова травма у дітей: радіоімунологічні тести",
-        authors: "Ігор Ревенко, Світлана Хаджіу (USMF ім. М. Тестеміцану; Інститут матері та дитини)",
+        authors: "Ігор Ревенко, Світлана Хаджіу (USMF ім. М. Тестеміцану, Інститут матері та дитини)",
         venue:
           "Конференція «Cercetarea în biomedicină și sănătate», 1-ше вид., 18-20 жовтня 2023, Кишинів, с. 392",
         identifier: "ISSN 2345-1476",
@@ -729,7 +729,7 @@ export default function DoctorProfilePage({ lang = "ro" }: { lang?: Lang }) {
                     >
                       <img
                         src={pub.coverImage}
-                        alt={`${pub.title} — ${c.name}`}
+                        alt={`${pub.title}, ${c.name}`}
                         width={480}
                         height={643}
                         loading="lazy"
@@ -779,7 +779,7 @@ export default function DoctorProfilePage({ lang = "ro" }: { lang?: Lang }) {
                       </a>
                     </h3>
                     <p style={{ margin: "0 0 6px", fontSize: "0.9rem", color: "#2d4865" }}>
-                      <strong>{pub.authors}</strong> — {pub.venue}
+                      <strong>{pub.authors}</strong>, {pub.venue}
                     </p>
                     <p style={{ margin: "0 0 8px", fontSize: "0.92rem", lineHeight: 1.55 }}>{pub.summary}</p>
                     {pub.reviewers && (

@@ -107,8 +107,8 @@ const trustCopy: Record<
     p1: "At Revimed PLUS+, every treatment plan is tailored individually. The physician reviews symptoms, medical history, preferences, prior treatment responses, and realistic options for each case.",
     p2: "When clinically safe and appropriate, patients may choose between conventional therapy or gentler, integrative methods. Every step is explained clearly and performed with the patient’s consent.",
     cards: [
-      ["35+ yrs", "medical experience — Dr. Igor Revenco"],
-      ["20+ yrs", "clinical activity — Revimed PLUS+"],
+      ["35+ yrs", "medical experience, Dr. Igor Revenco"],
+      ["20+ yrs", "clinical activity, Revimed PLUS+"],
       ["Tailored", "individual plan for every patient"],
       ["Consent", "clear explanation & patient agreement"]
     ]
@@ -203,15 +203,15 @@ const homeFaqCopy: Record<Lang, { heading: string; items: { q: string; a: string
   ]
  },
  en: {
-  heading: "Frequently Asked Questions — Neurology & Rehab in Chișinău",
+  heading: "Frequently Asked Questions: Neurology & Rehab in Chișinău",
   items: [
    {
     q: "How do I book a neurology or neurosurgery consultation at Revimed PLUS+?",
-    a: "Call 022 60 50 60 or +373 79 422 908 Monday–Friday, 09:00–15:00. The clinic is located at Str. Mircea cel Bătrân 13/2, Ciocana, Chișinău."
+    a: "Call 022 60 50 60 or +373 79 422 908 Monday-Friday, 09:00-15:00. The clinic is located at Str. Mircea cel Bătrân 13/2, Ciocana, Chișinău."
    },
    {
     q: "Who leads the consultations?",
-    a: "Dr. Igor Revenco — Neurologist and Consultant Neurosurgeon (PhD in Neurosurgery, EANS member) with 35+ years of clinical experience."
+    a: "Dr. Igor Revenco, Neurologist and Consultant Neurosurgeon (PhD in Neurosurgery, EANS member) with 35+ years of clinical experience."
    },
    {
     q: "Are physiotherapy and functional diagnostics available on-site?",
@@ -249,11 +249,11 @@ const homeFaqCopy: Record<Lang, { heading: string; items: { q: string; a: string
   items: [
    {
     q: "Як записатися до невролога або нейрохірурга в Revimed PLUS+?",
-    a: "Запис за телефонами 022 60 50 60 або +373 79 422 908, Пн–Пт 09:00–15:00. Адреса: Кишинів, Чекани, вул. Мірча чел Бетрин 13/2."
+    a: "Запис за телефонами 022 60 50 60 або +373 79 422 908, Пн-Пт 09:00-15:00. Адреса: Кишинів, Чекани, вул. Мірча чел Бетрин 13/2."
    },
    {
     q: "Хто проводить консультації?",
-    a: "Д-р Ігор Ревенко — лікар-невролог і нейрохірург-консультант, доктор нейрохірургії, член EANS, досвід понад 35 років."
+    a: "Д-р Ігор Ревенко, лікар-невролог і нейрохірург-консультант, доктор нейрохірургії, член EANS, досвід понад 35 років."
    },
    {
     q: "Чи доступні фізіотерапія та діагностика в клініці?",
@@ -360,7 +360,7 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
           <div className="rm-home-service-thumb">
            <img
             src={srv.image}
-            alt={`${srv.title} — Revimed PLUS+`}
+            alt={`${srv.title}, Revimed PLUS+`}
             width={640}
             height={420}
             loading={idx === 0 ? "eager" : "lazy"}
@@ -558,7 +558,7 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
                },
                {
                  "href": "/ru/solyanaya-peshchera-gryazevye-vanny-kishinev/",
-                 "label": "Соляная пещера и Грязи (100–150 MDL)"
+                 "label": "Соляная пещера и Грязи (100-150 MDL)"
                },
                {
                  "href": "/ru/lechebnyy-massazh-kishinev/",
@@ -570,7 +570,7 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
                },
                {
                  "href": "/ru/biomehanicheskaya-otsenka-ergonomika-ofis-kishinev/",
-                 "label": "Биомеханика и Эргономика (550–600 MDL)"
+                 "label": "Биомеханика и Эргономика (550-600 MDL)"
                },
                {
                  "href": "/ru/protivopokazaniya-k-fizioterapii-kishinev/",
@@ -603,11 +603,11 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
                },
                {
                  "href": "/ru/protruziya-diska-l4-l5-l5-s1-stenoz-kishinev/",
-                 "label": "Протрузия L4–L5 / L5–S1 и стеноз"
+                 "label": "Протрузия L4-L5 / L5-S1 и стеноз"
                },
                {
                  "href": "/ru/gryzha-sheynogo-otdela-c5-c6-golovokruzhenie-kishinev/",
-                 "label": "Грыжа шеи C5–C6 и головокружение"
+                 "label": "Грыжа шеи C5-C6 и головокружение"
                },
                {
                  "href": "/ru/spondilolistez-pozvonochnika-neyrohirurg-kishinev/",
@@ -786,7 +786,7 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
                },
                {
                  "href": "/ru/uzi-ekg-kishinev/",
-                 "label": "УЗИ и ЭКГ (200–250 MDL)"
+                 "label": "УЗИ и ЭКГ (200-250 MDL)"
                },
                {
                  "href": "/ru/gid-funktsionalnaya-diagnostika-eeg-reg-amp-kishinev/",
@@ -908,11 +908,11 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
                },
                {
                  "href": "/terapie-ultrasunete-epicondilita-tendinita-chisinau/",
-                 "label": "Ultrasunete — Cot & Umăr (100 MDL)"
+                 "label": "Ultrasunete, Cot & Umăr (100 MDL)"
                },
                {
                  "href": "/camera-salina-bai-namol-chisinau/",
-                 "label": "Cameră Salină & Nămol Saki (100–150 MDL)"
+                 "label": "Cameră Salină & Nămol Saki (100-150 MDL)"
                },
                {
                  "href": "/masaj-terapeutic-chisinau/",
@@ -924,7 +924,7 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
                },
                {
                  "href": "/evaluare-biomecanica-ergonomie-birou-chisinau/",
-                 "label": "Biomecanică & Ergonomie (550–600 MDL)"
+                 "label": "Biomecanică & Ergonomie (550-600 MDL)"
                },
                {
                  "href": "/contraindicatii-fizioterapie-siguranta-chisinau/",
@@ -957,11 +957,11 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
                },
                {
                  "href": "/protruzie-discala-l4-l5-l5-s1-stenoza-chisinau/",
-                 "label": "Protruzie L4–L5 / L5–S1 & Stenoză"
+                 "label": "Protruzie L4-L5 / L5-S1 & Stenoză"
                },
                {
                  "href": "/hernie-cervicala-c5-c6-dureri-gat-ameteli-chisinau/",
-                 "label": "Hernie Cervicală C5–C6 & Amețeli"
+                 "label": "Hernie Cervicală C5-C6 & Amețeli"
                },
                {
                  "href": "/spondilolistezis-alunecare-vertebra-neurochirurg-chisinau/",
@@ -1140,7 +1140,7 @@ export function HomeTemplate({ lang }: { lang: Lang }) {
                },
                {
                  "href": "/ecografie-ecg-chisinau/",
-                 "label": "Ecografie & ECG (200–250 MDL)"
+                 "label": "Ecografie & ECG (200-250 MDL)"
                },
                {
                  "href": "/ghid-diagnostic-functional-eeg-reg-amp-chisinau/",
@@ -1255,7 +1255,7 @@ export function AboutTemplate({ lang }: { lang: Lang }) {
       <p><b>{text.contact}:</b> {site.phone} · {site.phone2}</p>
       <p><b>{text.workHours}:</b> {site.hours}</p>
       <div className="rm-quick-links-bar">
-       <Link href={withLang("/dr-igor-revenco/", lang)} className="btn btn-primary btn-sm">{lang === "ru" ? "Д-р Игорь Ревенко — профиль и публикации →" : lang === "ua" ? "Д-р Ігор Ревенко — профіль і публікації →" : lang === "en" ? "Dr. Igor Revenco — Profile & Publications →" : "Dr. Igor Revenco — Profil & Publicații →"}</Link>
+       <Link href={withLang("/dr-igor-revenco/", lang)} className="btn btn-primary btn-sm">{lang === "ru" ? "Д-р Игорь Ревенко, профиль и публикации →" : lang === "ua" ? "Д-р Ігор Ревенко, профіль і публікації →" : lang === "en" ? "Dr. Igor Revenco, Profile & Publications →" : "Dr. Igor Revenco, Profil & Publicații →"}</Link>
        <Link href={lang === "ru" ? "/ru/meditsinskiy-tsentr-chekany-kishinev/" : "/centru-medical-ciocana-chisinau/"} className="btn btn-outline-primary btn-sm">{lang === "ru" ? "Медцентр Чеканы" : lang === "ua" ? "Медцентр Чокана" : lang === "en" ? "Ciocana Medical Center" : "Centru Medical Ciocana"}</Link>
        <Link href={withLang("/servicii/", lang)} className="btn btn-outline-primary btn-sm">{text.services}</Link>
        <Link href={withLang("/preturi/", lang)} className="btn btn-outline-primary btn-sm">{text.prices}</Link>
@@ -1266,7 +1266,7 @@ export function AboutTemplate({ lang }: { lang: Lang }) {
     <div className="rmShell" style={{ marginTop: 24, maxWidth: "min(760px, 100%)", marginInline: "auto" }}>
      <article data-glass-card style={{ display: "flex", flexWrap: "wrap", gap: 22, alignItems: "center", padding: "22px 24px", borderRadius: 22 }}>
       <Link href={withLang("/dr-igor-revenco/", lang)} style={{ flex: "0 0 132px", maxWidth: 132, display: "block" }}>
-       <img src="/images/monografie-igor-revenco-2022.webp" alt="Monografie Dr. Igor Revenco — ISBN 978-5-88554-160-2" width={480} height={640} loading="lazy" decoding="async" style={{ width: "100%", height: "auto", borderRadius: 10, boxShadow: "0 10px 24px rgba(11, 35, 66, 0.2)" }} />
+       <img src="/images/monografie-igor-revenco-2022.webp" alt="Monografie Dr. Igor Revenco, ISBN 978-5-88554-160-2" width={480} height={640} loading="lazy" decoding="async" style={{ width: "100%", height: "auto", borderRadius: 10, boxShadow: "0 10px 24px rgba(11, 35, 66, 0.2)" }} />
       </Link>
       <div style={{ flex: "1 1 280px", minWidth: 0 }}>
        <div style={{ fontSize: "0.82rem", fontWeight: 700, color: "#1565c0", letterSpacing: "0.04em", textTransform: "uppercase", marginBottom: 6 }}>
@@ -1276,7 +1276,7 @@ export function AboutTemplate({ lang }: { lang: Lang }) {
         {lang === "ru" ? "Нейроэндокринные изменения (ТТГ, Т3, Т4, кортизол) при черепно-мозговой травме у детей школьного возраста" : lang === "ua" ? "Нейроендокринні зміни (ТТГ, Т3, Т4, кортизол) при черепно-мозковій травмі у дітей шкільного віку" : lang === "en" ? "Neuroendocrine Changes (TSH, T3, T4, Cortisol) in Craniocerebral Trauma in School-Age Children" : "Semnificația modificărilor neuroendocrine (TSH, T3, T4, cortizol) în traumatismul craniocerebral la copiii de vârstă școlară"}
        </h2>
        <p style={{ margin: "0 0 12px", fontSize: "0.94rem", color: "#334e68" }}>
-        {lang === "ru" ? "Автор: д-р Игорь Ревенко (Кишинёв, 2022, 158 с., 390 источников). Рецензенты USMF: Г. Запухлых, И. Иличюк, Г. Караджа; консультант — акад. Д. Герман." : lang === "ua" ? "Автор: д-р Ігор Ревенко (Кишинів, 2022, 158 с., 390 джерел). Рецензенти USMF: Г. Запухлих, І. Ілічук, Г. Караджа; консультант — акад. Д. Герман." : lang === "en" ? "Author: Dr. Igor Revenco (Chișinău, 2022, 158 pp., 390 references). USMF reviewers: Prof. G. Zapuhlîh, Prof. I. Iliciuc, Assoc. Prof. G. Caradja; advisor: Acad. D. German." : "Autor: Dr. Igor Revenco (Chișinău, 2022, 158 pag., 390 referințe). Recenzenți USMF: G. Zapuhlîh (dr. hab.), I. Iliciuc (prof. univ.), G. Caradja (conf. univ.); consultant: Acad. D. German."}
+        {lang === "ru" ? "Автор: д-р Игорь Ревенко (Кишинёв, 2022, 158 с. 390 источников). Рецензенты USMF: Г. Запухлых, И. Иличюк, Г. Караджа, консультант, акад. Д. Герман." : lang === "ua" ? "Автор: д-р Ігор Ревенко (Кишинів, 2022, 158 с. 390 джерел). Рецензенти USMF: Г. Запухлих, І. Ілічук, Г. Караджа, консультант, акад. Д. Герман." : lang === "en" ? "Author: Dr. Igor Revenco (Chișinău, 2022, 158 pp. 390 references). USMF reviewers: Prof. G. Zapuhlîh, Prof. I. Iliciuc, Assoc. Prof. G. Caradja, advisor: Acad. D. German." : "Autor: Dr. Igor Revenco (Chișinău, 2022, 158 pag. 390 referințe). Recenzenți USMF: G. Zapuhlîh (dr. hab.), I. Iliciuc (prof. univ.), G. Caradja (conf. univ.), consultant: Acad. D. German."}
        </p>
        <div className="rm-quick-links-bar" style={{ marginTop: 0 }}>
         <Link href={withLang("/dr-igor-revenco/", lang)} className="btn btn-primary btn-sm">
@@ -1332,12 +1332,12 @@ export function PricesTemplate({ lang }: { lang: Lang }) {
       </div>
       <p style={{ margin: 0 }}>
        {lang === "en"
-        ? "Transparent 2026 medical tariffs at Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2): Primary neurology or neurosurgery consultation with Dr. Igor Revenco costs 500 MDL (follow-up: 400 MDL); functional diagnostics include EHO-EG (250 MDL), ESG (500 MDL), REG RHEOTEST (500 MDL), 3D Brain Mapping (600 MDL), 19-channel EEG (1600 MDL), and non-invasive AMP analyzer (1000 MDL); apparatus physiotherapy sessions cost 100 MDL / 30 min (5-session course: 500 MDL; 10-session course: 1000 MDL). Phone: 022 60 50 60."
+        ? "Transparent 2026 medical tariffs at Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2): Primary neurology or neurosurgery consultation with Dr. Igor Revenco costs 500 MDL (follow-up: 400 MDL), functional diagnostics include EHO-EG (250 MDL), ESG (500 MDL), REG RHEOTEST (500 MDL), 3D Brain Mapping (600 MDL), 19-channel EEG (1600 MDL), and non-invasive AMP analyzer (1000 MDL), apparatus physiotherapy sessions cost 100 MDL / 30 min (5-session course: 500 MDL, 10-session course: 1000 MDL). Phone: 022 60 50 60."
         : lang === "ru"
-          ? "Прозрачные тарифы 2026 года в медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2): первичная консультация невролога или нейрохирурга д-ра Игоря Ревенко стоит 500 MDL (повторная: 400 MDL); функциональная диагностика: ЭХО-ЭГ (250 MDL), ЭСГ (500 MDL), РЭГ RHEOTEST (500 MDL), 3D-картирование мозга (600 MDL), ЭЭГ 19 каналов (1600 MDL), анализатор АМП (1000 MDL); аппаратная физиотерапия: 100 MDL / 30 мин (курс 5 сеансов: 500 MDL; 10 сеансов: 1000 MDL). Запись: 022 60 50 60."
+          ? "Прозрачные тарифы 2026 года в медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2): первичная консультация невролога или нейрохирурга д-ра Игоря Ревенко стоит 500 MDL (повторная: 400 MDL), функциональная диагностика: ЭХО-ЭГ (250 MDL), ЭСГ (500 MDL), РЭГ RHEOTEST (500 MDL), 3D-картирование мозга (600 MDL), ЭЭГ 19 каналов (1600 MDL), анализатор АМП (1000 MDL), аппаратная физиотерапия: 100 MDL / 30 мин (курс 5 сеансов: 500 MDL, 10 сеансов: 1000 MDL). Запись: 022 60 50 60."
           : lang === "ua"
-            ? "Прозорі тарифи 2026 року в медичному центрі Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2): первинна консультація невролога або нейрохірурга д-ра Ігоря Ревенка коштує 500 MDL (повторна: 400 MDL); функціональна діагностика: ЕХО-ЕГ (250 MDL), ЕСГ (500 MDL), РЕГ RHEOTEST (500 MDL), 3D-картування мозку (600 MDL), ЕЕГ 19 каналів (1600 MDL), АМП (1000 MDL); фізіотерапія: 100 MDL / 30 хв (курс 5 сеансів: 500 MDL; 10 сеансів: 1000 MDL). Запис: 022 60 50 60."
-            : "Tarife medicale transparente 2026 la Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2): consultația primară la neurolog sau neurochirurg (Dr. Igor Revenco, 35+ ani experiență, membru EANS) costă 500 MDL (repetată: 400 MDL); diagnosticul funcțional include EHO-EG (250 MDL), ESG (500 MDL), REG RHEOTEST (500 MDL), Cartografiere 3D (600 MDL), EEG 19 canale (1600 MDL) și analizatorul neinvaziv AMP (1000 MDL); ședințele de fizioterapie cu aparataj costă 100 MDL / 30 min (curs 5 ședințe: 500 MDL; curs 10 ședințe: 1000 MDL). Programări: 022 60 50 60."}
+            ? "Прозорі тарифи 2026 року в медичному центрі Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2): первинна консультація невролога або нейрохірурга д-ра Ігоря Ревенка коштує 500 MDL (повторна: 400 MDL), функціональна діагностика: ЕХО-ЕГ (250 MDL), ЕСГ (500 MDL), РЕГ RHEOTEST (500 MDL), 3D-картування мозку (600 MDL), ЕЕГ 19 каналів (1600 MDL), АМП (1000 MDL), фізіотерапія: 100 MDL / 30 хв (курс 5 сеансів: 500 MDL, 10 сеансів: 1000 MDL). Запис: 022 60 50 60."
+            : "Tarife medicale transparente 2026 la Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2): consultația primară la neurolog sau neurochirurg (Dr. Igor Revenco, 35+ ani experiență, membru EANS) costă 500 MDL (repetată: 400 MDL), diagnosticul funcțional include EHO-EG (250 MDL), ESG (500 MDL), REG RHEOTEST (500 MDL), Cartografiere 3D (600 MDL), EEG 19 canale (1600 MDL) și analizatorul neinvaziv AMP (1000 MDL), ședințele de fizioterapie cu aparataj costă 100 MDL / 30 min (curs 5 ședințe: 500 MDL, curs 10 ședințe: 1000 MDL). Programări: 022 60 50 60."}
       </p>
      </aside>
     </div>
@@ -1713,12 +1713,12 @@ export function BlogPostTemplate({ lang, slug }: { lang: Lang; slug: string }) {
      <p style={{ margin: 0 }}>
       {post.excerpt}{" "}
       {lang === "en"
-       ? "Medically reviewed by Dr. Igor Revenco (35+ years clinical experience, PhD in Neurosurgery, EANS member) at Revimed PLUS+ Medical Center (Str. Mircea cel Bătrân 13/2, Ciocana, Chișinău). Primary consultation: 500 MDL (follow-up: 400 MDL); physiotherapy procedures: 100 MDL / 30 min. Appointments: 022 60 50 60."
+       ? "Medically reviewed by Dr. Igor Revenco (35+ years clinical experience, PhD in Neurosurgery, EANS member) at Revimed PLUS+ Medical Center (Str. Mircea cel Bătrân 13/2, Ciocana, Chișinău). Primary consultation: 500 MDL (follow-up: 400 MDL), physiotherapy procedures: 100 MDL / 30 min. Appointments: 022 60 50 60."
        : lang === "ru"
-         ? "Медицинская редакция: д-р Игорь Ревенко (35+ лет клинического стажа, доктор нейрохирургии USMF, член EANS), центр Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2). Первичный приём: 500 MDL (повторный: 400 MDL); аппаратная физиотерапия: 100 MDL / 30 мин. Запись: 022 60 50 60."
+         ? "Медицинская редакция: д-р Игорь Ревенко (35+ лет клинического стажа, доктор нейрохирургии USMF, член EANS), центр Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2). Первичный приём: 500 MDL (повторный: 400 MDL), аппаратная физиотерапия: 100 MDL / 30 мин. Запись: 022 60 50 60."
          : lang === "ua"
-           ? "Медична редакція: д-р Ігор Ревенко (35+ років клінічного стажу, доктор нейрохірургії USMF, член EANS), центр Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2). Первинний прийом: 500 MDL (повторний: 400 MDL); апаратна фізіотерапія: 100 MDL / 30 хв. Запис: 022 60 50 60."
-           : "Ghid clinic revizuit de Dr. Igor Revenco (35+ ani experiență, doctor în neurochirurgie USMF, membru EANS) la Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2). Consultație primară: 500 MDL (repetată: 400 MDL); proceduri fizioterapie: 100 MDL / 30 min. Programări: 022 60 50 60."}
+           ? "Медична редакція: д-р Ігор Ревенко (35+ років клінічного стажу, доктор нейрохірургії USMF, член EANS), центр Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2). Первинний прийом: 500 MDL (повторний: 400 MDL), апаратна фізіотерапія: 100 MDL / 30 хв. Запис: 022 60 50 60."
+           : "Ghid clinic revizuit de Dr. Igor Revenco (35+ ani experiență, doctor în neurochirurgie USMF, membru EANS) la Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2). Consultație primară: 500 MDL (repetată: 400 MDL), proceduri fizioterapie: 100 MDL / 30 min. Programări: 022 60 50 60."}
      </p>
     </aside>
     <img src={toWebpSrc(post.image)} alt={post.title} width={1200} height={675} loading="eager" fetchPriority="high" decoding="async" />
@@ -1853,11 +1853,11 @@ export function ContactTemplate({ lang }: { lang: Lang }) {
       </div>
       <p style={{ margin: 0 }}>
        {lang === "en"
-        ? "Contact & appointments for Revimed PLUS+ Medical Center in Chișinău: Address: Str. Mircea cel Bătrân 13/2, Ciocana sector, MD-2044 (GPS: 47.0477461, 28.8887469). Phone: 022 60 50 60 and +373 79 422 908 (WhatsApp available). Working hours: Monday - Friday 09:00 - 15:00. Public transport on Mircea cel Bătrân Blvd.: trolleybuses 12, 13, 23, 24, 26; buses 5, 23; minibuses 113, 191. Primary consultation with Dr. Igor Revenco: 500 MDL."
+        ? "Contact & appointments for Revimed PLUS+ Medical Center in Chișinău: Address: Str. Mircea cel Bătrân 13/2, Ciocana sector, MD-2044 (GPS: 47.0477461, 28.8887469). Phone: 022 60 50 60 and +373 79 422 908 (WhatsApp available). Working hours: Monday - Friday 09:00 - 15:00. Public transport on Mircea cel Bătrân Blvd.: trolleybuses 12, 13, 23, 24, 26, buses 5, 23, minibuses 113, 191. Primary consultation with Dr. Igor Revenco: 500 MDL."
         : lang === "ru"
-          ? "Контакты и запись в медицинский центр Revimed PLUS+ в Кишинёве: Адрес: сектор Чеканы, ул. Мирча чел Бэтрын 13/2, MD-2044 (GPS: 47.0477461, 28.8887469). Телефоны: 022 60 50 60 и +373 79 422 908 (доступен WhatsApp). График работы: Понедельник - Пятница 09:00 - 15:00. Общественный транспорт по бул. Мирча чел Бэтрын: троллейбусы 12, 13, 23, 24, 26; автобусы 5, 23; маршрутки 113, 191. Первичная консультация д-ра Игоря Ревенко: 500 MDL."
+          ? "Контакты и запись в медицинский центр Revimed PLUS+ в Кишинёве: Адрес: сектор Чеканы, ул. Мирча чел Бэтрын 13/2, MD-2044 (GPS: 47.0477461, 28.8887469). Телефоны: 022 60 50 60 и +373 79 422 908 (доступен WhatsApp). График работы: Понедельник - Пятница 09:00 - 15:00. Общественный транспорт по бул. Мирча чел Бэтрын: троллейбусы 12, 13, 23, 24, 26, автобусы 5, 23, маршрутки 113, 191. Первичная консультация д-ра Игоря Ревенко: 500 MDL."
           : lang === "ua"
-            ? "Контакти та запис до медичного центру Revimed PLUS+ у Кишиневі: Адреса: сектор Чокана, вул. Мірча чел Бетрин 13/2, MD-2044 (GPS: 47.0477461, 28.8887469). Телефони: 022 60 50 60 та +373 79 422 908 (доступний WhatsApp). Графік роботи: Понеділок - П’ятниця 09:00 - 15:00. Громадський транспорт по бул. Мірча чел Бетрин: тролейбуси 12, 13, 23, 24, 26; автобуси 5, 23; маршрутки 113, 191. Первинна консультація д-ра Ігоря Ревенка: 500 MDL."
+            ? "Контакти та запис до медичного центру Revimed PLUS+ у Кишиневі: Адреса: сектор Чокана, вул. Мірча чел Бетрин 13/2, MD-2044 (GPS: 47.0477461, 28.8887469). Телефони: 022 60 50 60 та +373 79 422 908 (доступний WhatsApp). Графік роботи: Понеділок - П’ятниця 09:00 - 15:00. Громадський транспорт по бул. Мірча чел Бетрин: тролейбуси 12, 13, 23, 24, 26, автобуси 5, 23, маршрутки 113, 191. Первинна консультація д-ра Ігоря Ревенка: 500 MDL."
             : "Date de contact și programări la Centrul Medical Revimed PLUS+ din Chișinău: Adresă: Str. Mircea cel Bătrân 13/2, sectorul Ciocana, MD-2044 (GPS: 47.0477461, 28.8887469). Telefoane recepție: 022 60 50 60 și +373 79 422 908 (inclusiv WhatsApp). Program de lucru: Luni - Vineri 09:00 - 15:00. Acces direct cu transportul public pe bd. Mircea cel Bătrân: troleibuzele 12, 13, 23, 24, 26, autobuzele 5, 23 și microbuzele 113, 191. Consultație primară Dr. Igor Revenco: 500 MDL."}
       </p>
      </aside>
@@ -1972,12 +1972,12 @@ export function ContactTemplate({ lang }: { lang: Lang }) {
      <article className="rm-seo-bento-shell" data-glass-card>
       <h2 style={{ marginTop: 0 }}>
        {lang === "en"
-        ? "Location, Directions & Consultation Preparation — Ciocana, Chișinău"
+        ? "Location, Directions & Consultation Preparation, Ciocana, Chișinău"
         : lang === "ru"
-          ? "Как добраться и подготовиться к приёму — Кишинёв, Чеканы"
+          ? "Как добраться и подготовиться к приёму, Кишинёв, Чеканы"
           : lang === "ua"
-            ? "Як дістатися та підготуватися до прийому — Кишинів, Чекани"
-            : "Acces, localizare și pregătire pentru consultație — Chișinău, Ciocana"}
+            ? "Як дістатися та підготуватися до прийому, Кишинів, Чекани"
+            : "Acces, localizare și pregătire pentru consultație, Chișinău, Ciocana"}
       </h2>
       <p style={{ maxWidth: "none", marginBottom: 16 }}>
        {lang === "en"
@@ -1989,7 +1989,7 @@ export function ContactTemplate({ lang }: { lang: Lang }) {
             : "Centrul Medical Revimed PLUS+ se află pe Str. Mircea cel Bătrân 13/2 (MD-2044, sectorul Ciocana, Chișinău), cu acces direct la transport public. Pentru consultațiile cu Dr. Igor Revenco, aduceți imaginile RMN/CT (CD sau film) și lista tratamentelor anterioare, dacă le aveți."}
       </p>
       <div className="rm-quick-links-bar">
-       <Link href={withLang("/dr-igor-revenco/", lang)} className="btn btn-primary btn-sm">{lang === "ru" ? "Д-р Игорь Ревенко — профиль и публикации →" : lang === "ua" ? "Д-р Ігор Ревенко — профіль і публікації →" : lang === "en" ? "Dr. Igor Revenco — Profile & Publications →" : "Dr. Igor Revenco — Profil & Publicații →"}</Link>
+       <Link href={withLang("/dr-igor-revenco/", lang)} className="btn btn-primary btn-sm">{lang === "ru" ? "Д-р Игорь Ревенко, профиль и публикации →" : lang === "ua" ? "Д-р Ігор Ревенко, профіль і публікації →" : lang === "en" ? "Dr. Igor Revenco, Profile & Publications →" : "Dr. Igor Revenco, Profil & Publicații →"}</Link>
        <Link href={lang === "ru" ? "/ru/meditsinskiy-tsentr-chekany-kishinev/" : "/centru-medical-ciocana-chisinau/"} className="btn btn-outline-primary btn-sm">{lang === "ru" ? "Медцентр Чеканы" : lang === "ua" ? "Медцентр Чокана" : lang === "en" ? "Ciocana Medical Center" : "Centru Medical Ciocana"}</Link>
        <Link href={lang === "ru" ? "/ru/zapis-tseny-medtsentr-chekany-kishinev/" : "/programare-preturi-centru-medical-ciocana-chisinau/"} className="btn btn-outline-primary btn-sm">{lang === "ru" ? "Запись без направления" : lang === "ua" ? "Запис без направлення" : lang === "en" ? "Book Without Referral" : "Programare fără trimitere"}</Link>
        <Link href={withLang("/servicii/consultatii-neurologice/", lang)} className="btn btn-outline-primary btn-sm">{lang === "ru" ? "Невролог Кишинёв" : lang === "ua" ? "Невролог Кишинів" : lang === "en" ? "Neurology" : "Consultații neurologice"}</Link>

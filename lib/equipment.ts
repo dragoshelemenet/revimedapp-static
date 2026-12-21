@@ -39,10 +39,10 @@ export const equipmentItems: EquipmentItem[] = [
       {
         title: "Ce poate evalua orientativ",
         body: [
-          "formulă sanguină și parametri metabolici;",
-          "schimburi electrolitice și indicatori ai conducerii neuromusculare;",
-          "circulație, consum de oxigen și echilibru funcțional al unor organe;",
-          "procese inflamatorii orientative, compensare funcțională și status metabolic;",
+          "formulă sanguină și parametri metabolici",
+          "schimburi electrolitice și indicatori ai conducerii neuromusculare",
+          "circulație, consum de oxigen și echilibru funcțional al unor organe",
+          "procese inflamatorii orientative, compensare funcțională și status metabolic",
           "date utile pentru discuția cu medicul, nu diagnostic automat.",
         ],
       },
@@ -71,9 +71,9 @@ export const equipmentItems: EquipmentItem[] = [
       {
         title: "Utilizare orientativă",
         body: [
-          "stări de stres, oboseală și suprasolicitare;",
-          "tulburări funcționale ale somnului;",
-          "nevroze, distonie vegetativă și reacții vegetative;",
+          "stări de stres, oboseală și suprasolicitare",
+          "tulburări funcționale ale somnului",
+          "nevroze, distonie vegetativă și reacții vegetative",
           "recuperare și reglare funcțională sub supraveghere medicală.",
         ],
       },
@@ -102,8 +102,8 @@ export const equipmentItems: EquipmentItem[] = [
       {
         title: "Rol în cabinet",
         body: [
-          "susținerea relaxării și reducerea tensiunii neurovegetative;",
-          "proceduri de fizioterapie orientate spre reglare funcțională;",
+          "susținerea relaxării și reducerea tensiunii neurovegetative",
+          "proceduri de fizioterapie orientate spre reglare funcțională",
           "completarea planurilor de recuperare, atunci când medicul consideră potrivit.",
         ],
       },
@@ -125,8 +125,8 @@ export const equipmentItems: EquipmentItem[] = [
       {
         title: "Protocol orientativ",
         body: [
-          "durata inițială poate fi mai scurtă, apoi se ajustează gradual;",
-          "un curs poate include mai multe proceduri, stabilite individual;",
+          "durata inițială poate fi mai scurtă, apoi se ajustează gradual",
+          "un curs poate include mai multe proceduri, stabilite individual",
           "parametrii se aleg în funcție de toleranță, obiectiv și indicația medicală.",
         ],
       },
@@ -148,9 +148,9 @@ export const equipmentItems: EquipmentItem[] = [
       {
         title: "Utilizare orientativă",
         body: [
-          "dureri de origine neurologică sau vertebrogenă;",
-          "tensiune neuromusculară, stres, oboseală;",
-          "tulburări de somn și reacții vegetative;",
+          "dureri de origine neurologică sau vertebrogenă",
+          "tensiune neuromusculară, stres, oboseală",
+          "tulburări de somn și reacții vegetative",
           "proceduri de susținere în recuperare, sub control medical.",
         ],
       },
@@ -290,8 +290,8 @@ export const equipmentItems: EquipmentItem[] = [
       {
         title: "Utilizare orientativă",
         body: [
-          "proceduri de reglare neurovegetativă;",
-          "recuperare funcțională;",
+          "proceduri de reglare neurovegetativă",
+          "recuperare funcțională",
           "suport în tulburări funcționale neurologice, după evaluarea medicului.",
         ],
       },
@@ -343,8 +343,8 @@ export const equipmentItems: EquipmentItem[] = [
       {
         title: "Protocol orientativ",
         body: [
-          "durata, frecvența și intensitatea se stabilesc individual;",
-          "poate fi inclus în cursuri de fizioterapie;",
+          "durata, frecvența și intensitatea se stabilesc individual",
+          "poate fi inclus în cursuri de fizioterapie",
           "nu se aplică fără evaluarea contraindicațiilor.",
         ],
       },
@@ -396,9 +396,9 @@ export const equipmentItems: EquipmentItem[] = [
       {
         title: "Efecte orientative menționate",
         body: [
-          "stimularea circulației și a microcirculației;",
-          "relaxare musculară și activarea zonelor reflexe;",
-          "susținerea tonusului general și a senzației de energie;",
+          "stimularea circulației și a microcirculației",
+          "relaxare musculară și activarea zonelor reflexe",
+          "susținerea tonusului general și a senzației de energie",
           "masaj reflex pentru tălpi, mâini și alte zone.",
         ],
       },
@@ -427,9 +427,9 @@ export const equipmentItems: EquipmentItem[] = [
       {
         title: "Avantaje orientative",
         body: [
-          "administrare locală, în doze mici;",
-          "acțiune prelungită prin depozit cutanat;",
-          "posibilă concentrare locală mai bună în zona dintre electrozi;",
+          "administrare locală, în doze mici",
+          "acțiune prelungită prin depozit cutanat",
+          "posibilă concentrare locală mai bună în zona dintre electrozi",
           "integrare în protocoale de fizioterapie.",
         ],
       },
@@ -525,8 +525,8 @@ export const equipmentItems: EquipmentItem[] = [
       {
         title: "Utilizare orientativă",
         body: [
-          "evaluare funcțională vasculară;",
-          "monitorizarea unor parametri circulatori;",
+          "evaluare funcțională vasculară",
+          "monitorizarea unor parametri circulatori",
           "completarea tabloului clinic în diagnostic funcțional.",
         ],
       },

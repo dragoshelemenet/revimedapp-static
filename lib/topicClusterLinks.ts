@@ -145,7 +145,7 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
   },
   {
     "href": "/hernie-cervicala-c5-c6-dureri-gat-ameteli-chisinau/",
-    "label": "Hernie Cervicală C5–C6 & Amețeli",
+    "label": "Hernie Cervicală C5-C6 & Amețeli",
     "keywords": "hernie cervicala c5 c6 dureri gat ameteli chisinau hernie-cervicala-c5-c6-dureri-gat-ameteli-chisinau hernie-cervicala-c5-c6-dureri-gat-ameteli-chisinau"
   },
   {
@@ -235,7 +235,7 @@ export const RO_CLINICAL_PAGES: ClusterPageLink[] = [
   },
   {
     "href": "/protruzie-discala-l4-l5-l5-s1-stenoza-chisinau/",
-    "label": "Protruzie L4–L5 / L5–S1 & Stenoză",
+    "label": "Protruzie L4-L5 / L5-S1 & Stenoză",
     "keywords": "protruzie discala l4 l5 l5 s1 stenoza chisinau protruzie-discala-l4-l5-l5-s1-stenoza-chisinau protruzie-discala-l4-l5-l5-s1-stenoza-chisinau"
   },
   {
@@ -568,7 +568,7 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
   },
   {
     "href": "/ru/gryzha-sheynogo-otdela-c5-c6-golovokruzhenie-kishinev/",
-    "label": "Грыжа шеи C5–C6 и Головокружение",
+    "label": "Грыжа шеи C5-C6 и Головокружение",
     "keywords": "gryzha sheynogo otdela c5 c6 golovokruzhenie kishinev gryzha-sheynogo-otdela-c5-c6-golovokruzhenie-kishinev gryzha-sheynogo-otdela-c5-c6-golovokruzhenie-kishinev"
   },
   {
@@ -703,7 +703,7 @@ export const RU_CLINICAL_PAGES: ClusterPageLink[] = [
   },
   {
     "href": "/ru/protruziya-diska-l4-l5-l5-s1-stenoz-kishinev/",
-    "label": "Протрузия L4–L5 / L5–S1 и Стеноз",
+    "label": "Протрузия L4-L5 / L5-S1 и Стеноз",
     "keywords": "protruziya diska l4 l5 l5 s1 stenoz kishinev protruziya-diska-l4-l5-l5-s1-stenoz-kishinev protruziya-diska-l4-l5-l5-s1-stenoz-kishinev"
   },
   {

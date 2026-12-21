@@ -46,7 +46,7 @@ const ui = {
       mers: "Mers și echilibru",
       postura: "Postură"
     },
-    daysOptions: ["1–3 zile", "4–14 zile", "2–6 săptămâni", "peste 6 săptămâni"]
+    daysOptions: ["1-3 zile", "4-14 zile", "2-6 săptămâni", "peste 6 săptămâni"]
   },
   en: {
     crumb: "Tests and Tools / Recovery",
@@ -82,7 +82,7 @@ const ui = {
       mers: "Walking and balance",
       postura: "Posture"
     },
-    daysOptions: ["1–3 days", "4–14 days", "2–6 weeks", "over 6 weeks"]
+    daysOptions: ["1-3 days", "4-14 days", "2-6 weeks", "over 6 weeks"]
   },
   ru: {
     crumb: "Тесты и инструменты / Восстановление",
@@ -118,7 +118,7 @@ const ui = {
       mers: "Ходьба и равновесие",
       postura: "Осанка"
     },
-    daysOptions: ["1–3 дня", "4–14 дней", "2–6 недель", "более 6 недель"]
+    daysOptions: ["1-3 дня", "4-14 дней", "2-6 недель", "более 6 недель"]
   },
   ua: {
     crumb: "Тести та інструменти / Відновлення",
@@ -154,7 +154,7 @@ const ui = {
       mers: "Хода і рівновага",
       postura: "Постава"
     },
-    daysOptions: ["1–3 дні", "4–14 днів", "2–6 тижнів", "понад 6 тижнів"]
+    daysOptions: ["1-3 дні", "4-14 днів", "2-6 тижнів", "понад 6 тижнів"]
   }
 } as const;
 
@@ -180,15 +180,15 @@ const stageLabels: Record<Lang, Record<Phase, string>> = {
 const planText: Record<Lang, Record<Phase, { daily: string[]; avoid: string[]; contact: string[] }>> = {
   ro: {
     calm: {
-      daily: ["Mișcare scurtă și blândă de 3–5 ori pe zi.", "Respirație lentă și relaxarea musculaturii.", "Poziții confortabile, fără repaus complet prelungit."],
+      daily: ["Mișcare scurtă și blândă de 3-5 ori pe zi.", "Respirație lentă și relaxarea musculaturii.", "Poziții confortabile, fără repaus complet prelungit."],
       avoid: ["Exerciții dureroase sau forțate.", "Ridicări grele și mișcări bruște.", "Statul complet nemișcat multe ore."],
       contact: ["Durere severă sau în creștere.", "Slăbiciune, amorțeală progresivă.", "Durere după traumă sau febră."]
     },
     mobilizare: {
-      daily: ["Mobilizări ușoare în amplitudine confortabilă.", "Plimbări scurte dacă sunt tolerate.", "Exerciții de control și postură 5–10 minute."],
+      daily: ["Mobilizări ușoare în amplitudine confortabilă.", "Plimbări scurte dacă sunt tolerate.", "Exerciții de control și postură 5-10 minute."],
       avoid: ["Întinderi agresive.", "Sărituri, alergare sau efort intens.", "Creșterea rapidă a volumului."]
     ,
-      contact: ["Simptomele nu se reduc în 7–14 zile.", "Durerea coboară pe membru sau amorțeala crește.", "Apare instabilitate sau pierdere de forță."]
+      contact: ["Simptomele nu se reduc în 7-14 zile.", "Durerea coboară pe membru sau amorțeala crește.", "Apare instabilitate sau pierdere de forță."]
     },
     forta: {
       daily: ["Exerciții cu rezistență mică, progresiv.", "Control lent al mișcării, fără compensări.", "Pauză între serii și monitorizarea durerii."],
@@ -202,20 +202,20 @@ const planText: Record<Lang, Record<Phase, { daily: string[]; avoid: string[]; c
     }
   },
   en: {
-    calm: { daily: ["Short gentle movement 3–5 times daily.", "Slow breathing and muscle relaxation.", "Comfortable positions, avoiding prolonged complete rest."], avoid: ["Painful or forced exercises.", "Heavy lifting and sudden movements.", "Staying completely still for many hours."], contact: ["Severe or increasing pain.", "Progressive weakness or numbness.", "Pain after trauma or fever."] },
-    mobilizare: { daily: ["Gentle mobility in a comfortable range.", "Short walks if tolerated.", "Control and posture exercises for 5–10 minutes."], avoid: ["Aggressive stretching.", "Jumping, running or intense effort.", "Rapidly increasing volume."], contact: ["Symptoms do not improve in 7–14 days.", "Pain travels down the limb or numbness increases.", "Instability or loss of strength appears."] },
+    calm: { daily: ["Short gentle movement 3-5 times daily.", "Slow breathing and muscle relaxation.", "Comfortable positions, avoiding prolonged complete rest."], avoid: ["Painful or forced exercises.", "Heavy lifting and sudden movements.", "Staying completely still for many hours."], contact: ["Severe or increasing pain.", "Progressive weakness or numbness.", "Pain after trauma or fever."] },
+    mobilizare: { daily: ["Gentle mobility in a comfortable range.", "Short walks if tolerated.", "Control and posture exercises for 5-10 minutes."], avoid: ["Aggressive stretching.", "Jumping, running or intense effort.", "Rapidly increasing volume."], contact: ["Symptoms do not improve in 7-14 days.", "Pain travels down the limb or numbness increases.", "Instability or loss of strength appears."] },
     forta: { daily: ["Low-resistance progressive exercises.", "Slow movement control without compensation.", "Rest between sets and monitor pain."], avoid: ["Heavy loads without assessment.", "Pain above 5/10 during exercise.", "Rushed or uncontrolled technique."], contact: ["Pain increases after every session.", "New weakness appears.", "You cannot progress without symptoms."] },
     functie: { daily: ["Exercises close to daily activities.", "Walking, balance and coordination.", "Gradual increase in duration and intensity."], avoid: ["Sudden return to maximum effort.", "Ignoring fatigue or persistent pain.", "No recovery days."], contact: ["Symptoms return during normal activity.", "You need an individualized plan.", "Fear of movement or instability exists."] }
   },
   ru: {
-    calm: { daily: ["Короткие мягкие движения 3–5 раз в день.", "Медленное дыхание и расслабление мышц.", "Удобные положения без длительного полного покоя."], avoid: ["Болезненные или силовые упражнения.", "Тяжелые подъемы и резкие движения.", "Полная неподвижность много часов."], contact: ["Сильная или нарастающая боль.", "Прогрессирующая слабость или онемение.", "Боль после травмы или температура."] },
-    mobilizare: { daily: ["Мягкая мобилизация в комфортной амплитуде.", "Короткие прогулки при переносимости.", "Упражнения контроля и осанки 5–10 минут."], avoid: ["Агрессивная растяжка.", "Прыжки, бег или интенсивная нагрузка.", "Резкое увеличение объема."], contact: ["Нет улучшения за 7–14 дней.", "Боль спускается в конечность или онемение растет.", "Появляется нестабильность или потеря силы."] },
+    calm: { daily: ["Короткие мягкие движения 3-5 раз в день.", "Медленное дыхание и расслабление мышц.", "Удобные положения без длительного полного покоя."], avoid: ["Болезненные или силовые упражнения.", "Тяжелые подъемы и резкие движения.", "Полная неподвижность много часов."], contact: ["Сильная или нарастающая боль.", "Прогрессирующая слабость или онемение.", "Боль после травмы или температура."] },
+    mobilizare: { daily: ["Мягкая мобилизация в комфортной амплитуде.", "Короткие прогулки при переносимости.", "Упражнения контроля и осанки 5-10 минут."], avoid: ["Агрессивная растяжка.", "Прыжки, бег или интенсивная нагрузка.", "Резкое увеличение объема."], contact: ["Нет улучшения за 7-14 дней.", "Боль спускается в конечность или онемение растет.", "Появляется нестабильность или потеря силы."] },
     forta: { daily: ["Упражнения с малым сопротивлением, постепенно.", "Медленный контроль движения без компенсаций.", "Отдых между подходами и контроль боли."], avoid: ["Большие веса без оценки.", "Боль выше 5/10 во время упражнений.", "Поспешная или неконтролируемая техника."], contact: ["Боль растет после каждой тренировки.", "Появляется новая слабость.", "Невозможно прогрессировать без симптомов."] },
     functie: { daily: ["Упражнения, близкие к бытовым действиям.", "Ходьба, равновесие и координация.", "Постепенное увеличение длительности и интенсивности."], avoid: ["Резкое возвращение к максимальной нагрузке.", "Игнорирование усталости или стойкой боли.", "Отсутствие дней восстановления."], contact: ["Симптомы возвращаются при обычной активности.", "Нужен индивидуальный план.", "Есть страх движения или нестабильность."] }
   },
   ua: {
-    calm: { daily: ["Короткі м’які рухи 3–5 разів на день.", "Повільне дихання і розслаблення м’язів.", "Зручні положення без тривалого повного спокою."], avoid: ["Болючі або силові вправи.", "Важкі підйоми та різкі рухи.", "Повна нерухомість багато годин."], contact: ["Сильний або наростаючий біль.", "Прогресуюча слабкість або оніміння.", "Біль після травми або температура."] },
-    mobilizare: { daily: ["М’яка мобілізація в комфортній амплітуді.", "Короткі прогулянки при переносимості.", "Вправи контролю і постави 5–10 хвилин."], avoid: ["Агресивне розтягування.", "Стрибки, біг або інтенсивне навантаження.", "Різке збільшення обсягу."], contact: ["Немає покращення за 7–14 днів.", "Біль спускається в кінцівку або оніміння зростає.", "З’являється нестабільність або втрата сили."] },
+    calm: { daily: ["Короткі м’які рухи 3-5 разів на день.", "Повільне дихання і розслаблення м’язів.", "Зручні положення без тривалого повного спокою."], avoid: ["Болючі або силові вправи.", "Важкі підйоми та різкі рухи.", "Повна нерухомість багато годин."], contact: ["Сильний або наростаючий біль.", "Прогресуюча слабкість або оніміння.", "Біль після травми або температура."] },
+    mobilizare: { daily: ["М’яка мобілізація в комфортній амплітуді.", "Короткі прогулянки при переносимості.", "Вправи контролю і постави 5-10 хвилин."], avoid: ["Агресивне розтягування.", "Стрибки, біг або інтенсивне навантаження.", "Різке збільшення обсягу."], contact: ["Немає покращення за 7-14 днів.", "Біль спускається в кінцівку або оніміння зростає.", "З’являється нестабільність або втрата сили."] },
     forta: { daily: ["Вправи з малим опором, поступово.", "Повільний контроль руху без компенсацій.", "Відпочинок між підходами і контроль болю."], avoid: ["Великі ваги без оцінки.", "Біль понад 5/10 під час вправ.", "Поспішна або неконтрольована техніка."], contact: ["Біль зростає після кожного тренування.", "З’являється нова слабкість.", "Неможливо прогресувати без симптомів."] },
     functie: { daily: ["Вправи, близькі до щоденних дій.", "Хода, рівновага і координація.", "Поступове збільшення тривалості та інтенсивності."], avoid: ["Різке повернення до максимальної нагрузки.", "Ігнорування втоми або стійкого болю.", "Відсутність днів відновлення."], contact: ["Симптоми повертаються при звичайній активності.", "Потрібен індивідуальний план.", "Є страх руху або нестабільність."] }
   }

@@ -18,10 +18,10 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "What it may assess",
         body: [
-          "blood formula and selected metabolic parameters;",
-          "electrolyte balance and neuromuscular conductivity;",
-          "blood flow and oxygen consumption in tissues;",
-          "functional compensation capacity of the body;",
+          "blood formula and selected metabolic parameters",
+          "electrolyte balance and neuromuscular conductivity",
+          "blood flow and oxygen consumption in tissues",
+          "functional compensation capacity of the body",
           "orientation markers for inflammatory or functional imbalance.",
         ],
       },
@@ -53,10 +53,10 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "Possible therapeutic effects",
         body: [
-          "reduction of emotional excitability;",
-          "sedative and anti-stress effect;",
-          "support of natural sleep quality;",
-          "reduction of fatigue;",
+          "reduction of emotional excitability",
+          "sedative and anti-stress effect",
+          "support of natural sleep quality",
+          "reduction of fatigue",
           "support of autonomic and functional balance.",
         ],
       },
@@ -71,11 +71,11 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "Contraindications and precautions",
         body: [
-          "individual intolerance to electrical current;",
-          "inflammatory eye diseases;",
-          "facial dermatitis;",
-          "retinal detachment, closed-angle glaucoma, severe myopia;",
-          "advanced cataract;",
+          "individual intolerance to electrical current",
+          "inflammatory eye diseases",
+          "facial dermatitis",
+          "retinal detachment, closed-angle glaucoma, severe myopia",
+          "advanced cataract",
           "some psychiatric or neurological conditions and general contraindications to physiotherapy.",
         ],
       },
@@ -99,9 +99,9 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "Possible use",
         body: [
-          "stress and fatigue states;",
-          "functional sleep disturbances;",
-          "autonomic imbalance;",
+          "stress and fatigue states",
+          "functional sleep disturbances",
+          "autonomic imbalance",
           "recovery programs when recommended by a physician.",
         ],
       },
@@ -125,9 +125,9 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "Method features",
         body: [
-          "low-intensity pulsed current;",
-          "sedative phase with relaxation and drowsiness;",
-          "activation phase after the procedure with improved freshness and tone;",
+          "low-intensity pulsed current",
+          "sedative phase with relaxation and drowsiness",
+          "activation phase after the procedure with improved freshness and tone",
           "course duration and session frequency are determined individually.",
         ],
       },
@@ -151,31 +151,31 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "Possible effects",
         body: [
-          "general pain-relieving effect;",
-          "sedative effect;",
-          "support of vascular regulation;",
-          "support of trophic and regenerative processes;",
+          "general pain-relieving effect",
+          "sedative effect",
+          "support of vascular regulation",
+          "support of trophic and regenerative processes",
           "reduction of neuromuscular tension.",
         ],
       },
       {
         title: "Indicative use in physiotherapy",
         body: [
-          "cranial nerve neuralgia;",
-          "pain related to vertebrogenic disorders;",
-          "causalgia and phantom pain;",
-          "autonomic dystonia;",
+          "cranial nerve neuralgia",
+          "pain related to vertebrogenic disorders",
+          "causalgia and phantom pain",
+          "autonomic dystonia",
           "sleep disturbance, fatigue and weather sensitivity reactions.",
         ],
       },
       {
         title: "Contraindications",
         body: [
-          "acute pain caused by internal organ emergencies;",
-          "epilepsy;",
-          "progressive organic neurological disease;",
-          "severe heart rhythm disorders;",
-          "implanted pacemaker;",
+          "acute pain caused by internal organ emergencies",
+          "epilepsy",
+          "progressive organic neurological disease",
+          "severe heart rhythm disorders",
+          "implanted pacemaker",
           "skin damage in electrode placement areas.",
         ],
       },
@@ -319,17 +319,17 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "Indicative use",
         body: [
-          "neurosis, dyscirculatory encephalopathy, radiculitis and neuritis;",
-          "vertebrobasilar insufficiency;",
-          "selected cardiovascular conditions when prescribed by a physician;",
+          "neurosis, dyscirculatory encephalopathy, radiculitis and neuritis",
+          "vertebrobasilar insufficiency",
+          "selected cardiovascular conditions when prescribed by a physician",
           "functional disorders and recovery programs.",
         ],
       },
       {
         title: "Contraindications",
         body: [
-          "epilepsy;",
-          "schizophrenia;",
+          "epilepsy",
+          "schizophrenia",
           "metal fragments in the brain.",
         ],
       },
@@ -385,9 +385,9 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "Possible effects",
         body: [
-          "sedative effect;",
-          "pain-relieving effect;",
-          "support of adaptive and protective systems;",
+          "sedative effect",
+          "pain-relieving effect",
+          "support of adaptive and protective systems",
           "correction of functional disorders.",
         ],
       },
@@ -459,10 +459,10 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "Possible effects",
         body: [
-          "stimulation of blood circulation and microcirculation;",
-          "massage of reflex zones of the feet and hands;",
-          "support of muscle tone;",
-          "relaxation and general strengthening effect;",
+          "stimulation of blood circulation and microcirculation",
+          "massage of reflex zones of the feet and hands",
+          "support of muscle tone",
+          "relaxation and general strengthening effect",
           "improvement of subjective well-being.",
         ],
       },
@@ -492,17 +492,17 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "Possible advantages",
         body: [
-          "introduction of small doses of medication;",
-          "local effect in the procedure area;",
-          "prolonged action due to skin depot formation;",
+          "introduction of small doses of medication",
+          "local effect in the procedure area",
+          "prolonged action due to skin depot formation",
           "potential reduction of some side effects associated with systemic administration.",
         ],
       },
       {
         title: "Limitations",
         body: [
-          "not all medicines are suitable for electrophoresis;",
-          "correct solvent, concentration, polarity and method are required;",
+          "not all medicines are suitable for electrophoresis",
+          "correct solvent, concentration, polarity and method are required",
           "the procedure must be performed only under specialist recommendation.",
         ],
       },
@@ -602,8 +602,8 @@ export const equipmentEn: Record<string, EquipmentItem> = {
       {
         title: "Role in diagnostics",
         body: [
-          "assessment of functional vascular status;",
-          "supporting the clinical picture;",
+          "assessment of functional vascular status",
+          "supporting the clinical picture",
           "orientation for further investigations when needed.",
         ],
       },

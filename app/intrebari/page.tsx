@@ -138,7 +138,7 @@ export default function QuestionsPage() {
       <span className="rm-citable-date">12 Întrebări esențiale · Tarife 2026</span>
      </div>
      <p style={{ margin: 0 }}>
-      Întrebări frecvente și răspunsuri clinice oficiale pentru pacienții Centrului Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Luni - Vineri 09:00 - 15:00): consultația primară de neurologie sau neurochirurgie cu Dr. Igor Revenco (35+ ani experiență, doctor în neurochirurgie USMF, membru EANS) costă 500 MDL (control repetat: 400 MDL); diagnosticul funcțional include EEG 19 canale (1600 MDL), Cartografiere 3D (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL) și AMP 117 indici (1000 MDL); ședințele de fizioterapie pe 25 de aparate costă 100 MDL / 30 min. Programări: 022 60 50 60.
+      Întrebări frecvente și răspunsuri clinice oficiale pentru pacienții Centrului Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Luni - Vineri 09:00 - 15:00). Consultația primară de neurologie sau neurochirurgie cu Dr. Igor Revenco (35+ ani experiență, doctor în neurochirurgie USMF, membru EANS) costă 500 MDL (control repetat: 400 MDL). Diagnosticul funcțional include EEG 19 canale (1600 MDL), Cartografiere 3D (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL) și AMP 117 indici (1000 MDL). Ședințele de fizioterapie pe 25 de aparate costă 100 MDL / 30 min. Programări: 022 60 50 60.
      </p>
     </aside>
     <ReadingCard>
@@ -172,7 +172,7 @@ export default function QuestionsPage() {
       <div style={{ padding: "14px 16px", borderRadius: 14, background: "rgba(16, 185, 129, 0.08)", border: "1px solid rgba(16, 185, 129, 0.25)" }}>
        <strong style={{ display: "block", color: "#065f46", marginBottom: 6 }}>✓ Potrivit pentru ambulatoriul Revimed PLUS+</strong>
        <p style={{ margin: 0, fontSize: "0.93rem" }}>
-        Dureri de spate, cervicalgie, sciatică și hernii/protruzii discale fără paralizie acută; migrene, cefalee, amețeli, vertij și tinitus; tulburări de somn, anxietate, distonie neurovegetativă; nevralgii periferice și polineuropatii; a doua opinie neurochirurgicală și recuperare post-AVC sau post-operatorie.
+        Dureri de spate, cervicalgie, sciatică și hernii sau protruzii discale fără paralizie acută. Migrene, cefalee, amețeli, vertij și tinitus. Tulburări de somn, anxietate și distonie neurovegetativă. Nevralgii periferice, polineuropatii, a doua opinie neurochirurgicală și recuperare post-AVC sau post-operatorie.
        </p>
       </div>
       <div style={{ padding: "14px 16px", borderRadius: 14, background: "rgba(239, 68, 68, 0.08)", border: "1px solid rgba(239, 68, 68, 0.25)" }}>

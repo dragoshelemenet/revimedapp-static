@@ -25,7 +25,7 @@ const copyByLang: Record<
     callHint: "Selectează numărul la care dorești să suni la Revimed PLUS+:",
     landline: "Recepție (Fix)",
     mobile: "Mobil",
-    mapTitle: "Hartă — Revimed PLUS+",
+    mapTitle: "Hartă, Revimed PLUS+",
     externalMap: "Deschide în Google Maps ↗"
   },
   en: {
@@ -33,7 +33,7 @@ const copyByLang: Record<
     callHint: "Select the number you would like to call at Revimed PLUS+:",
     landline: "Reception (Landline)",
     mobile: "Mobile",
-    mapTitle: "Map — Revimed PLUS+",
+    mapTitle: "Map, Revimed PLUS+",
     externalMap: "Open in Google Maps ↗"
   },
   ru: {
@@ -41,7 +41,7 @@ const copyByLang: Record<
     callHint: "Выберите номер для звонка в Revimed PLUS+:",
     landline: "Ресепшн (Городской)",
     mobile: "Мобильный",
-    mapTitle: "Карта — Revimed PLUS+",
+    mapTitle: "Карта, Revimed PLUS+",
     externalMap: "Открыть в Google Maps ↗"
   },
   ua: {
@@ -49,7 +49,7 @@ const copyByLang: Record<
     callHint: "Оберіть номер для дзвінка до Revimed PLUS+:",
     landline: "Рецепція (Міський)",
     mobile: "Мобільний",
-    mapTitle: "Карта — Revimed PLUS+",
+    mapTitle: "Карта, Revimed PLUS+",
     externalMap: "Відкрити в Google Maps ↗"
   }
 };

@@ -8,9 +8,9 @@ export const metadata = makeMetadata({
  path: "/insomnie-tratament-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/insomnie-tratament-chisinau/", ru: "/ru/lechenie-bessonnitsy-kishinev/", "x-default": "/insomnie-tratament-chisinau/" },
- title: "Tratament Insomnie & Stres Cronic Chișinău — Neurolog & Electrosomn",
+ title: "Tratament Insomnie & Stres Cronic Chișinău: Neurolog & Electrosomn",
  description:
-  "Tratament blând și individualizat pentru insomnie, tulburări de somn, stres cronic și distonie neurovegetativă în Chișinău — neurolog Dr. Igor Revenco, Electrosomn și Transair TES."
+  "Tratament blând și individualizat pentru insomnie, tulburări de somn, stres cronic și distonie neurovegetativă în Chișinău, neurolog Dr. Igor Revenco, Electrosomn și Transair TES."
 });
 
 export default function Page() {
@@ -25,9 +25,9 @@ export default function Page() {
    introParagraph="Insomnia prelungită, trezirile nocturne frecvente și epuizarea nervoasă afectează memoria, tensiunea arterială și imunitatea. La Revimed PLUS+ Chișinău oferim evaluare neurologică completă și terapii blânde pentru restabilirea somnului fiziologic."
    symptomsHeading="Semne că ai nevoie de ajutor medical pentru somn"
    symptoms={[
-    "Adormire dificilă (peste 30–45 minute) mai multe nopți pe săptămână;",
-    "Treziri repetate în timpul nopții sau trezire foarte devreme cu oboseală;",
-    "Tensiune nervoasă, palpitații funcționale și distonie neurovegetativă;",
+    "Adormire dificilă (peste 30-45 minute) mai multe nopți pe săptămână",
+    "Treziri repetate în timpul nopții sau trezire foarte devreme cu oboseală",
+    "Tensiune nervoasă, palpitații funcționale și distonie neurovegetativă",
     "Cefalee matinală, iritabilitate și scăderea concentrării."
    ]}
    approachHeading="Restabilirea somnului fără dependență de somnifere"
@@ -42,7 +42,7 @@ export default function Page() {
    ]}
    faqs={[
     { q: "Electrosomnul creează dependență?", a: "Nu. Este o procedură fizioterapeutică neinvazivă care susține mecanismele naturale de relaxare ale creierului." },
-    { q: "Câte ședințe sunt recomandate?", a: "De obicei 5–10 ședințe, ajustate individual de medicul neurolog." }
+    { q: "Câte ședințe sunt recomandate?", a: "De obicei 5-10 ședințe, ajustate individual de medicul neurolog." }
    ]}
    relatedLinks={[
     { href: "/sindromul-picioarelor-nelinistite-neurolog-chisinau/", label: "Picioare Neliniștite (Willis-Ekbom)" },

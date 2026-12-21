@@ -71,7 +71,7 @@ export default function CookiesPage() {
      </p>
      <ul>
       <li><strong>Stocare tehnică necesară:</strong> <code>revimed_cookie_consent_v2</code> (reține local în browser opțiunea dvs. „accepted” sau „rejected”).</li>
-      <li><strong>Cookies opționale (doar după „Acceptă”):</strong> <code>_ga</code> (Google Analytics 4 — statistici anonime de trafic, max. 13–24 luni), <code>_gcl_au</code> (Google Ads — măsurare conversii, 90 zile) și <code>_fbp</code> / <code>_fbc</code> (Meta Pixel — măsurarea eficienței campaniilor pe Facebook/Instagram și numărul de apeluri inițiate, 90 zile), precum și <code>_clck</code> / <code>_clsk</code> (Microsoft Clarity — hartă termică și reluare anonimizată a navigării, cu mascarea completă a formularelor și câmpurilor, până la 12 luni; se încarcă amânat, doar după „Acceptă”).</li>
+      <li><strong>Cookies opționale (doar după „Acceptă”):</strong> <code>_ga</code> (Google Analytics 4, statistici anonime de trafic, max. 13-24 luni), <code>_gcl_au</code> (Google Ads, măsurare conversii, 90 zile) și <code>_fbp</code> / <code>_fbc</code> (Meta Pixel, măsurarea eficienței campaniilor pe Facebook/Instagram și numărul de apeluri inițiate, 90 zile), precum și <code>_clck</code> / <code>_clsk</code> (Microsoft Clarity, hartă termică și reluare anonimizată a navigării, cu mascarea completă a formularelor și câmpurilor, până la 12 luni, se încarcă amânat, doar după „Acceptă”).</li>
      </ul>
      <p>
       Dacă alegeți <strong>„Doar Necesare”</strong>, nu se încarcă niciun script de marketing sau analiză terță, iar eventualele cookies sunt șterse automat. Vă puteți retrage sau modifica oricând opțiunea din setările browserului sau redeschizând bara de consimțământ.
@@ -99,7 +99,7 @@ export default function CookiesPage() {
       (IDNO <strong>1011600011964</strong>, mun. Chișinău, sect. Ciocana, bd. Mircea cel Bătrân nr. 13/2, administrator:
       Dr. Igor Revenco). Conform Legii nr. 133/2011, beneficiați de dreptul la informare, acces, intervenție, opoziție
       și ștergere în legătură cu datele prelucrate de clinică. Pentru solicitări privind confidențialitatea, ne puteți
-      contacta la <strong>022 60 50 60</strong> sau direct la sediul clinicii, ori vă puteți adresa <strong>Centrului Național pentru Protecția Datelor cu Caracter Personal (CNPDCP — datepersonale.md)</strong>.
+      contacta la <strong>022 60 50 60</strong> sau direct la sediul clinicii, ori vă puteți adresa <strong>Centrului Național pentru Protecția Datelor cu Caracter Personal (CNPDCP, datepersonale.md)</strong>.
      </p>
 
      <h2>6. Limitarea răspunderii medicale și actualizări</h2>
@@ -112,7 +112,7 @@ export default function CookiesPage() {
 
      <h2>Политика конфиденциальности и Cookies (RU)</h2>
      <p>
-      Сайт <strong>revimed.site</strong> не собирает медицинские персональные данные через онлайн-формы. По умолчанию любые аналитические или рекламные модули (Google Consent Mode v2 / GA4 <code>_ga</code> / Meta Pixel <code>_fbp</code>, <code>_fbc</code> — до 90 дней / Microsoft Clarity <code>_clck</code>, <code>_clsk</code> — до 12 месяцев) заблокированы (<code>denied</code>) и активируются исключительно при явном нажатии кнопки «Принять» (хранится в <code>revimed_cookie_consent_v2</code>). При выборе «Только необходимые» сторонние cookies не устанавливаются и удаляются. Интерактивные тесты работают строго локально в браузере. По вопросам защиты персональных данных (Закон РМ № 133/2011, надзорный орган CNPDCP — datepersonale.md) обращайтесь по тел. <strong>022 60 50 60</strong>.
+      Сайт <strong>revimed.site</strong> не собирает медицинские персональные данные через онлайн-формы. По умолчанию любые аналитические или рекламные модули (Google Consent Mode v2 / GA4 <code>_ga</code> / Meta Pixel <code>_fbp</code>, <code>_fbc</code>, до 90 дней / Microsoft Clarity <code>_clck</code>, <code>_clsk</code>, до 12 месяцев) заблокированы (<code>denied</code>) и активируются исключительно при явном нажатии кнопки «Принять» (хранится в <code>revimed_cookie_consent_v2</code>). При выборе «Только необходимые» сторонние cookies не устанавливаются и удаляются. Интерактивные тесты работают строго локально в браузере. По вопросам защиты персональных данных (Закон РМ № 133/2011, надзорный орган CNPDCP, datepersonale.md) обращайтесь по тел. <strong>022 60 50 60</strong>.
      </p>
 
      <div className="rm-quick-links-bar">

@@ -251,16 +251,16 @@ export function getEnrichedRedFlagsNotice(
    ? {
       heading: "Симптомы экстренной нейрохирургической помощи (звоните 112):",
       items: [
-       "Внезапная потеря контроля над мочеиспусканием или дефекацией, онемение в области промежности (синдром конского хвоста);",
-       "Быстро нарастающая слабость в стопе или ноге («шлёпающая стопа», невозможность встать на носок или пятку);",
+       "Внезапная потеря контроля над мочеиспусканием или дефекацией, онемение в области промежности (синдром конского хвоста)",
+       "Быстро нарастающая слабость в стопе или ноге («шлёпающая стопа», невозможность встать на носок или пятку)",
        "Острая боль в спине после падения с высоты, ДТП или сопровождающаяся высокой температурой."
       ]
      }
    : {
       heading: "Semnale de alarmă neurochirurgicale care impun apelarea imediată 112:",
       items: [
-       "Pierderea bruscă a controlului sfincterian (retenție sau incontinență urinară) ori amorțeală în zona perineală (sindrom de coadă de cal);",
-       "Slăbiciune motorie instalată brusc în picior sau labă (imposibilitatea de a merge pe vârfuri sau pe călcâie);",
+       "Pierderea bruscă a controlului sfincterian (retenție sau incontinență urinară) ori amorțeală în zona perineală (sindrom de coadă de cal)",
+       "Slăbiciune motorie instalată brusc în picior sau labă (imposibilitatea de a merge pe vârfuri sau pe călcâie)",
        "Durere vertebrală severă apărută după un traumatism major sau asociată cu febră înaltă."
       ]
      };
@@ -270,16 +270,16 @@ export function getEnrichedRedFlagsNotice(
   ? {
      heading: "Когда необходима неотложная медицинская помощь (звоните 112):",
      items: [
-      "Внезапная асимметрия лица, нарушение речи, слабость или онемение в руке/ноге с одной стороны тела (признаки инсульта);",
-      "Резкая «громоподобная» головная боль, потеря сознания, судорожный приступ или неукротимая рвота;",
+      "Внезапная асимметрия лица, нарушение речи, слабость или онемение в руке/ноге с одной стороны тела (признаки инсульта)",
+      "Резкая «громоподобная» головная боль, потеря сознания, судорожный приступ или неукротимая рвота",
       "Острое нарушение зрения, двоение в глазах или внезапная неспособность удержать равновесие."
      ]
     }
   : {
      heading: "Situații de urgență neurologică în care trebuie apelat imediat 112:",
      items: [
-      "Asimetrie facială bruscă, tulburare de vorbire, slăbiciune sau amorțeală într-un braț ori picior pe o parte a corpului (suspiciune AVC);",
-      "Durere de cap explozivă instalată în secunde, pierderea cunoștinței, criză convulsivă sau vărsături repetate în jet;",
+      "Asimetrie facială bruscă, tulburare de vorbire, slăbiciune sau amorțeală într-un braț ori picior pe o parte a corpului (suspiciune AVC)",
+      "Durere de cap explozivă instalată în secunde, pierderea cunoștinței, criză convulsivă sau vărsături repetate în jet",
       "Pierderea bruscă a vederii, vedere dublă acută sau imposibilitatea subită de a menține ortostatismul."
      ]
     };

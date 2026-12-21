@@ -42,7 +42,7 @@ const serviceVisuals: Record<string, VisualMeta> = {
   },
   "diagnostic-functional": {
     image: "/images/services/diagnostic-functional.webp",
-    price: { ro: "200–1600 MDL", en: "200–1600 MDL", ru: "200–1600 MDL", ua: "200–1600 MDL" },
+    price: { ro: "200-1600 MDL", en: "200-1600 MDL", ru: "200-1600 MDL", ua: "200-1600 MDL" },
     highlights: {
       ro: ["EEG: 1600 MDL", "AMP 117 indici: 1000 MDL", "REG RHEOTEST: 500 MDL"],
       en: ["EEG: 1600 MDL", "AMP 117 indices: 1000 MDL", "REG RHEOTEST: 500 MDL"],
@@ -52,7 +52,7 @@ const serviceVisuals: Record<string, VisualMeta> = {
   },
   "terapie-balneara": {
     image: "/images/services/terapie-balneara.webp",
-    price: { ro: "150–400 MDL", en: "150–400 MDL", ru: "150–400 MDL", ua: "150–400 MDL" },
+    price: { ro: "150-400 MDL", en: "150-400 MDL", ru: "150-400 MDL", ua: "150-400 MDL" },
     highlights: {
       ro: ["Masaj cu nămol: 300 MDL", "Acupunctură: 400 MDL", "Hidroterapie + masaj"],
       en: ["Mud Massage: 300 MDL", "Acupuncture: 400 MDL", "Hydrotherapy + Massage"],

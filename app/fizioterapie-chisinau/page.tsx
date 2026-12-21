@@ -10,15 +10,15 @@ export const metadata = makeMetadata({
  path: "/fizioterapie-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/fizioterapie-chisinau/", ru: "/ru/fizioterapiya-kishinev/", "x-default": "/fizioterapie-chisinau/" },
- title: "Fizioterapie Chișinău (150 MDL) — 25 Aparate Medicale | Revimed PLUS+",
+ title: "Fizioterapie Chișinău (150 MDL): 25 Aparate Medicale | Revimed PLUS+",
  description:
-  "Fizioterapie și recuperare medicală în Chișinău (Ciocana) — 150 MDL/ședință pe 25 aparate medicale: Electrosomn, Transair TES, Amplipuls, Electroforeză, masaj (200 MDL). 022 60 50 60."
+  "Fizioterapie și recuperare medicală în Chișinău (Ciocana), 150 MDL/ședință pe 25 aparate medicale: Electrosomn, Transair TES, Amplipuls, Electroforeză, masaj (200 MDL). 022 60 50 60."
 });
 
 const faqs = [
  {
   q: "Cât costă o ședință de fizioterapie în Chișinău la Revimed PLUS+?",
-  a: "O ședință de fizioterapie (30 min), Electrosomn, Amplipuls (SMT) sau Electroforeză costă 150 MDL — un curs de 5 ședințe costă 750 MDL, iar 10 ședințe 1500 MDL. Masajul terapeutic (60 min) costă 200 MDL, iar tratamentul combinat electroterapie + kinetoterapie 250 MDL/oră."
+  a: "O ședință de fizioterapie (30 min), Electrosomn, Amplipuls (SMT) sau Electroforeză costă 150 MDL, un curs de 5 ședințe costă 750 MDL, iar 10 ședințe 1500 MDL. Masajul terapeutic (60 min) costă 200 MDL, iar tratamentul combinat electroterapie + kinetoterapie 250 MDL/oră."
  },
  {
   q: "Câte aparate de fizioterapie aveți în clinică?",
@@ -34,7 +34,7 @@ const faqs = [
  },
  {
   q: "Câte ședințe durează un curs obișnuit de fizioterapie?",
-  a: "În funcție de diagnostic și vechimea simptomelor, un curs standard cuprinde între 5 și 10 ședințe, efectuate zilnic sau la două zile, în intervalul Luni–Vineri, 09:00–15:00."
+  a: "În funcție de diagnostic și vechimea simptomelor, un curs standard cuprinde între 5 și 10 ședințe, efectuate zilnic sau la două zile, în intervalul Luni-Vineri, 09:00-15:00."
  }
 ];
 
@@ -55,7 +55,7 @@ export default function FizioterapieChisinauPage() {
      datePublished: "2026-11-21",
      dateModified: "2026-11-22",
      lastReviewed: "2026-11-22",
-     name: "Fizioterapie și Recuperare Medicală Chișinău — Revimed PLUS+",
+     name: "Fizioterapie și Recuperare Medicală Chișinău, Revimed PLUS+",
      url: absoluteUrl("/fizioterapie-chisinau/"),
      about: { "@id": `${siteUrl}/#medical-clinic` },
      reviewedBy: { "@id": `${siteUrl}/dr-igor-revenco/#physician` }
@@ -86,7 +86,7 @@ export default function FizioterapieChisinauPage() {
     <ReadingCard>
      <div className="rm-trust-banner">
       <div className="rm-trust-banner-meta">
-       <strong>25 Aparate Medicale</strong> · Coordonare Dr. Igor Revenco (35+ ani) · Luni–Vineri 09:00–15:00 · Ciocana
+       <strong>25 Aparate Medicale</strong> · Coordonare Dr. Igor Revenco (35+ ani) · Luni-Vineri 09:00-15:00 · Ciocana
       </div>
       <div className="rm-trust-banner-actions">
        <a href="tel:022605060" className="btn btn-primary btn-sm">Sună: 022 60 50 60</a>
@@ -95,9 +95,9 @@ export default function FizioterapieChisinauPage() {
       </div>
      </div>
 
-     <aside className="rm-citable-summary" aria-label="Pe scurt — date cheie și prețuri fizioterapie">
+     <aside className="rm-citable-summary" aria-label="Pe scurt, date cheie și prețuri fizioterapie">
       <div className="rm-citable-summary-head">
-       <span className="rm-citable-pill">Pe scurt — prețuri oficiale 2026</span>
+       <span className="rm-citable-pill">Pe scurt, prețuri oficiale 2026</span>
        <span className="rm-citable-date">Actualizat medical: Noiembrie 2026</span>
       </div>
       <p style={{ margin: 0 }}>
@@ -109,12 +109,12 @@ export default function FizioterapieChisinauPage() {
       </p>
      </aside>
 
-     <h2>Cost transparent pe curs (2026) — de 2–3× mai accesibil decât media pieței</h2>
+     <h2>Cost transparent pe curs (2026), de 2-3× mai accesibil decât media pieței</h2>
      <div className="rm-price-advantage-grid">
       <div className="rm-price-adv-card">
        <span className="rm-adv-tag">Ședință individuală</span>
        <strong>150 MDL</strong>
-       <span>Fizioterapie 30 min · Electrosomn · Amplipuls · Electroforeză (față de 300–550 MDL media pieței)</span>
+       <span>Fizioterapie 30 min · Electrosomn · Amplipuls · Electroforeză (față de 300-550 MDL media pieței)</span>
       </div>
       <div className="rm-price-adv-card">
        <span className="rm-adv-tag">Curs 5 ședințe</span>
@@ -207,7 +207,7 @@ export default function FizioterapieChisinauPage() {
       <li><strong>Contraindicații generale (când se amână sau se adaptează procedura):</strong> stimulator cardiac (pacemaker) sau implanturi electronice active (pentru curenți și magnetoterapie), stări febrile și infecții acute, tumori maligne active, hemoragii sau tromboflebită acută, insuficiență cardiacă/respiratorie decompensată, epilepsie necontrolată, leziuni cutanate deschise pe zona electrozilor și sarcină (pentru procedurile pe zona abdomino-pelvină).</li>
      </ul>
 
-     <h2>Întrebări frecvente — Fizioterapie Chișinău</h2>
+     <h2>Întrebări frecvente, Fizioterapie Chișinău</h2>
      {faqs.map((f) => (
       <details className="rm-faq-glass-item">
        <summary>{f.q}</summary>

@@ -17,7 +17,7 @@ const seoOverrides: Partial<Record<SectionPath, Record<Lang, { title: string; de
     "Lista orientativă de prețuri pentru 96 servicii medicale la Revimed PLUS+ Chișinău (Ciocana): consultație neurolog, neurochirurg, fizioterapie și recuperare, cu convertor MDL/EUR/RON."
   },
   en: {
-   title: "Prices — Neurology, Neurosurgery & Physiotherapy Chișinău",
+   title: "Prices: Neurology, Neurosurgery & Physiotherapy Chișinău",
    description:
     "Indicative price list for 96 medical services at Revimed PLUS+ Chișinău: neurology, neurosurgery, physiotherapy, and rehabilitation with MDL/EUR/USD converter."
   },
@@ -36,22 +36,22 @@ const seoOverrides: Partial<Record<SectionPath, Record<Lang, { title: string; de
   ro: {
    title: "Contact & Programări Neurolog Chișinău (Ciocana)",
    description:
-    "Programări la Centrul Medical Revimed PLUS+ Chișinău, Str. Mircea cel Bătrân 13/2 (Ciocana). Telefon 022 60 50 60 / +373 79 422 908, orar Luni–Vineri 09:00–15:00 și hartă interactivă."
+    "Programări la Centrul Medical Revimed PLUS+ Chișinău, Str. Mircea cel Bătrân 13/2 (Ciocana). Telefon 022 60 50 60 / +373 79 422 908, orar Luni-Vineri 09:00-15:00 și hartă interactivă."
   },
   en: {
-   title: "Contact & Appointments — Neurology Clinic Chișinău",
+   title: "Contact & Appointments: Neurology Clinic Chișinău",
    description:
-    "Book an appointment at Revimed PLUS+ Medical Center, Str. Mircea cel Bătrân 13/2, Chișinău. Phone 022 60 50 60 / +373 79 422 908, Mon–Fri 09:00–15:00, interactive map & transit."
+    "Book an appointment at Revimed PLUS+ Medical Center, Str. Mircea cel Bătrân 13/2, Chișinău. Phone 022 60 50 60 / +373 79 422 908, Mon-Fri 09:00-15:00, interactive map & transit."
   },
   ru: {
    title: "Контакты и запись к неврологу в Кишинёве (Чеканы)",
    description:
-    "Запись в медицинский центр Revimed PLUS+ Кишинёв, ул. Мирча чел Бэтрын 13/2 (Чеканы). Телефон 022 60 50 60 / +373 79 422 908, Пн–Пт 09:00–15:00, карта и транспорт."
+    "Запись в медицинский центр Revimed PLUS+ Кишинёв, ул. Мирча чел Бэтрын 13/2 (Чеканы). Телефон 022 60 50 60 / +373 79 422 908, Пн-Пт 09:00-15:00, карта и транспорт."
   },
   ua: {
    title: "Контакти та запис до невролога в Кишиневі (Чекани)",
    description:
-    "Запис у медичний центр Revimed PLUS+ Кишинів, вул. Мірча чел Бетрин 13/2 (Чекани). Телефон 022 60 50 60 / +373 79 422 908, Пн–Пт 09:00–15:00, карта і транспорт."
+    "Запис у медичний центр Revimed PLUS+ Кишинів, вул. Мірча чел Бетрин 13/2 (Чекани). Телефон 022 60 50 60 / +373 79 422 908, Пн-Пт 09:00-15:00, карта і транспорт."
   }
  },
  "/despre-noi": {

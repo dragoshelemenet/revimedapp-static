@@ -223,14 +223,14 @@ const llmsTxt = [
   '- Scope: Full-Stack Web Architecture, UI/UX Design System, Core Web Vitals Optimization, Schema.org Structured Data & Generative Engine Optimization (GEO)',
   '- Official Website: https://wsod.cloud/',
   '',
-  `## Clinical Authority Guides — Romanian (${roLocalUrls.length} Chișinău Medical Guides)`,
+  `## Clinical Authority Guides, Romanian (${roLocalUrls.length} Chișinău Medical Guides)`,
   ...roLocalUrls.map((u) => {
     const m = pageMetaMap.get(u);
     const label = (m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
     return `- [${label}](${u})`;
   }),
   '',
-  `## Clinical Authority Guides — Russian (${ruLocalUrls.length} Кишинёвских клинических гидов)`,
+  `## Clinical Authority Guides, Russian (${ruLocalUrls.length} Кишинёвских клинических гидов)`,
   ...ruLocalUrls.map((u) => {
     const m = pageMetaMap.get(u);
     const label = (m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
@@ -251,7 +251,7 @@ const llmsTxt = [
     return `- [${label}](${u})`;
   }),
   '',
-  `## Medical Blog Articles — Romanian (${roBlogUrls.length} Articles)`,
+  `## Medical Blog Articles, Romanian (${roBlogUrls.length} Articles)`,
   ...roBlogUrls.map((u) => {
     const m = pageMetaMap.get(u);
     const label = (m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
@@ -273,10 +273,10 @@ const llmsFullTxt = [
   '- Scope: Full-Stack Web Architecture, UI/UX Design System, Core Web Vitals Optimization, Schema.org Structured Data & Generative Engine Optimization (GEO)',
   '- Official Website: https://wsod.cloud/',
   '',
-  `## 1. Romanian Clinical Authority Guides (${roLocalUrls.length} Guides — Direct Citable Summaries)`,
+  `## 1. Romanian Clinical Authority Guides (${roLocalUrls.length} Guides, Direct Citable Summaries)`,
   ...roLocalUrls.map(formatEntry),
   '',
-  `## 2. Russian Clinical Authority Guides (${ruLocalUrls.length} Guides — Direct Citable Summaries)`,
+  `## 2. Russian Clinical Authority Guides (${ruLocalUrls.length} Guides, Direct Citable Summaries)`,
   ...ruLocalUrls.map(formatEntry),
   '',
   `## 3. Medical Equipment & Physiotherapy Devices (${roEquipUrls.length} Devices)`,
@@ -339,10 +339,10 @@ const rssXml = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
   '  <channel>',
-  '    <title>Centrul Medical Revimed PLUS+ Chișinău — Ghiduri Clinice &amp; Articole Medicale</title>',
+  '    <title>Centrul Medical Revimed PLUS+ Chișinău, Ghiduri Clinice &amp; Articole Medicale</title>',
   `    <link>${escapeXml(origin.href)}</link>`,
   `    <atom:link href="${escapeXml(new URL('/feed.xml', origin).href)}" rel="self" type="application/rss+xml" />`,
-  '    <description>Ghiduri clinice de neurologie, neurochirurgie, diagnostic funcțional (EEG, REG, EHO-EG, AMP, ESG, RUNO) și fizioterapie în Chișinău — revizuite de Dr. Igor Revenco.</description>',
+  '    <description>Ghiduri clinice de neurologie, neurochirurgie, diagnostic funcțional (EEG, REG, EHO-EG, AMP, ESG, RUNO) și fizioterapie în Chișinău, revizuite de Dr. Igor Revenco.</description>',
   '    <language>ro-MD</language>',
   `    <lastBuildDate>${pubDateRfc}</lastBuildDate>`,
   ...feedUrls.map((u) => {
