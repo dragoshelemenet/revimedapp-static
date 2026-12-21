@@ -1,0 +1,36 @@
+name: Revimed safe validation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [wsod-normalizare-revimed-dec2026]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: TypeScript validation
+        run: npx tsc --noEmit
+      - name: Static build and compliance verification
+        run: npm run build
+      - name: Check expected generated files
+        run: |
+          test -f out/sitemap.xml
+          test -f out/robots.txt
+          test -f out/llms.txt
+          test -f out/version.json
