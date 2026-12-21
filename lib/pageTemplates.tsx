@@ -1572,24 +1572,79 @@ export function BlogTemplate({ lang }: { lang: Lang }) {
         {posts.length > 0 ? (
           <>
             <BlogInteractiveCatalog items={blogCatalogItems} lang={lang} />
-            <article className="rm-seo-bento-shell" data-glass-card style={{ marginTop: 28 }}>
-              <h2 style={{ marginTop: 0, marginBottom: 12 }}>
-                {lang === "ru"
-                  ? `Полный каталог медицинских статей и клинических руководств (${blogCatalogItems.length})`
-                  : lang === "ua"
-                    ? `Повний каталог медичних статей та клінічних посібників (${blogCatalogItems.length})`
-                    : lang === "en"
-                      ? `Complete Index of Clinical Guides & Medical Articles (${blogCatalogItems.length})`
-                      : `Index complet al ghidurilor și articolelor medicale (${blogCatalogItems.length})`}
-              </h2>
-              <div className="rm-quick-links-bar" style={{ gap: 8 }}>
+            <details
+              className="rm-seo-bento-shell"
+              data-glass-card
+              style={{ marginTop: 28, padding: "18px 20px" }}
+            >
+              <summary
+                style={{
+                  cursor: "pointer",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  gap: 12,
+                  listStyle: "none",
+                  fontWeight: 700,
+                  fontSize: "1.15rem",
+                  color: "#08234a",
+                }}
+              >
+                <span>
+                  {lang === "ru"
+                    ? `Полный список медицинских статей (${blogCatalogItems.length})`
+                    : lang === "ua"
+                      ? `Повний список медичних статей (${blogCatalogItems.length})`
+                      : lang === "en"
+                        ? `All Medical Articles & Guides (${blogCatalogItems.length})`
+                        : `Toate ghidurile și articolele medicale (${blogCatalogItems.length})`}
+                </span>
+                <span
+                  aria-hidden="true"
+                  style={{
+                    color: "#0b8fd8",
+                    fontSize: "0.9rem",
+                    fontWeight: 600,
+                    flexShrink: 0,
+                  }}
+                >
+                  ▾
+                </span>
+              </summary>
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "repeat(auto-fit, minmax(270px, 1fr))",
+                  gap: 10,
+                  marginTop: 16,
+                }}
+              >
                 {blogCatalogItems.map((item) => (
-                  <Link key={item.id} href={item.href} className="btn btn-outline-primary btn-sm">
-                    {item.title}
+                  <Link
+                    key={item.id}
+                    href={item.href}
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "space-between",
+                      gap: 10,
+                      padding: "11px 14px",
+                      borderRadius: 12,
+                      background: "rgba(255, 255, 255, 0.85)",
+                      border: "1px solid rgba(11, 143, 216, 0.22)",
+                      color: "#08234a",
+                      fontSize: "0.92rem",
+                      fontWeight: 600,
+                      lineHeight: 1.38,
+                      textDecoration: "none",
+                    }}
+                  >
+                    <span>{item.title}</span>
+                    <span aria-hidden="true" style={{ color: "#0b8fd8", flexShrink: 0 }}>→</span>
                   </Link>
                 ))}
               </div>
-            </article>
+            </details>
           </>
         ) : (
           <p>{text.noPosts}</p>
