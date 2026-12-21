@@ -24,10 +24,10 @@ export default function EcografieEcgChisinauPage() {
    introParagraph="Atunci când pacientul prezintă amețeli, palpitații, dureri toracice atipice, hipertensiune arterială sau oboseală cronică, corelarea examenului neurologic cu un ECG computerizat, o evaluare a sistemului nervos vegetativ (RUNO) și o ecografie a organelor interne ajută la diferențierea cauzelor somatice de cele neuro-vegetative."
    symptomsHeading="Investigații rapide din categoria Diagnostic Funcțional"
    symptoms={[
-    "Examinare electrocardiografică ECG computerizată — 200 MDL;",
-    "Examinarea cu ultrasunete a organelor interne — 250 MDL;",
-    "Examinare EHO-Encefalografie (ecografie cerebrală de orientare) — 250 MDL;",
-    "Termalgometrie RUNO (testarea cu feedback computerizat a sistemului nervos vegetativ) — 500 MDL."
+    "Examinare electrocardiografică ECG computerizată, 200 MDL",
+    "Examinarea cu ultrasunete a organelor interne, 250 MDL",
+    "Examinare EHO-Encefalografie (ecografie cerebrală de orientare), 250 MDL",
+    "Termalgometrie RUNO (testarea cu feedback computerizat a sistemului nervos vegetativ), 500 MDL."
 ]}
    approachHeading="Diagnostic integrat pe loc în sectorul Ciocana"
    approachParagraphs={[
@@ -40,19 +40,19 @@ export default function EcografieEcgChisinauPage() {
         "slug": "aparat-amp",
         "title": "Analizator Neinvaziv AMP (117 indici)",
         "image": "/images/equipment/aparat-amp.webp",
-        "desc": "Evaluare metabolică, hemodinamică și cardiorespiratorie — 1000 MDL."
+        "desc": "Evaluare metabolică, hemodinamică și cardiorespiratorie, 1000 MDL."
     },
     {
         "slug": "rheotest",
         "title": "RHEOTEST (REG & Reovasografie)",
         "image": "/images/equipment/rheotest.webp",
-        "desc": "Evaluarea circulației cerebrale și periferice — 500 MDL."
+        "desc": "Evaluarea circulației cerebrale și periferice, 500 MDL."
     },
     {
         "slug": "electrosomn-5-es-10-5",
         "title": "Recuperare Neuro-Vegetativă",
         "image": "/images/equipment/electrosomn-5-es-10-5.webp",
-        "desc": "Proceduri fizioterapeutice de echilibrare — 100 MDL / 30 min."
+        "desc": "Proceduri fizioterapeutice de echilibrare, 100 MDL / 30 min."
     }
 ]}
    faqs={[
@@ -62,7 +62,7 @@ export default function EcografieEcgChisinauPage() {
     },
     {
         "q": "Cum mă programez pentru investigații?",
-        "a": "Programările și confirmarea disponibilității se fac telefonic la 022 60 50 60 sau +373 79 422 908 (Luni–Vineri, 09:00–15:00)."
+        "a": "Programările și confirmarea disponibilității se fac telefonic la 022 60 50 60 sau +373 79 422 908 (Luni-Vineri, 09:00-15:00)."
     }
 ]}
    relatedLinks={[

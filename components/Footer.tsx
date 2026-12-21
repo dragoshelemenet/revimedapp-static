@@ -48,7 +48,7 @@ const footerText: Record<Lang, {
     schedule: "Hours & Contact",
     useful: "Quick Links",
     follow: "Facebook",
-    hours: "Monday–Friday: 09:00–15:00",
+    hours: "Monday-Friday: 09:00-15:00",
     address: "Mircea cel Bătrân St. 13/2",
     legalNotice: "All information, prices, and photos on this website are strictly indicative ('as is'), do not guarantee real-time physical availability at the clinic, do not constitute a public offer, and do not replace medical consultation. Any photo can be removed upon request (022 60 50 60). In emergencies call 112.",
     links: {
@@ -69,7 +69,7 @@ const footerText: Record<Lang, {
     schedule: "График и контакты",
     useful: "Навигация",
     follow: "Facebook",
-    hours: "Понедельник–Пятница: 09:00–15:00",
+    hours: "Понедельник-Пятница: 09:00-15:00",
     address: "ул. Мирча чел Бэтрын 13/2",
     legalNotice: "Информация, цены и фотографии на сайте носят исключительно ознакомительный характер («как есть»), не гарантируют фактического наличия в клинике, не являются публичной офертой и не заменяют консультацию врача. Любое фото может быть удалено по запросу (022 60 50 60). В экстренных случаях звоните 112.",
     links: {
@@ -90,7 +90,7 @@ const footerText: Record<Lang, {
     schedule: "Графік і контакти",
     useful: "Навігація",
     follow: "Facebook",
-    hours: "Понеділок–П’ятниця: 09:00–15:00",
+    hours: "Понеділок-П’ятниця: 09:00-15:00",
     address: "вул. Мірча чел Бетрин 13/2",
     legalNotice: "Інформація, ціни та фотографії на сайті мають виключно ознайомчий характер («як є»), не гарантують фактичної наявності в клініці, не є публічною офертою та не замінюють консультацію лікаря. Будь-яке фото може бути видалене за запитом (022 60 50 60). У невідкладних випадках телефонуйте 112.",
     links: {
@@ -204,13 +204,13 @@ export default function Footer() {
             <span>© {new Date().getFullYear()} Centrul Medical Revimed PLUS+. {text.rights}</span>
             <span className="rm-footer-credit" style={{ display: "inline-flex", alignItems: "center", gap: 4 }}>
               {lang === "en" ? (
-                <>UI/UX design, web development &amp; technical SEO by <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud — Web Architecture, UI/UX, Development &amp; Technical SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
+                <>UI/UX design, web development &amp; technical SEO by <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud: Web Architecture, UI/UX, Development &amp; Technical SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
               ) : lang === "ru" ? (
-                <>Дизайн UI/UX, веб-разработка и техническое SEO: <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud — Веб-архитектура, UI/UX, разработка и техническое SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
+                <>Дизайн UI/UX, веб-разработка и техническое SEO: <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud: Веб-архитектура, UI/UX, разработка и техническое SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
               ) : lang === "ua" ? (
-                <>Дизайн UI/UX, веб-розробка та технічне SEO: <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud — Веб-архітектура, UI/UX, розробка та технічне SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
+                <>Дизайн UI/UX, веб-розробка та технічне SEO: <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud: Веб-архітектура, UI/UX, розробка та технічне SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
               ) : (
-                <>Design UI/UX, dezvoltare web &amp; optimizare SEO de <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud — Arhitectură web, UI/UX, dezvoltare &amp; SEO tehnic" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
+                <>Design UI/UX, dezvoltare web &amp; optimizare SEO de <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud: Arhitectură web, UI/UX, dezvoltare &amp; SEO tehnic" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
               )}
             </span>
             <div className="rm-footer-legal">

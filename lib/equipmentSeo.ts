@@ -10,10 +10,10 @@ export const equipmentSeo: Record<string, EquipmentSeoEntry> = {
  "aparat-amp": {
   image: "/images/equipment/aparat-amp.webp",
   alt: {
-   ro: "Aparat AMP — analizator neinvaziv al formulei sanguine la Revimed PLUS+ Chișinău",
-   en: "AMP Device — non-invasive blood formula analyzer at Revimed PLUS+ Chișinău",
-   ru: "Аппарат АМП — неинвазивный анализатор формулы крови в Revimed PLUS+ Кишинёв",
-   ua: "Апарат АМП — неінвазивний аналізатор формули крові у Revimed PLUS+ Кишинів"
+   ro: "Aparat AMP, analizator neinvaziv al formulei sanguine la Revimed PLUS+ Chișinău",
+   en: "AMP Device, non-invasive blood formula analyzer at Revimed PLUS+ Chișinău",
+   ru: "Аппарат АМП, неинвазивный анализатор формулы крови в Revimed PLUS+ Кишинёв",
+   ua: "Апарат АМП, неінвазивний аналізатор формули крові у Revimed PLUS+ Кишинів"
   },
   seoDescription: {
    ro: "Aparat AMP în Chișinău la Revimed PLUS+: analizator spectral neinvaziv pentru evaluarea rapidă a formulei sanguine și parametrilor metabolici fără recoltare de sânge.",

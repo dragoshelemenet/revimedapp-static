@@ -14,7 +14,7 @@ export const site = {
 
 export const services = [
  {
-  title: "Neurological consult",
+  title: "Consultație neurologică",
   slug: "consultatie-neurologica",
   icon: "brain",
   image: "/images/about-us.jpg",
@@ -24,7 +24,7 @@ export const services = [
    "neurolog Chișinău, consultație neurologică, dureri de cap, amețeli, amorțeli, neuropatie"
  },
  {
-  title: "Neuro-surgery consult",
+  title: "Consultație neurochirurgicală",
   slug: "consultatie-neurochirurgicala",
   icon: "medical-doctor",
   image: "/images/medical-bg.jpg",
@@ -34,7 +34,7 @@ export const services = [
    "neurochirurg Chișinău, hernie de disc, dureri lombare, dureri cervicale, coloană vertebrală"
  },
  {
-  title: "Fizionarație și Reabilitare",
+  title: "Fizioterapie și Reabilitare",
   slug: "fizioterapie-reabilitare",
   icon: "physical-therapy",
   image: "/images/medical-bg.jpg",
@@ -44,7 +44,7 @@ export const services = [
    "fizioterapie Chișinău, reabilitare medicală, recuperare medicală, kinetoterapie"
  },
  {
-  title: "Functional diagnostics",
+  title: "Diagnostic funcțional",
   slug: "diagnostic-functional",
   icon: "heart-health",
   image: "/images/medical-bg.jpg",
@@ -54,7 +54,7 @@ export const services = [
    "diagnostic funcțional Chișinău, evaluare neurologică, investigații funcționale"
  },
  {
-  title: "Bahmeră Therapy",
+  title: "Terapie Bemer",
   slug: "terapie-bemer",
   icon: "spa",
   image: "/images/medical-bg.jpg",
@@ -64,7 +64,7 @@ export const services = [
    "Bemer Chișinău, terapie Bemer, microcirculație, recuperare"
  },
  {
-  title: "Electrostimulation",
+  title: "Electrostimulare",
   slug: "electrostimulare",
   icon: "electrical",
   image: "/images/medical-bg.jpg",
@@ -83,7 +83,7 @@ export const tools = [
   tag: "Test integrativ",
   image: "/images/medical-bg.jpg",
   description:
-   "Chestionar Vata–Pitta–Kapha cu scor, concluzie și protocol educațional cu doze și contraindicații."
+   "Chestionar Vata-Pitta-Kapha cu scor, concluzie și recomandări educaționale de regim și precauții."
  },
  {
   title: "Respirație Terapeutică",

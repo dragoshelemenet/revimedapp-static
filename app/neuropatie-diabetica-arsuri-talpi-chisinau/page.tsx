@@ -12,9 +12,9 @@ export const metadata = makeMetadata({
     ru: "/ru/diabeticheskaya-neyropatiya-zhzhenie-stop-kishinev/",
     "x-default": "/neuropatie-diabetica-arsuri-talpi-chisinau/"
   },
-  title: "Neuropatie Diabetică & Arsuri în Tălpi Chișinău — Neurolog & Fizioterapie",
+  title: "Neuropatie Diabetică & Arsuri în Tălpi Chișinău: Neurolog & Fizioterapie",
   description:
-    "Evaluare neurologică și fizioterapie de suport pentru neuropatia diabetică (arsuri, furnicături și amorțeli în picioare) în Chișinău, Ciocana — Dr. Igor Revenco. Consultație 500 MDL, fizioterapie 100 MDL."
+    "Evaluare neurologică și fizioterapie de suport pentru neuropatia diabetică (arsuri, furnicături și amorțeli în picioare) în Chișinău, Ciocana, Dr. Igor Revenco. Consultație 500 MDL, fizioterapie 100 MDL."
 });
 
 export default function Page() {
@@ -23,22 +23,22 @@ export default function Page() {
       lang="ro"
       path="/neuropatie-diabetica-arsuri-talpi-chisinau"
       crumbLabel="Neuropatie Diabetică Chișinău"
-      h1="Neuropatie diabetică: arsuri, furnicături și amorțeli în tălpi — neurolog și fizioterapie în Chișinău"
+      h1="Neuropatie diabetică: arsuri, furnicături și amorțeli în tălpi, neurolog și fizioterapie în Chișinău"
       lead="Evaluare neurologică periodică a nervilor periferici și proceduri blânde de ameliorare a durerii neuropate și a microcirculației la Revimed PLUS+ (Chișinău, Ciocana)."
-      directAnswer="La Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), consultația neurologică pentru neuropatie diabetică (Dr. Igor Revenco, 35+ ani experiență) costă 500 MDL (repetată 400 MDL), evaluarea neinvazivă AMP 117 indici — 1000 MDL, iar procedurile de suport fizioterapeutic (magnetoterapie, laser, electroterapie blândă) — 100 MDL / 30 min. Programări: 022 60 50 60."
+      directAnswer="La Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), consultația neurologică pentru neuropatie diabetică (Dr. Igor Revenco, 35+ ani experiență) costă 500 MDL (repetată 400 MDL), evaluarea neinvazivă AMP 117 indici, 1000 MDL, iar procedurile de suport fizioterapeutic (magnetoterapie, laser, electroterapie blândă), 100 MDL / 30 min. Programări: 022 60 50 60."
       introParagraph="Senzația de „tălpi care ard” noaptea, furnicăturile simetrice în degetele picioarelor sau pierderea sensibilității la temperatură sunt semne clasice de polineuropatie diabetică. Baza tratamentului rămâne controlul glicemiei (HbA1c) împreună cu endocrinologul, dar consultul neurologic și fizioterapia de suport reduc semnificativ durerea nocturnă și scad riscul de complicații ale piciorului diabetic."
       symptomsHeading="Semne frecvente ale neuropatiei diabetice periferice"
       symptoms={[
-        "Arsuri, înțepături sau dureri ca „șocuri electrice” în tălpi, mai intense noaptea;",
-        "Amorțeală simetrică în ambele picioare (senzația că porți șosete groase chiar și desculț);",
-        "Hipersensibilitate dureroasă la atingerea cearșafului pe degetele picioarelor;",
-        "Scăderea echilibrului la mers pe întuneric sau pe teren denivelat;",
+        "Arsuri, înțepături sau dureri ca „șocuri electrice” în tălpi, mai intense noaptea",
+        "Amorțeală simetrică în ambele picioare (senzația că porți șosete groase chiar și desculț)",
+        "Hipersensibilitate dureroasă la atingerea cearșafului pe degetele picioarelor",
+        "Scăderea echilibrului la mers pe întuneric sau pe teren denivelat",
         "Crampe musculare nocturne în gambe asociate cu diabet zaharat tip 1 sau tip 2."
       ]}
       approachHeading="Cum sprijinim pacienții cu neuropatie diabetică la Revimed PLUS+"
       approachParagraphs={[
         "Dr. Igor Revenco testează sensibilitatea vibratorie, termică, tactilă și reflexele ahiliene pentru a cuantifica gradul neuropatiei și a verifica dacă există și alți factori agravanți (ex. deficit de vitamina B12 indus de tratamentul de lungă durată cu metformină, sau stenoză lombară asociată).",
-        "Alături de schema neurotrofică/analgezică prescrisă individual, ședințele de fizioterapie blândă (magnetoterapie, laserterapie, îmbunătățirea troficității periferice — 100 MDL / 30 min) ajută la reducerea arsurilor nocturne și la menținerea sensibilității."
+        "Alături de schema neurotrofică/analgezică prescrisă individual, ședințele de fizioterapie blândă (magnetoterapie, laserterapie, îmbunătățirea troficității periferice, 100 MDL / 30 min) ajută la reducerea arsurilor nocturne și la menținerea sensibilității."
       ]}
       equipmentHeading="Proceduri de suport vascular și neurologic"
       equipmentCards={[
@@ -81,8 +81,8 @@ export default function Page() {
       redFlagsNotice={{
         heading: "Consult medical urgent dacă observi:",
         items: [
-          "O rană, ulcerație, roșeață caldă sau umflătură la picior (risc de infecție severă);",
-          "Slăbiciune bruscă la un singur picior sau asimetrie rapidă;",
+          "O rană, ulcerație, roșeață caldă sau umflătură la picior (risc de infecție severă)",
+          "Slăbiciune bruscă la un singur picior sau asimetrie rapidă",
           "Căderi repetate din cauza pierderii sensibilității."
         ]
       }}
@@ -93,7 +93,7 @@ export default function Page() {
         },
         {
           q: "Cât costă consultația și fizioterapia la Revimed PLUS+?",
-          a: "Consultația primară la Dr. Igor Revenco costă 500 MDL (repetată 400 MDL), fizioterapia de suport — 100 MDL / 30 min. Programări: 022 60 50 60."
+          a: "Consultația primară la Dr. Igor Revenco costă 500 MDL (repetată 400 MDL), fizioterapia de suport, 100 MDL / 30 min. Programări: 022 60 50 60."
         }
       ]}
       relatedLinks={[

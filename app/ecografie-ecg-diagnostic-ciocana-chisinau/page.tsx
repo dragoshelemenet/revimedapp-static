@@ -24,9 +24,9 @@ export default function EcografieEcgDiagnosticCiocanaChisinauPage() {
    introParagraph="Când cauți o ecografie sau o electrocardiogramă aproape de casă în Ciocana, nu trebuie să aștepți două săptămâni la policlinică. La Revimed PLUS+ beneficiezi de programare rapidă în aceeași săptămână, interpretare imediată și posibilitatea consultului medical pe loc."
    symptomsHeading="Ce investigații poți combina într-o singură vizită la Ciocana"
    symptoms={[
-    "Ecografie organe interne (250 MDL orientativ): ficat, vezică biliară, pancreas, splină, rinichi;",
-    "ECG computerizată cu interpretare imediată (200 MDL orientativ): ritm cardiac, ischemie, palpitații, control pre-fizioterapie;",
-    "EHO-Encefalografie (250 MDL) și Reoencefalografie REG (500 MDL) pentru dureri de cap și circulație cerebrală;",
+    "Ecografie organe interne (250 MDL orientativ): ficat, vezică biliară, pancreas, splină, rinichi",
+    "ECG computerizată cu interpretare imediată (200 MDL orientativ): ritm cardiac, ischemie, palpitații, control pre-fizioterapie",
+    "EHO-Encefalografie (250 MDL) și Reoencefalografie REG (500 MDL) pentru dureri de cap și circulație cerebrală",
     "Uro-test (200 MDL) și analizator neinvaziv AMP 117 parametri orientativi (1000 MDL)."
 ]}
    approachHeading="Avantajul investigației integrate cu neurologul în Ciocana"
@@ -93,15 +93,15 @@ export default function EcografieEcgDiagnosticCiocanaChisinauPage() {
    preparationChecklist={{
     "heading": "Pregătirea corectă pentru ecografie și ECG",
     "steps": [
-        "Pentru ecografia organelor abdominale este recomandat repaus alimentar de 4-6 ore (evită băuturile carbogazoase înainte);",
-        "Pentru ECG poți mânca normal, dar evită cafeaua tare sau efortul fizic imediat înainte de înregistrare;",
+        "Pentru ecografia organelor abdominale este recomandat repaus alimentar de 4-6 ore (evită băuturile carbogazoase înainte)",
+        "Pentru ECG poți mânca normal, dar evită cafeaua tare sau efortul fizic imediat înainte de înregistrare",
         "Adu ecografiile și electrocardiogramele anterioare pentru comparație în dinamică."
     ]
 }}
    redFlagsNotice={{
     "heading": "Durere toracică acută: apelează 112",
     "items": [
-        "Durere puternică în piept care iradiază în braț, maxilar sau spate cu transpirații reci: nu veni pe jos, sună imediat la 112;",
+        "Durere puternică în piept care iradiază în braț, maxilar sau spate cu transpirații reci: nu veni pe jos, sună imediat la 112",
         "Colică renală cu febră mare și frisoane necesită evaluare urgentă la spital."
     ]
 }}

@@ -12,9 +12,9 @@ export const metadata = makeMetadata({
     ru: "/ru/essentsialnyy-tremor-drozh-v-rukah-nevrolog-kishinev/",
     "x-default": "/tremor-esential-tremur-maini-neurolog-chisinau/"
   },
-  title: "Tremor Esențial & Tremur Mâini Chișinău — Evaluare Neurologică Dr. Igor Revenco",
+  title: "Tremor Esențial & Tremur Mâini Chișinău: Evaluare Neurologică Dr. Igor Revenco",
   description:
-    "Consultație neurologică pentru tremurul mâinilor și tremor esențial în Chișinău, Ciocana — diferențiere față de Parkinson, tiroidă și stres. Dr. Igor Revenco (35+ ani). Consultație 500 MDL. Tel: 022 60 50 60."
+    "Consultație neurologică pentru tremurul mâinilor și tremor esențial în Chișinău, Ciocana, diferențiere față de Parkinson, tiroidă și stres. Dr. Igor Revenco (35+ ani). Consultație 500 MDL. Tel: 022 60 50 60."
 });
 
 export default function Page() {
@@ -23,22 +23,22 @@ export default function Page() {
       lang="ro"
       path="/tremor-esential-tremur-maini-neurolog-chisinau"
       crumbLabel="Tremor Esențial & Tremur Mâini Chișinău"
-      h1="Tremurul mâinilor și tremorul esențial — evaluare neurologică în Chișinău"
+      h1="Tremurul mâinilor și tremorul esențial, evaluare neurologică în Chișinău"
       lead="Nu orice tremur al mâinilor înseamnă boala Parkinson. Evaluare clinică clară pentru diferențierea tremorului esențial, tiroidian, medicamentos sau parkinsonian la Revimed PLUS+."
-      directAnswer="La Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), consultația neurologică pentru tremurul mâinilor (Dr. Igor Revenco, 35+ ani experiență) costă 500 MDL (repetată 400 MDL), RHEOTEST vascular — 500 MDL, iar procedurile blânde de calmare neurovegetativă (Electrosomn / Biofeedback) — 100 MDL / 30 min. Programări: 022 60 50 60."
-      introParagraph="Tremurul mâinilor atunci când ții o ceașcă de cafea, semnezi un document sau folosești lingura este unul dintre cele mai frecvente motive de îngrijorare la adulți și seniori. De cele mai multe ori, cauza este tremorul esențial benign, hipertiroidismul, stresul sau reacția la anumite medicamente — nu boala Parkinson. Examenul neurologic diferențiază exact tipul de tremor chiar din prima consultație."
+      directAnswer="La Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), consultația neurologică pentru tremurul mâinilor (Dr. Igor Revenco, 35+ ani experiență) costă 500 MDL (repetată 400 MDL), RHEOTEST vascular, 500 MDL, iar procedurile blânde de calmare neurovegetativă (Electrosomn / Biofeedback), 100 MDL / 30 min. Programări: 022 60 50 60."
+      introParagraph="Tremurul mâinilor atunci când ții o ceașcă de cafea, semnezi un document sau folosești lingura este unul dintre cele mai frecvente motive de îngrijorare la adulți și seniori. De cele mai multe ori, cauza este tremorul esențial benign, hipertiroidismul, stresul sau reacția la anumite medicamente, nu boala Parkinson. Examenul neurologic diferențiază exact tipul de tremor chiar din prima consultație."
       symptomsHeading="Situații pentru care merită evaluat tremurul la neurolog"
       symptoms={[
-        "Tremur al ambelor mâini mai accentuat în acțiune (când bei apă, scrii sau ții obiecte);",
-        "Tremur ușor al capului („da-da” / „nu-nu”) sau al vocii, adesea prezent și la părinți/rude;",
-        "Tremur apărut pe o singură mână în repaus (când mâna stă relaxată pe genunchi);",
-        "Tremur fin al degetelor asociat cu palpitații, scădere în greutate sau anxietate;",
+        "Tremur al ambelor mâini mai accentuat în acțiune (când bei apă, scrii sau ții obiecte)",
+        "Tremur ușor al capului („da-da” / „nu-nu”) sau al vocii, adesea prezent și la părinți/rude",
+        "Tremur apărut pe o singură mână în repaus (când mâna stă relaxată pe genunchi)",
+        "Tremur fin al degetelor asociat cu palpitații, scădere în greutate sau anxietate",
         "Agravarea tremurului după cofeină, lipsă de somn, efort fizic sau anumite medicamente."
       ]}
       approachHeading="Cum stabilim cauza exactă la Revimed PLUS+"
       approachParagraphs={[
         "Dr. Igor Revenco efectuează probe clinice specifice (tremor de repaus vs. postural vs. intențional, testul spiralei, tonus muscular și viteza mișcărilor fine) pentru a separa clar tremorul esențial de sindromul parkinsonian sau cerebelos.",
-        "Se verifică cauzele reversibile (TSH/tiroidă, glicemie, magneziu, efecte adverse medicamentoase) și se stabilește un plan terapeutic adaptat vieții de zi cu zi, completat la nevoie de fizioterapie blândă și tehnici de reducere a hiperexcitabilității (Biofeedback, Electrosomn — 100 MDL / 30 min)."
+        "Se verifică cauzele reversibile (TSH/tiroidă, glicemie, magneziu, efecte adverse medicamentoase) și se stabilește un plan terapeutic adaptat vieții de zi cu zi, completat la nevoie de fizioterapie blândă și tehnici de reducere a hiperexcitabilității (Biofeedback, Electrosomn, 100 MDL / 30 min)."
       ]}
       equipmentHeading="Investigații și suport disponibile în clinică"
       equipmentCards={[
@@ -67,7 +67,7 @@ export default function Page() {
         rows: [
           ["Când apare", "În acțiune (ceașcă, scris, mâini întinse)", "În repaus (mâna relaxată pe genunchi)", "Fin, rapid, accentuat la stres/cafea"],
           ["Simetrie", "De obicei ambele mâini", "Debutează frecvent pe o singură parte", "Ambele mâini simetric"],
-          ["Alte semne", "Istoric familial frecvent; fără rigiditate", "Lentoare a mișcărilor, rigiditate, mers mărunt", "Palpitații, transpirații, TSH modificat"]
+          ["Alte semne", "Istoric familial frecvent, fără rigiditate", "Lentoare a mișcărilor, rigiditate, mers mărunt", "Palpitații, transpirații, TSH modificat"]
         ]
       }}
       preparationChecklist={{
@@ -75,21 +75,21 @@ export default function Page() {
         steps: [
           "Adu lista exactă a tuturor medicamentelor luate zilnic (inclusiv spray-uri de astm, antidepresive sau hormoni tiroidieni).",
           "Dacă ai analize recente (TSH, glicemie, ionogramă), adu-le cu tine.",
-          "Evită cafeaua tare cu 3–4 ore înainte de consult pentru o evaluare obiectivă."
+          "Evită cafeaua tare cu 3-4 ore înainte de consult pentru o evaluare obiectivă."
         ]
       }}
       redFlagsNotice={{
         heading: "Solicită evaluare rapidă dacă tremurul se însoțește de:",
         items: [
-          "Slăbiciune bruscă, tulburări de vorbire sau mers brusc instabil (112);",
-          "Căderi repetate, rigiditate accentuată sau dificultăți la înghițire;",
+          "Slăbiciune bruscă, tulburări de vorbire sau mers brusc instabil (112)",
+          "Căderi repetate, rigiditate accentuată sau dificultăți la înghițire",
           "Scădere rapidă în greutate cu puls accelerat în repaus."
         ]
       }}
       faqs={[
         {
           q: "Dacă îmi tremură mâinile când beau apă, am Parkinson?",
-          a: "Cel mai probabil nu — tremurul care apare în acțiune (când ții ceașca sau scrii) la ambele mâini este tipic pentru tremorul esențial benign sau cauze metabolice/stres. Tremorul din Parkinson apare clasic în repaus și se însoțește de lentoare și rigiditate."
+          a: "Cel mai probabil nu, tremurul care apare în acțiune (când ții ceașca sau scrii) la ambele mâini este tipic pentru tremorul esențial benign sau cauze metabolice/stres. Tremorul din Parkinson apare clasic în repaus și se însoțește de lentoare și rigiditate."
         },
         {
           q: "Ce analize sunt utile înainte de consultație?",

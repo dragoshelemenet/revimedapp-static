@@ -8,8 +8,8 @@ export const metadata = makeMetadata({
  path: "/contraindicatii-fizioterapie-siguranta-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/contraindicatii-fizioterapie-siguranta-chisinau/", ru: "/ru/protivopokazaniya-k-fizioterapii-kishinev/", "x-default": "/contraindicatii-fizioterapie-siguranta-chisinau/" },
- title: "Contraindicații Fizioterapie (Laser, Magnet, Ultrasunete, Electroforeză) — Ghid Chișinău",
- description: "Ghid complet de siguranță și contraindicații absolute/relative în fizioterapie (pacemaker, implanturi metalice, sarcină, oncologie, epilepsie) — Centrul Medical Revimed PLUS+ Chișinău."
+ title: "Contraindicații Fizioterapie (Laser, Magnet, Ultrasunete, Electroforeză): Ghid Chișinău",
+ description: "Ghid complet de siguranță și contraindicații absolute/relative în fizioterapie (pacemaker, implanturi metalice, sarcină, oncologie, epilepsie), Centrul Medical Revimed PLUS+ Chișinău."
 });
 
 export default function ContraindicatiiFizioterapieSigurantaChisinauPage() {
@@ -24,15 +24,15 @@ export default function ContraindicatiiFizioterapieSigurantaChisinauPage() {
    introParagraph="Una dintre cele mai frecvente întrebări ale pacienților din Moldova este: „Pot face laser, ultrasunete sau electroforeză dacă am un implant metalic, noduli tiroidieni, hipertensiune sau antecedente oncologice?”. Răspunsul responsabil nu este niciodată „da la toți”, ci o selecție medicală strictă pentru fiecare agent fizic în parte."
    symptomsHeading="Contraindicații generale absolute pentru majoritatea procedurilor de fizioterapie"
    symptoms={[
-    "Afecțiuni oncologice active sau suspiciune de neoplazie neinvestigată (Revimed PLUS+ NU tratează boli oncologice);",
-    "Stări febrile acute, infecții sistemice active, tuberculoză activă și procese purulente locale;",
-    "Tromboflebită acută, tromboză venoasă profundă și tulburări severe de coagulare sau sângerări;",
+    "Afecțiuni oncologice active sau suspiciune de neoplazie neinvestigată (Revimed PLUS+ NU tratează boli oncologice)",
+    "Stări febrile acute, infecții sistemice active, tuberculoză activă și procese purulente locale",
+    "Tromboflebită acută, tromboză venoasă profundă și tulburări severe de coagulare sau sângerări",
     "Insuficiență cardiacă, respiratorie sau hipertensiune arterială severă necontrolată (decompensată)."
 ]}
    approachHeading="De ce triajul medicului face diferența în siguranța recuperării"
    approachParagraphs={[
-    "Prezența unei contraindicații pentru UN aparat (de exemplu, implant metalic în coloană unde nu se aplică curenți profunzi sau căldură intensă peste metal) nu înseamnă întotdeauna că pacientul nu poate face nicio formă de recuperare — uneori medicul poate alege kinetoterapie blândă sau proceduri compatibile la distanță.",
-    "Toate informațiile din acest ghid au scop pur educațional și orientativ; decizia finală aparține exclusiv medicului în urma evaluării clinice directe."
+    "Prezența unei contraindicații pentru UN aparat (de exemplu, implant metalic în coloană unde nu se aplică curenți profunzi sau căldură intensă peste metal) nu înseamnă întotdeauna că pacientul nu poate face nicio formă de recuperare, uneori medicul poate alege kinetoterapie blândă sau proceduri compatibile la distanță.",
+    "Toate informațiile din acest ghid au scop pur educațional și orientativ, decizia finală aparține exclusiv medicului în urma evaluării clinice directe."
 ]}
    equipmentHeading="Proceduri efectuate sub supraveghere medicală la Revimed PLUS+"
    equipmentCards={[
@@ -40,19 +40,19 @@ export default function ContraindicatiiFizioterapieSigurantaChisinauPage() {
         "slug": "lampa-solux",
         "title": "Fototerapie Bioptron & Solux",
         "image": "/images/equipment/lampa-solux.webp",
-        "desc": "Lumină polarizată neinvazivă — 100 MDL / 30 min (cu verificarea contraindicațiilor)."
+        "desc": "Lumină polarizată neinvazivă, 100 MDL / 30 min (cu verificarea contraindicațiilor)."
     },
     {
         "slug": "aparat-electroforeza-medicamentoasa",
         "title": "Electroforeză Medicală",
         "image": "/images/equipment/aparat-electroforeza-medicamentoasa.webp",
-        "desc": "Dozată individual după verificarea alergiilor și pielii — 100 MDL / 30 min."
+        "desc": "Dozată individual după verificarea alergiilor și pielii, 100 MDL / 30 min."
     },
     {
         "slug": "spectr-lc",
         "title": "Laser & Magnetoterapie",
         "image": "/images/equipment/spectr-lc.webp",
-        "desc": "Exclusă în pacemaker și oncologie — 100 MDL / 30 min."
+        "desc": "Exclusă în pacemaker și oncologie, 100 MDL / 30 min."
     }
 ]}
    customDecisionTable={{
@@ -114,7 +114,7 @@ export default function ContraindicatiiFizioterapieSigurantaChisinauPage() {
    redFlagsNotice={{
     "heading": "Clarificare medicală și legală importantă:",
     "items": [
-        "Acest tabel are caracter exclusiv informativ și nu înlocuiește avizul medicului. Nu efectuați niciodată proceduri fizioterapeutice fără evaluare medicală prealabilă; în orice urgență acută apelați 112."
+        "Acest tabel are caracter exclusiv informativ și nu înlocuiește avizul medicului. Nu efectuați niciodată proceduri fizioterapeutice fără evaluare medicală prealabilă, în orice urgență acută apelați 112."
     ]
 }}
    interactiveTool={{

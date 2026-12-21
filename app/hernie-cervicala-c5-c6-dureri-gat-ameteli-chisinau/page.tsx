@@ -8,8 +8,8 @@ export const metadata = makeMetadata({
  path: "/hernie-cervicala-c5-c6-dureri-gat-ameteli-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/hernie-cervicala-c5-c6-dureri-gat-ameteli-chisinau/", ru: "/ru/gryzha-sheynogo-otdela-c5-c6-golovokruzhenie-kishinev/", "x-default": "/hernie-cervicala-c5-c6-dureri-gat-ameteli-chisinau/" },
- title: "Hernie Cervicală C5–C6 / C6–C7 & Dureri de Gât cu Amețeli — Ghid Chișinău",
- description: "Simptomele herniei cervicale C5–C6 și C6–C7 (durere de gât, amețeli, amorțeală în braț și degete). Analiză RMN neurochirurg (500 MDL), REG (500 MDL) și fizioterapie blândă (100 MDL) în Chișinău. 022 60 50 60."
+ title: "Hernie Cervicală C5-C6 / C6-C7 & Dureri de Gât cu Amețeli: Ghid Chișinău",
+ description: "Simptomele herniei cervicale C5-C6 și C6-C7 (durere de gât, amețeli, amorțeală în braț și degete). Analiză RMN neurochirurg (500 MDL), REG (500 MDL) și fizioterapie blândă (100 MDL) în Chișinău. 022 60 50 60."
 });
 
 export default function HernieCervicalaC5C6DureriGatAmeteliChisinauPage() {
@@ -17,16 +17,16 @@ export default function HernieCervicalaC5C6DureriGatAmeteliChisinauPage() {
   <LocalConditionLanding
    lang="ro"
    path="/hernie-cervicala-c5-c6-dureri-gat-ameteli-chisinau"
-   crumbLabel="Hernie Cervicală C5–C6 & Amețeli"
-   h1="Hernie Cervicală C5–C6 / C6–C7 și Dureri de Gât cu Amețeli — Ghid RMN & Recuperare în Chișinău"
+   crumbLabel="Hernie Cervicală C5-C6 & Amețeli"
+   h1="Hernie Cervicală C5-C6 / C6-C7 și Dureri de Gât cu Amețeli, Ghid RMN & Recuperare în Chișinău"
    lead="Harta exactă a rădăcinilor cervicale (C5, C6, C7, C8), evaluarea circulației vertebro-bazilare (REG 500 MDL) și a doua opinie neurochirurgicală pe RMN cu Dr. Igor Revenco."
-   directAnswer="Hernia de disc cervicală C5–C6 sau C6–C7 se manifestă tipic prin durere de gât care coboară în umăr și degete, amorțeală și uneori amețeli reflexe. La Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), analiza directă a RMN-ului cervical cu neurochirurgul Dr. Igor Revenco (35+ ani, membru EANS) costă 500 MDL (repetată 400 MDL), reoencefalografia REG 500 MDL, iar procedurile cervicale blânde (electroforeză, laser, magnetoterapie, Amplipuls) costă 100 MDL / 30 min (tarife orientative). Programări: 022 60 50 60."
-   introParagraph="Coloana cervicală este cea mai mobilă și mai delicată regiune vertebrală: prin orificiile sale trec atât rădăcinile nervoase care controlează brațele și degetele, cât și arterele vertebrale care irigă zona posterioară a creierului. De aceea, o hernie la C5–C6 sau C6–C7 necesită o abordare mult mai fină decât zona lombară — manipulările bruște („trosnitul gâtului”) pot fi periculoase."
+   directAnswer="Hernia de disc cervicală C5-C6 sau C6-C7 se manifestă tipic prin durere de gât care coboară în umăr și degete, amorțeală și uneori amețeli reflexe. La Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), analiza directă a RMN-ului cervical cu neurochirurgul Dr. Igor Revenco (35+ ani, membru EANS) costă 500 MDL (repetată 400 MDL), reoencefalografia REG 500 MDL, iar procedurile cervicale blânde (electroforeză, laser, magnetoterapie, Amplipuls) costă 100 MDL / 30 min (tarife orientative). Programări: 022 60 50 60."
+   introParagraph="Coloana cervicală este cea mai mobilă și mai delicată regiune vertebrală: prin orificiile sale trec atât rădăcinile nervoase care controlează brațele și degetele, cât și arterele vertebrale care irigă zona posterioară a creierului. De aceea, o hernie la C5-C6 sau C6-C7 necesită o abordare mult mai fină decât zona lombară, manipulările bruște („trosnitul gâtului”) pot fi periculoase."
    symptomsHeading="Simptome tipice în hernia cervicală și sindromul vertebro-bazilar"
    symptoms={[
-    "Durere în ceafă și umăr care coboară pe braț, antebraț până în degetul mare (C6) sau mijlociu (C7);",
-    "Furnicături, amorțeală în degete și slăbiciune la ridicarea brațului ori prinderea obiectelor;",
-    "Amețeli la întoarcerea bruscă a capului, cefalee occipitală și senzație de „cap greu” (componentă vasculară/cervicogenă);",
+    "Durere în ceafă și umăr care coboară pe braț, antebraț până în degetul mare (C6) sau mijlociu (C7)",
+    "Furnicături, amorțeală în degete și slăbiciune la ridicarea brațului ori prinderea obiectelor",
+    "Amețeli la întoarcerea bruscă a capului, cefalee occipitală și senzație de „cap greu” (componentă vasculară/cervicogenă)",
     "Tensiune severă în trapez și durere care se accentuează noaptea pe pernă nepotrivită."
 ]}
    approachHeading="Siguranța înainte de toate: evaluare neurochirurgicală fără manipulări agresive"
@@ -40,19 +40,19 @@ export default function HernieCervicalaC5C6DureriGatAmeteliChisinauPage() {
         "slug": "rheotest",
         "title": "RHEOTEST (REG Cerebral)",
         "image": "/images/equipment/rheotest.webp",
-        "desc": "Verificarea circulației vertebro-bazilare în amețelile cervicale — 500 MDL."
+        "desc": "Verificarea circulației vertebro-bazilare în amețelile cervicale, 500 MDL."
     },
     {
         "slug": "aparat-electroforeza-medicamentoasa",
         "title": "Electroforeză Cervicală",
         "image": "/images/equipment/aparat-electroforeza-medicamentoasa.webp",
-        "desc": "Calmarea inflamației radiculare C5–C7 fără manevre bruște — 100 MDL / 30 min."
+        "desc": "Calmarea inflamației radiculare C5-C7 fără manevre bruște, 100 MDL / 30 min."
     },
     {
         "slug": "spectr-lc",
         "title": "Spectr-LC (Laser & Magnet)",
         "image": "/images/equipment/spectr-lc.webp",
-        "desc": "Reducerea edemului și relaxarea musculaturii cefei — 100 MDL / 30 min."
+        "desc": "Reducerea edemului și relaxarea musculaturii cefei, 100 MDL / 30 min."
     }
 ]}
    customDecisionTable={{
@@ -65,25 +65,25 @@ export default function HernieCervicalaC5C6DureriGatAmeteliChisinauPage() {
     ],
     "rows": [
         [
-            "C4–C5",
+            "C4-C5",
             "C5",
             "Partea superioară a umărului și fața externă a brațului",
             "Deltoid (ridicarea brațului în lateral)"
         ],
         [
-            "C5–C6",
+            "C5-C6",
             "C6",
             "Braț, antebraț extern până la degetul mare (police) și arătător",
             "Biceps, extensia încheieturii mâinii"
         ],
         [
-            "C6–C7",
+            "C6-C7",
             "C7",
             "Partea posterioară a brațului până la degetul mijlociu",
             "Triceps (întinderea cotului)"
         ],
         [
-            "C7–T1",
+            "C7-T1",
             "C8",
             "Marginea internă a antebrațului până la inelar și degetul mic",
             "Forța de prindere a degetelor mâinii"
@@ -99,25 +99,25 @@ export default function HernieCervicalaC5C6DureriGatAmeteliChisinauPage() {
     ]
 }}
    redFlagsNotice={{
-    "heading": "Semne de mielopatie cervicală — evaluare neurochirurgicală urgentă / 112:",
+    "heading": "Semne de mielopatie cervicală, evaluare neurochirurgicală urgentă / 112:",
     "items": [
-        "Senzație de „curent electric” pe coloană la aplecarea bărbiei în piept (semnul Lhermitte) sau instabilitate bruscă la mers;",
-        "Scădere rapidă a îndemânării ambelor mâini (nu poți încheia nasturii) sau slăbiciune apărută simultan în mâini și picioare;",
+        "Senzație de „curent electric” pe coloană la aplecarea bărbiei în piept (semnul Lhermitte) sau instabilitate bruscă la mers",
+        "Scădere rapidă a îndemânării ambelor mâini (nu poți încheia nasturii) sau slăbiciune apărută simultan în mâini și picioare",
         "Amețeli brutale cu vedere dublă sau tulburare de vorbire (apelați 112)."
     ]
 }}
    interactiveTool={{
     "href": "/aplicatii/teste-si-instrumente/test-postura-coloana/",
     "label": "Fă Testul orientativ de Postură și Coloană (2 min) →",
-    "desc": "Verifică obiceiurile de lucru la birou care suprasolicită segmentul C5–C7:"
+    "desc": "Verifică obiceiurile de lucru la birou care suprasolicită segmentul C5-C7:"
 }}
    faqs={[
     {
         "q": "De ce mă doare gâtul și mă ia cu amețeală în același timp?",
-        "a": "Spasmul profund al mușchilor suboccipitali și modificările cervicale (hernie C5–C6, spondiloză) pot irita receptorii proprioceptivi și influența circulația vertebro-bazilară; la Revimed PLUS+ evaluăm clinic + REG (500 MDL)."
+        "a": "Spasmul profund al mușchilor suboccipitali și modificările cervicale (hernie C5-C6, spondiloză) pot irita receptorii proprioceptivi și influența circulația vertebro-bazilară, la Revimed PLUS+ evaluăm clinic + REG (500 MDL)."
     },
     {
-        "q": "Hernia cervicală C5–C6 se operează obligatoriu?",
+        "q": "Hernia cervicală C5-C6 se operează obligatoriu?",
         "a": "Nu. Fără compresie medulară severă sau deficit motor progresiv, prima linie este tratamentul conservator ghidat de neurochirurg (500 MDL) + fizioterapie blândă (100 MDL / 30 min)."
     }
 ]}

@@ -27,8 +27,8 @@ const ctaText: Record<
     text: "Contactează centrul pentru programare, servicii disponibile și orientare rapidă.",
     call: "Sună acum",
     contact: "Vezi contact",
-    openNow: "Deschis acum · 09:00–15:00",
-    closedNow: "Program L–V · 09:00–15:00",
+    openNow: "Deschis acum · 09:00-15:00",
+    closedNow: "Program L-V · 09:00-15:00",
     callTitle: "Alege numărul de telefon",
     landline: "Recepție (Fix)",
     mobile: "Mobil"
@@ -39,8 +39,8 @@ const ctaText: Record<
     text: "Contact the center for appointments, available services and quick guidance.",
     call: "Call now",
     contact: "View contact",
-    openNow: "Open now · 09:00–15:00",
-    closedNow: "Mon–Fri · 09:00–15:00",
+    openNow: "Open now · 09:00-15:00",
+    closedNow: "Mon-Fri · 09:00-15:00",
     callTitle: "Choose phone number",
     landline: "Reception (Landline)",
     mobile: "Mobile"
@@ -51,8 +51,8 @@ const ctaText: Record<
     text: "Свяжитесь с центром для записи, информации об услугах и быстрой ориентации.",
     call: "Позвонить",
     contact: "Контакты",
-    openNow: "Открыто сейчас · 09:00–15:00",
-    closedNow: "Пн–Пт · 09:00–15:00",
+    openNow: "Открыто сейчас · 09:00-15:00",
+    closedNow: "Пн-Пт · 09:00-15:00",
     callTitle: "Выберите номер телефона",
     landline: "Ресепшн (Городской)",
     mobile: "Мобильный"
@@ -63,8 +63,8 @@ const ctaText: Record<
     text: "Зв’яжіться з центром для запису, інформації про послуги та швидкої орієнтації.",
     call: "Подзвонити",
     contact: "Контакти",
-    openNow: "Відчинено зараз · 09:00–15:00",
-    closedNow: "Пн–Пт · 09:00–15:00",
+    openNow: "Відчинено зараз · 09:00-15:00",
+    closedNow: "Пн-Пт · 09:00-15:00",
     callTitle: "Оберіть номер телефону",
     landline: "Рецепція (Міський)",
     mobile: "Мобільний"

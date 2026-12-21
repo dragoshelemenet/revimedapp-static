@@ -24,9 +24,9 @@ export default function MasajTerapeuticKinetoterapieCiocanaChisinauPage() {
    introParagraph="Combinarea masajului terapeutic cu kinetoterapia și procedurile balneare în aceeași clinică neurologică accelerează decontracturarea spatelui, redă mobilitatea articulațiilor și susține sistemul respirator în sezonul rece fără drumuri la sanatoriu."
    symptomsHeading="Proceduri de masaj, mișcare și terapie balneară în Ciocana"
    symptoms={[
-    "Masaj terapeutic 60 min (200 MDL) și masaj cu nămol curativ 60 min (300 MDL) pentru dureri cervicale și lombare;",
-    "Kinetoterapie / programe exerciții (300 MDL) și fizioterapie manuală 45 min (180 MDL) pentru scolioză, postură și artroze;",
-    "Reabilitare post-operatorie 60 min (220 MDL) și reabilitare coordonată (250 MDL);",
+    "Masaj terapeutic 60 min (200 MDL) și masaj cu nămol curativ 60 min (300 MDL) pentru dureri cervicale și lombare",
+    "Kinetoterapie / programe exerciții (300 MDL) și fizioterapie manuală 45 min (180 MDL) pentru scolioză, postură și artroze",
+    "Reabilitare post-operatorie 60 min (220 MDL) și reabilitare coordonată (250 MDL)",
     "Aeroionoterapie în peștera de sare (100 MDL/oră), băi cu nămol (150 MDL), hidroterapie (200 MDL/oră), saună terapeutică (250 MDL/oră) și pat cu pietre de jad (100 MDL / 30 min)."
 ]}
    approachHeading="Diferența recuperării într-un centru medical din Ciocana"
@@ -105,15 +105,15 @@ export default function MasajTerapeuticKinetoterapieCiocanaChisinauPage() {
    preparationChecklist={{
     "heading": "Pregătirea pentru masaj, kinetoterapie sau peștera de sare",
     "steps": [
-        "Ia haine sport lejere pentru kinetoterapie și șosete curate de schimb pentru peștera de sare;",
-        "Nu veni imediat după o masă copioasă la ședința de masaj terapeutic sau nămol;",
+        "Ia haine sport lejere pentru kinetoterapie și șosete curate de schimb pentru peștera de sare",
+        "Nu veni imediat după o masă copioasă la ședința de masaj terapeutic sau nămol",
         "Anunță specialistul dacă ai hipertensiune oscilantă, varice pronunțate sau hernie acută."
     ]
 }}
    redFlagsNotice={{
     "heading": "Contraindicații acute și urgențe 112",
     "items": [
-        "Nu efectua masaj puternic sau saună în febră, infecții acute sau tromboflebită acută;",
+        "Nu efectua masaj puternic sau saună în febră, infecții acute sau tromboflebită acută",
         "Pentru dureri bruște severe în piept sau slăbiciune bruscă la membre, sună la 112."
     ]
 }}

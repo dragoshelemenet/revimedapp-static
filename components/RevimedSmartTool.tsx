@@ -160,10 +160,10 @@ const configs: Record<ToolSlug, ToolConfig> = {
   medium: { ro: "Risc postural moderat", en: "Moderate posture risk", ru: "Умеренный постуральный риск", ua: "Помірний постуральний ризик" },
   high: { ro: "Risc crescut pentru coloană", en: "Higher spine-related risk", ru: "Повышенный риск для позвоночника", ua: "Підвищений ризик для хребта" },
   tips: {
-   ro: ["Fă pauze scurte la 30–45 minute.", "Lucrează mobilitatea cervicală și toracică blând.", "Dacă apar amorțeli sau slăbiciune, programează evaluare."],
-   en: ["Take short breaks every 30–45 minutes.", "Work gently on neck and thoracic mobility.", "If numbness or weakness appears, schedule an assessment."],
-   ru: ["Делайте короткие перерывы каждые 30–45 минут.", "Мягко работайте с подвижностью шеи и грудного отдела.", "При онемении или слабости запишитесь на оценку."],
-   ua: ["Робіть короткі перерви кожні 30–45 хвилин.", "М’яко працюйте з рухливістю шиї та грудного відділу.", "При онімінні або слабкості запишіться на оцінку."]
+   ro: ["Fă pauze scurte la 30-45 minute.", "Lucrează mobilitatea cervicală și toracică blând.", "Dacă apar amorțeli sau slăbiciune, programează evaluare."],
+   en: ["Take short breaks every 30-45 minutes.", "Work gently on neck and thoracic mobility.", "If numbness or weakness appears, schedule an assessment."],
+   ru: ["Делайте короткие перерывы каждые 30-45 минут.", "Мягко работайте с подвижностью шеи и грудного отдела.", "При онемении или слабости запишитесь на оценку."],
+   ua: ["Робіть короткі перерви кожні 30-45 хвилин.", "М’яко працюйте з рухливістю шиї та грудного відділу.", "При онімінні або слабкості запишіться на оцінку."]
   }
  },
 
@@ -195,10 +195,10 @@ const configs: Record<ToolSlug, ToolConfig> = {
   medium: { ro: "Durere cu impact funcțional", en: "Pain with functional impact", ru: "Боль с функциональным влиянием", ua: "Біль з функціональним впливом" },
   high: { ro: "Durere cu semnale importante", en: "Pain with important warning signs", ru: "Боль с важными признаками", ua: "Біль з важливими ознаками" },
   tips: {
-   ro: ["Notează zilnic durerea 0–10 și ce o agravează.", "Evită repausul complet prelungit.", "Vino cu rezumatul la consultație pentru plan clar."],
-   en: ["Track pain 0–10 and triggers daily.", "Avoid prolonged complete rest.", "Bring the summary to consultation for a clear plan."],
-   ru: ["Ежедневно отмечайте боль 0–10 и триггеры.", "Избегайте длительного полного покоя.", "Принесите резюме на консультацию."],
-   ua: ["Щодня відмічайте біль 0–10 і тригери.", "Уникайте тривалого повного спокою.", "Принесіть резюме на консультацію."]
+   ro: ["Notează zilnic durerea 0-10 și ce o agravează.", "Evită repausul complet prelungit.", "Vino cu rezumatul la consultație pentru plan clar."],
+   en: ["Track pain 0-10 and triggers daily.", "Avoid prolonged complete rest.", "Bring the summary to consultation for a clear plan."],
+   ru: ["Ежедневно отмечайте боль 0-10 и триггеры.", "Избегайте длительного полного покоя.", "Принесите резюме на консультацию."],
+   ua: ["Щодня відмічайте біль 0-10 і тригери.", "Уникайте тривалого повного спокою.", "Принесіть резюме на консультацію."]
   }
  },
 
@@ -248,10 +248,10 @@ const configs: Record<ToolSlug, ToolConfig> = {
    ua: "Планер щоденних вправ"
   },
   lead: {
-   ro: "Alege scopul și nivelul de dificultate pentru o rutină educațională de 5–10 minute.",
-   en: "Choose goal and difficulty for a 5–10 minute educational routine.",
-   ru: "Выберите цель и сложность для образовательной рутины на 5–10 минут.",
-   ua: "Оберіть мету та складність для освітньої рутини на 5–10 хвилин."
+   ro: "Alege scopul și nivelul de dificultate pentru o rutină educațională de 5-10 minute.",
+   en: "Choose goal and difficulty for a 5-10 minute educational routine.",
+   ru: "Выберите цель и сложность для образовательной рутины на 5-10 минут.",
+   ua: "Оберіть мету та складність для освітньої рутини на 5-10 хвилин."
   },
   questions: [
    { ro: "Ai durere când te miști?", en: "Do you have pain when moving?", ru: "Есть боль при движении?", ua: "Є біль при русі?" },
@@ -299,10 +299,10 @@ const configs: Record<ToolSlug, ToolConfig> = {
   medium: { ro: "Stres și somn afectate moderat", en: "Moderate stress/sleep impact", ru: "Умеренное влияние стресса/сна", ua: "Помірний вплив стресу/сну" },
   high: { ro: "Stres, somn sau respirație afectate important", en: "Important stress, sleep or breathing impact", ru: "Значимое влияние стресса, сна или дыхания", ua: "Значний вплив стресу, сну або дихання" },
   tips: {
-   ro: ["Încearcă 3–5 minute de respirație lentă.", "Evită ecranele înainte de somn.", "Dacă apar dureri toracice sau lipsă severă de aer, cere ajutor medical."],
-   en: ["Try 3–5 minutes of slow breathing.", "Avoid screens before sleep.", "If chest pain or severe air hunger appears, seek medical help."],
-   ru: ["Попробуйте 3–5 минут медленного дыхания.", "Избегайте экранов перед сном.", "При боли в груди или сильной нехватке воздуха обратитесь за помощью."],
-   ua: ["Спробуйте 3–5 хвилин повільного дихання.", "Уникайте екранів перед сном.", "При болю в грудях або сильній нестачі повітря зверніться по допомогу."]
+   ro: ["Încearcă 3-5 minute de respirație lentă.", "Evită ecranele înainte de somn.", "Dacă apar dureri toracice sau lipsă severă de aer, cere ajutor medical."],
+   en: ["Try 3-5 minutes of slow breathing.", "Avoid screens before sleep.", "If chest pain or severe air hunger appears, seek medical help."],
+   ru: ["Попробуйте 3-5 минут медленного дыхания.", "Избегайте экранов перед сном.", "При боли в груди или сильной нехватке воздуха обратитесь за помощью."],
+   ua: ["Спробуйте 3-5 хвилин повільного дихання.", "Уникайте екранів перед сном.", "При болю в грудях або сильній нестачі повітря зверніться по допомогу."]
   }
  },
 
@@ -364,9 +364,9 @@ function detailedGuidance(slug: ToolSlug, lang: Lang, percent: number, score: nu
     "Totuși, dacă simptomele persistă, scopul este prevenția și corectarea obiceiurilor înainte să apară limitări."
    ],
    plan: [
-    "Fă 5–10 minute de mișcare ușoară zilnic, fără durere forțată.",
+    "Fă 5-10 minute de mișcare ușoară zilnic, fără durere forțată.",
     "Notează timp de 7 zile când apar simptomele: dimineața, după stat jos, după mers sau după efort.",
-    "Păstrează pauze scurte la fiecare 30–45 minute dacă lucrezi la birou."
+    "Păstrează pauze scurte la fiecare 30-45 minute dacă lucrezi la birou."
    ],
    avoid: [
     "Nu crește brusc intensitatea exercițiilor.",
@@ -386,13 +386,13 @@ function detailedGuidance(slug: ToolSlug, lang: Lang, percent: number, score: nu
   medium: {
    meaning: [
     "Rezultatul sugerează impact funcțional moderat: problema merită urmărită și corectată.",
-    "Nu este suficient doar un sfat general; ai nevoie de o direcție clară: reducerea simptomului, mobilitate, apoi forță/control."
+    "Nu este suficient doar un sfat general, ai nevoie de o direcție clară: reducerea simptomului, mobilitate, apoi forță/control."
    ],
    plan: [
     "În următoarele 7 zile evită mișcările care cresc simptomele peste 5/10.",
-    "Fă exerciții blânde în amplitudine confortabilă, 5 minute, de 1–2 ori pe zi.",
+    "Fă exerciții blânde în amplitudine confortabilă, 5 minute, de 1-2 ori pe zi.",
     "Monitorizează dacă mersul, somnul sau activitatea zilnică se îmbunătățesc sau se înrăutățesc.",
-    "Dacă nu apare progres în 7–14 zile, programează evaluare."
+    "Dacă nu apare progres în 7-14 zile, programează evaluare."
    ],
    avoid: [
     "Nu face exerciții intense doar pentru că durerea scade temporar.",
@@ -405,7 +405,7 @@ function detailedGuidance(slug: ToolSlug, lang: Lang, percent: number, score: nu
     "Amețeală, căderi sau pierdere de coordonare."
    ],
    prep: [
-    "Pregătește scorul de durere 0–10 dimineața și seara.",
+    "Pregătește scorul de durere 0-10 dimineața și seara.",
     "Notează de când durează problema.",
     "Spune ce tratamente ai încercat și ce efect au avut."
    ]
@@ -416,7 +416,7 @@ function detailedGuidance(slug: ToolSlug, lang: Lang, percent: number, score: nu
     "Aici recomandarea utilă nu este «fă exerciții», ci evaluare ghidată: trebuie clarificat ce provoacă simptomele și ce este sigur pentru tine."
    ],
    plan: [
-    "În următoarele 24–72 ore evită exercițiile provocatoare și efortul intens.",
+    "În următoarele 24-72 ore evită exercițiile provocatoare și efortul intens.",
     "Fă doar mișcări ușoare, lente, care nu cresc simptomele.",
     "Notează episoadele: când apar, cât durează, ce le declanșează, ce le reduce.",
     "Programează o consultație pentru evaluare neurologică/recuperare și plan personalizat."
@@ -443,21 +443,21 @@ function detailedGuidance(slug: ToolSlug, lang: Lang, percent: number, score: nu
  const en = {
   low: {
    meaning: ["Your answers do not show many risk signs.", "Focus on prevention and correcting habits before limitations appear."],
-   plan: ["Do 5–10 minutes of gentle movement daily.", "Track symptoms for 7 days.", "Take short breaks every 30–45 minutes if you sit a lot."],
+   plan: ["Do 5-10 minutes of gentle movement daily.", "Track symptoms for 7 days.", "Take short breaks every 30-45 minutes if you sit a lot."],
    avoid: ["Do not suddenly increase exercise intensity.", "Do not ignore symptoms that repeat for several days."],
    red: ["Sudden severe pain.", "New numbness, weakness or balance loss.", "Rapidly worsening symptoms."],
    prep: ["Write the exact symptom area.", "Write what worsens and relieves it.", "Bring existing investigations if available."]
   },
   medium: {
    meaning: ["The result suggests moderate functional impact.", "You need a clear direction: reduce symptoms, restore mobility, then strength/control."],
-   plan: ["For 7 days avoid movements that raise symptoms above 5/10.", "Do gentle comfortable-range exercises 5 minutes, 1–2 times/day.", "Track walking, sleep and daily activity.", "If no progress in 7–14 days, schedule assessment."],
+   plan: ["For 7 days avoid movements that raise symptoms above 5/10.", "Do gentle comfortable-range exercises 5 minutes, 1-2 times/day.", "Track walking, sleep and daily activity.", "If no progress in 7-14 days, schedule assessment."],
    avoid: ["Do not train intensely just because pain drops temporarily.", "Do not stay completely inactive for days.", "Do not delay assessment if symptoms limit walking, sleep or work."],
    red: ["Pain travelling down arm/leg with numbness.", "Weakness or instability.", "Dizziness, falls or coordination loss."],
    prep: ["Prepare morning/evening pain scores.", "Write when the problem started.", "List treatments tried and their effect."]
   },
   high: {
    meaning: ["Your answers show high risk/impact.", "The useful step is guided assessment, not generic exercise advice."],
-   plan: ["For 24–72 hours avoid provoking exercises and heavy effort.", "Only do slow gentle movements that do not worsen symptoms.", "Track episodes: trigger, duration, relief.", "Schedule neurological/recovery assessment and a personalized plan."],
+   plan: ["For 24-72 hours avoid provoking exercises and heavy effort.", "Only do slow gentle movements that do not worsen symptoms.", "Track episodes: trigger, duration, relief.", "Schedule neurological/recovery assessment and a personalized plan."],
    avoid: ["Do not start difficult balance exercises alone.", "Avoid weights and sudden movements if instability, numbness or weakness exists.", "Avoid stairs/driving unsupervised if dizzy or at fall risk."],
    red: ["Recent or repeated falls.", "Progressive weakness, numbness or walking problems.", "Severe pain after trauma.", "Loss of bladder/bowel control, fever or rapidly worsening symptoms."],
    prep: ["Write number/date of falls or episodes.", "Bring medication list and investigations.", "Prepare 3 questions: what is safe, what to avoid, what recovery plan to follow."]
@@ -466,22 +466,22 @@ function detailedGuidance(slug: ToolSlug, lang: Lang, percent: number, score: nu
 
  const ru = {
   low: {
-   meaning: ["Ответы не показывают много признаков риска.", "Цель — профилактика и коррекция привычек до появления ограничений."],
-   plan: ["Делайте 5–10 минут мягких движений ежедневно.", "Отслеживайте симптомы 7 дней.", "Делайте перерывы каждые 30–45 минут при сидячей работе."],
+   meaning: ["Ответы не показывают много признаков риска.", "Цель, профилактика и коррекция привычек до появления ограничений."],
+   plan: ["Делайте 5-10 минут мягких движений ежедневно.", "Отслеживайте симптомы 7 дней.", "Делайте перерывы каждые 30-45 минут при сидячей работе."],
    avoid: ["Не увеличивайте нагрузку резко.", "Не игнорируйте повторяющиеся симптомы."],
    red: ["Внезапная сильная боль.", "Новое онемение, слабость или потеря равновесия.", "Быстрое ухудшение."],
    prep: ["Запишите точную зону симптомов.", "Что ухудшает и что облегчает.", "Возьмите имеющиеся обследования."]
   },
   medium: {
    meaning: ["Результат указывает на умеренное функциональное влияние.", "Нужен понятный план: уменьшение симптомов, подвижность, затем сила/контроль."],
-   plan: ["7 дней избегайте движений, усиливающих симптомы выше 5/10.", "Мягкие упражнения 5 минут 1–2 раза в день.", "Следите за ходьбой, сном и ежедневной активностью.", "Если нет прогресса 7–14 дней — запишитесь на оценку."],
+   plan: ["7 дней избегайте движений, усиливающих симптомы выше 5/10.", "Мягкие упражнения 5 минут 1-2 раза в день.", "Следите за ходьбой, сном и ежедневной активностью.", "Если нет прогресса 7-14 дней, запишитесь на оценку."],
    avoid: ["Не тренируйтесь интенсивно из-за временного снижения боли.", "Не оставайтесь полностью неподвижным несколько дней.", "Не откладывайте оценку при ограничении ходьбы, сна или работы."],
    red: ["Боль в руку/ногу с онемением.", "Слабость или нестабильность.", "Головокружение, падения или потеря координации."],
    prep: ["Подготовьте оценку боли утром/вечером.", "Запишите, когда началась проблема.", "Укажите, какое лечение пробовали и эффект."]
   },
   high: {
-   meaning: ["Ответы показывают высокий риск/влияние.", "Полезный шаг — направленная оценка, а не общие упражнения."],
-   plan: ["24–72 часа избегайте провоцирующих упражнений и тяжелой нагрузки.", "Только медленные мягкие движения без ухудшения.", "Записывайте эпизоды: триггер, длительность, что облегчает.", "Запишитесь на неврологическую/реабилитационную оценку."],
+   meaning: ["Ответы показывают высокий риск/влияние.", "Полезный шаг, направленная оценка, а не общие упражнения."],
+   plan: ["24-72 часа избегайте провоцирующих упражнений и тяжелой нагрузки.", "Только медленные мягкие движения без ухудшения.", "Записывайте эпизоды: триггер, длительность, что облегчает.", "Запишитесь на неврологическую/реабилитационную оценку."],
    avoid: ["Не начинайте сложные упражнения на равновесие самостоятельно.", "Избегайте веса и резких движений при нестабильности, онемении или слабости.", "Избегайте лестниц/вождения без поддержки при головокружении или риске падения."],
    red: ["Недавнее или повторное падение.", "Прогрессирующая слабость, онемение или нарушение ходьбы.", "Сильная боль после травмы.", "Нарушение контроля мочи/стула, температура или быстрое ухудшение."],
    prep: ["Запишите число/дату падений или эпизодов.", "Возьмите список лекарств и обследования.", "Подготовьте 3 вопроса: что можно, что избегать, какой план восстановления."]
@@ -490,22 +490,22 @@ function detailedGuidance(slug: ToolSlug, lang: Lang, percent: number, score: nu
 
  const ua = {
   low: {
-   meaning: ["Відповіді не показують багато ознак ризику.", "Мета — профілактика і корекція звичок до появи обмежень."],
-   plan: ["Робіть 5–10 хвилин м’яких рухів щодня.", "Відстежуйте симптоми 7 днів.", "Робіть перерви кожні 30–45 хвилин при сидячій роботі."],
+   meaning: ["Відповіді не показують багато ознак ризику.", "Мета, профілактика і корекція звичок до появи обмежень."],
+   plan: ["Робіть 5-10 хвилин м’яких рухів щодня.", "Відстежуйте симптоми 7 днів.", "Робіть перерви кожні 30-45 хвилин при сидячій роботі."],
    avoid: ["Не збільшуйте навантаження різко.", "Не ігноруйте повторювані симптоми."],
    red: ["Раптовий сильний біль.", "Нове оніміння, слабкість або втрата рівноваги.", "Швидке погіршення."],
    prep: ["Запишіть точну зону симптомів.", "Що погіршує і що полегшує.", "Візьміть наявні обстеження."]
   },
   medium: {
    meaning: ["Результат вказує на помірний функціональний вплив.", "Потрібен зрозумілий план: зменшення симптомів, рухливість, потім сила/контроль."],
-   plan: ["7 днів уникайте рухів, що підсилюють симптоми понад 5/10.", "М’які вправи 5 хвилин 1–2 рази на день.", "Слідкуйте за ходою, сном і щоденною активністю.", "Якщо немає прогресу 7–14 днів — запишіться на оцінку."],
+   plan: ["7 днів уникайте рухів, що підсилюють симптоми понад 5/10.", "М’які вправи 5 хвилин 1-2 рази на день.", "Слідкуйте за ходою, сном і щоденною активністю.", "Якщо немає прогресу 7-14 днів, запишіться на оцінку."],
    avoid: ["Не тренуйтеся інтенсивно через тимчасове зниження болю.", "Не залишайтесь повністю нерухомим кілька днів.", "Не відкладайте оцінку при обмеженні ходи, сну або роботи."],
    red: ["Біль у руку/ногу з онімінням.", "Слабкість або нестабільність.", "Запаморочення, падіння або втрата координації."],
    prep: ["Підготуйте оцінку болю вранці/увечері.", "Запишіть, коли почалась проблема.", "Вкажіть, яке лікування пробували та ефект."]
   },
   high: {
-   meaning: ["Відповіді показують високий ризик/вплив.", "Корисний крок — спрямована оцінка, а не загальні вправи."],
-   plan: ["24–72 години уникайте провокуючих вправ і важкого навантаження.", "Тільки повільні м’які рухи без погіршення.", "Записуйте епізоди: тригер, тривалість, що полегшує.", "Запишіться на неврологічну/реабілітаційну оцінку."],
+   meaning: ["Відповіді показують високий ризик/вплив.", "Корисний крок, спрямована оцінка, а не загальні вправи."],
+   plan: ["24-72 години уникайте провокуючих вправ і важкого навантаження.", "Тільки повільні м’які рухи без погіршення.", "Записуйте епізоди: тригер, тривалість, що полегшує.", "Запишіться на неврологічну/реабілітаційну оцінку."],
    avoid: ["Не починайте складні вправи на рівновагу самостійно.", "Уникайте ваги і різких рухів при нестабільності, онімінні або слабкості.", "Уникайте сходів/водіння без підтримки при запамороченні або ризику падіння."],
    red: ["Недавнє або повторне падіння.", "Прогресуюча слабкість, оніміння або порушення ходи.", "Сильний біль після травми.", "Порушення контролю сечі/калу, температура або швидке погіршення."],
    prep: ["Запишіть кількість/дату падінь або епізодів.", "Візьміть список ліків і обстеження.", "Підготуйте 3 питання: що можна, що уникати, який план відновлення."]
@@ -522,8 +522,8 @@ function detailedGuidance(slug: ToolSlug, lang: Lang, percent: number, score: nu
     ? [
       "Până la evaluare, mergi cu sprijin dacă te simți nesigur.",
       "Elimină obstacolele din casă: covorașe, cabluri, lumină slabă.",
-      "Ridică-te lent din pat/scaun și așteaptă 10–20 secunde înainte să pornești.",
-      "Nu face exerciții de echilibru singur; fă-le doar lângă perete/scaun stabil.",
+      "Ridică-te lent din pat/scaun și așteaptă 10-20 secunde înainte să pornești.",
+      "Nu face exerciții de echilibru singur, fă-le doar lângă perete/scaun stabil.",
       "Programează evaluare neurologică/recuperare pentru testarea mersului, forței și echilibrului."
      ]
     : base.plan
@@ -585,8 +585,8 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
     ],
     plan: [
      "Evită 7 zile mișcările care cresc simptomele peste 5/10.",
-     "Fă activități ușoare, controlate, 5–10 minute pe zi.",
-     "Dacă nu apare progres în 7–14 zile, programează evaluare."
+     "Fă activități ușoare, controlate, 5-10 minute pe zi.",
+     "Dacă nu apare progres în 7-14 zile, programează evaluare."
     ],
     avoid: [
      "Nu forța exerciții dureroase.",
@@ -606,11 +606,11 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
    },
    high: {
     meaning: [
-     "Scorul este ridicat. Nu e potrivit un sfat general; ai nevoie de evaluare ghidată.",
+     "Scorul este ridicat. Nu e potrivit un sfat general, ai nevoie de evaluare ghidată.",
      "Obiectivul este să clarifici ce este sigur pentru tine și ce trebuie evitat."
     ],
     plan: [
-     "În următoarele 24–72 ore evită efortul intens și mișcările care provoacă simptome.",
+     "În următoarele 24-72 ore evită efortul intens și mișcările care provoacă simptome.",
      "Fă doar mișcări lente, ușoare, care nu agravează.",
      "Programează o consultație pentru un plan personalizat."
     ],
@@ -641,14 +641,14 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
    },
    medium: {
     meaning: ["Moderate score: the problem should be monitored and corrected.", "Use a simple plan: reduce symptoms, improve mobility, return progressively."],
-    plan: ["Avoid movements that raise symptoms above 5/10 for 7 days.", "Do controlled light activity 5–10 minutes daily.", "If no progress in 7–14 days, schedule assessment."],
+    plan: ["Avoid movements that raise symptoms above 5/10 for 7 days.", "Do controlled light activity 5-10 minutes daily.", "If no progress in 7-14 days, schedule assessment."],
     avoid: ["Do not force painful exercises.", "Do not stay completely inactive for days.", "Do not delay consultation if walking, sleep or work is limited."],
     red: ["Pain going down arm or leg.", "Weakness, numbness or instability.", "Dizziness, falls or coordination loss."],
     prep: ["Morning/evening pain score.", "Treatments tried.", "Existing investigations."]
    },
    high: {
     meaning: ["High score: generic advice is not enough.", "You need guided assessment to know what is safe and what to avoid."],
-    plan: ["For 24–72 hours avoid intense effort and provoking movements.", "Only do slow gentle movements that do not worsen symptoms.", "Schedule consultation for a personalized plan."],
+    plan: ["For 24-72 hours avoid intense effort and provoking movements.", "Only do slow gentle movements that do not worsen symptoms.", "Schedule consultation for a personalized plan."],
     avoid: ["Do not start difficult exercises alone.", "Do not lift weights with pain, numbness, weakness or instability.", "Do not continue activities that clearly worsen symptoms."],
     red: ["Progressive weakness or numbness.", "Fall, trauma or severe pain.", "Loss of bladder/bowel control, fever or rapid worsening."],
     prep: ["When it started and how it evolves.", "Triggering movements.", "Medication, investigations and associated conditions."]
@@ -656,7 +656,7 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
   },
   ru: {
    low: {
-    meaning: ["Низкий балл: сейчас нет выраженного влияния.", "Цель — профилактика и отслеживание симптомов."],
+    meaning: ["Низкий балл: сейчас нет выраженного влияния.", "Цель, профилактика и отслеживание симптомов."],
     plan: ["Отслеживайте симптомы 7 дней.", "Делайте мягкие движения без провокации боли.", "Записывайте повторяющиеся симптомы для врача."],
     avoid: ["Не игнорируйте ежедневные симптомы.", "Не увеличивайте нагрузку резко."],
     red: ["Внезапная сильная боль.", "Онемение, слабость, головокружение или потеря равновесия.", "Быстрое ухудшение."],
@@ -664,14 +664,14 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
    },
    medium: {
     meaning: ["Умеренный балл: проблему стоит отслеживать и корректировать.", "План: уменьшение симптомов, подвижность, постепенное возвращение."],
-    plan: ["7 дней избегайте движений, усиливающих симптомы выше 5/10.", "Легкая контролируемая активность 5–10 минут в день.", "Если нет прогресса 7–14 дней, запишитесь на оценку."],
+    plan: ["7 дней избегайте движений, усиливающих симптомы выше 5/10.", "Легкая контролируемая активность 5-10 минут в день.", "Если нет прогресса 7-14 дней, запишитесь на оценку."],
     avoid: ["Не делайте болезненные упражнения через силу.", "Не оставайтесь полностью неподвижным.", "Не откладывайте консультацию, если ограничены ходьба, сон или работа."],
     red: ["Боль в руку или ногу.", "Слабость, онемение или нестабильность.", "Головокружение, падения или нарушение координации."],
     prep: ["Оценка боли утром/вечером.", "Что пробовали лечить.", "Имеющиеся обследования."]
    },
    high: {
     meaning: ["Высокий балл: общих советов недостаточно.", "Нужна оценка, чтобы понять, что безопасно и чего избегать."],
-    plan: ["24–72 часа избегайте интенсивной нагрузки и провоцирующих движений.", "Только медленные мягкие движения без ухудшения.", "Запишитесь на консультацию для персонального плана."],
+    plan: ["24-72 часа избегайте интенсивной нагрузки и провоцирующих движений.", "Только медленные мягкие движения без ухудшения.", "Запишитесь на консультацию для персонального плана."],
     avoid: ["Не начинайте сложные упражнения самостоятельно.", "Не поднимайте тяжести при боли, онемении, слабости или нестабильности.", "Не продолжайте действия, которые явно ухудшают симптомы."],
     red: ["Прогрессирующая слабость или онемение.", "Падение, травма или сильная боль.", "Нарушение контроля мочи/стула, температура или быстрое ухудшение."],
     prep: ["Когда началось и как развивается.", "Какие движения провоцируют.", "Лекарства, обследования и сопутствующие болезни."]
@@ -679,7 +679,7 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
   },
   ua: {
    low: {
-    meaning: ["Низький бал: зараз немає вираженого впливу.", "Мета — профілактика і відстеження симптомів."],
+    meaning: ["Низький бал: зараз немає вираженого впливу.", "Мета, профілактика і відстеження симптомів."],
     plan: ["Відстежуйте симптоми 7 днів.", "Робіть м’які рухи без провокації болю.", "Записуйте повторювані симптоми для лікаря."],
     avoid: ["Не ігноруйте щоденні симптоми.", "Не збільшуйте навантаження різко."],
     red: ["Раптовий сильний біль.", "Оніміння, слабкість, запаморочення або втрата рівноваги.", "Швидке погіршення."],
@@ -687,14 +687,14 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
    },
    medium: {
     meaning: ["Помірний бал: проблему варто відстежувати і коригувати.", "План: зменшення симптомів, рухливість, поступове повернення."],
-    plan: ["7 днів уникайте рухів, що підсилюють симптоми понад 5/10.", "Легка контрольована активність 5–10 хвилин на день.", "Якщо немає прогресу 7–14 днів, запишіться на оцінку."],
+    plan: ["7 днів уникайте рухів, що підсилюють симптоми понад 5/10.", "Легка контрольована активність 5-10 хвилин на день.", "Якщо немає прогресу 7-14 днів, запишіться на оцінку."],
     avoid: ["Не робіть болючі вправи через силу.", "Не залишайтесь повністю нерухомим.", "Не відкладайте консультацію, якщо обмежені хода, сон або робота."],
     red: ["Біль у руку або ногу.", "Слабкість, оніміння або нестабільність.", "Запаморочення, падіння або порушення координації."],
     prep: ["Оцінка болю вранці/увечері.", "Що пробували для лікування.", "Наявні обстеження."]
    },
    high: {
     meaning: ["Високий бал: загальних порад недостатньо.", "Потрібна оцінка, щоб зрозуміти, що безпечно і чого уникати."],
-    plan: ["24–72 години уникайте інтенсивного навантаження і провокуючих рухів.", "Тільки повільні м’які рухи без погіршення.", "Запишіться на консультацію для персонального плану."],
+    plan: ["24-72 години уникайте інтенсивного навантаження і провокуючих рухів.", "Тільки повільні м’які рухи без погіршення.", "Запишіться на консультацію для персонального плану."],
     avoid: ["Не починайте складні вправи самостійно.", "Не піднімайте вагу при болю, онімінні, слабкості або нестабільності.", "Не продовжуйте дії, які явно погіршують симптоми."],
     red: ["Прогресуюча слабкість або оніміння.", "Падіння, травма або сильний біль.", "Порушення контролю сечі/калу, температура або швидке погіршення."],
     prep: ["Коли почалось і як розвивається.", "Які рухи провокують.", "Ліки, обстеження і супутні хвороби."]
@@ -713,9 +713,9 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
       "Utilitatea aici este jurnalul: medicul poate înțelege mai repede ce provoacă durerea."
      ],
      plan: [
-      "Timp de 7 zile notează durerea dimineața și seara pe o scară 0–10.",
+      "Timp de 7 zile notează durerea dimineața și seara pe o scară 0-10.",
       "Notează lângă scor: stat jos, mers, ridicat greutăți, aplecare, tuse/strănut.",
-      "Fă mers ușor 10–20 minute dacă nu crește durerea.",
+      "Fă mers ușor 10-20 minute dacă nu crește durerea.",
       "Folosește poziții confortabile, dar evită repausul total prelungit."
      ],
      avoid: [
@@ -729,7 +729,7 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
       "Durere după traumă, febră sau pierdere control urinar/fecal."
      ],
      prep: [
-      "Jurnalul 0–10 pe 7 zile.",
+      "Jurnalul 0-10 pe 7 zile.",
       "Ce poziție ameliorează durerea.",
       "Ce medicamente ai luat și dacă au ajutat.",
       "Investigații: RMN/CT/radiografie, dacă există."
@@ -745,10 +745,10 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
       "Cel mai util este să corectezi mediul de lucru și pauzele înainte să apară dureri constante."
      ],
      plan: [
-      "La fiecare 30–45 minute ridică-te 1–2 minute.",
+      "La fiecare 30-45 minute ridică-te 1-2 minute.",
       "Ține ecranul la nivelul ochilor și sprijin lombar ușor.",
       "Fă zilnic 5 repetări lente: retragere bărbie, deschidere piept, extensie toracică.",
-      "Schimbă poziția des; postura perfectă ținută rigid nu e scopul."
+      "Schimbă poziția des, postura perfectă ținută rigid nu e scopul."
      ],
      avoid: [
       "Nu sta cu laptopul jos ore întregi.",
@@ -776,15 +776,15 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
       "Scopul nu e performanța, ci consecvența și controlul."
      ],
      plan: [
-      "Ziua 1–2: 5 minute mobilitate blândă pentru zona rigidă.",
-      "Ziua 3–4: adaugă 5 minute mers sau exerciții de respirație.",
-      "Ziua 5–7: adaugă exerciții ușoare de forță: ridicări lente, contracții izometrice, echilibru lângă perete.",
+      "Ziua 1-2: 5 minute mobilitate blândă pentru zona rigidă.",
+      "Ziua 3-4: adaugă 5 minute mers sau exerciții de respirație.",
+      "Ziua 5-7: adaugă exerciții ușoare de forță: ridicări lente, contracții izometrice, echilibru lângă perete.",
       "Regula: după exercițiu durerea trebuie să revină la nivelul inițial în maximum 24h."
      ],
      avoid: [
       "Nu copia exerciții intense de pe internet fără adaptare.",
       "Nu lucra prin durere ascuțită.",
-      "Nu schimba toate obiceiurile deodată; crește gradual."
+      "Nu schimba toate obiceiurile deodată, crește gradual."
      ],
      red: [
       "Durere care crește de la zi la zi.",
@@ -808,7 +808,7 @@ function guidanceForTool(slug: ToolSlug, lang: Lang, percent: number): GuidanceB
      ],
      plan: [
       "Cu 60 minute înainte de somn redu luminile și ecranele.",
-      "Fă 3–5 minute respirație lentă: inspir 4 secunde, expir 6 secunde.",
+      "Fă 3-5 minute respirație lentă: inspir 4 secunde, expir 6 secunde.",
       "Notează ora de culcare, trezirile și nivelul de energie dimineața.",
       "Dacă apare tensiune în umeri/gât, combină respirația cu relaxare musculară."
      ],
@@ -961,12 +961,12 @@ export default function RevimedSmartTool({ slug }: { slug: ToolSlug }) {
       </div>
       <p style={{ margin: 0 }}>
        {lang === "en"
-        ? `${cfg.title[lang]}: ${cfg.lead[lang]} Generates a structured summary report for your in-person consultation with Dr. Igor Revenco at Revimed PLUS+ Medical Center (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2). Primary neurology or neurosurgery consultation: 500 MDL (follow-up: 400 MDL); physiotherapy procedures: 100 MDL / 30 min. Phone: 022 60 50 60.`
+        ? `${cfg.title[lang]}: ${cfg.lead[lang]} Generates a structured summary report for your in-person consultation with Dr. Igor Revenco at Revimed PLUS+ Medical Center (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2). Primary neurology or neurosurgery consultation: 500 MDL (follow-up: 400 MDL). Physiotherapy procedures: 100 MDL / 30 min. Phone: 022 60 50 60.`
         : lang === "ru"
-          ? `${cfg.title[lang]}: ${cfg.lead[lang]} Формирует готовый отчёт с ответами для очной консультации у д-ра Игоря Ревенко в медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2). Первичный приём невролога или нейрохирурга: 500 MDL (повторный: 400 MDL); физиопроцедуры: 100 MDL / 30 мин. Запись: 022 60 50 60.`
+          ? `${cfg.title[lang]}: ${cfg.lead[lang]} Формирует готовый отчёт с ответами для очной консультации у д-ра Игоря Ревенко в медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2). Первичный приём невролога или нейрохирурга: 500 MDL (повторный: 400 MDL). Физиопроцедуры: 100 MDL / 30 мин. Запись: 022 60 50 60.`
           : lang === "ua"
-            ? `${cfg.title[lang]}: ${cfg.lead[lang]} Формує структурований звіт для очної консультації у д-ра Ігоря Ревенка в медичному центрі Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2). Первинний прийом невролога або нейрохірурга: 500 MDL (повторний: 400 MDL); фізіопроцедури: 100 MDL / 30 хв. Запис: 022 60 50 60.`
-            : `${cfg.title[lang]}: ${cfg.lead[lang]} Generează un raport structurat imprimabil pentru consultația la Dr. Igor Revenco în cadrul Centrului Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2). Consultație primară neurolog sau neurochirurg: 500 MDL (repetată: 400 MDL); proceduri fizioterapie: 100 MDL / 30 min. Programări: 022 60 50 60.`}
+            ? `${cfg.title[lang]}: ${cfg.lead[lang]} Формує структурований звіт для очної консультації у д-ра Ігоря Ревенка в медичному центрі Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2). Первинний прийом невролога або нейрохірурга: 500 MDL (повторний: 400 MDL). Фізіопроцедури: 100 MDL / 30 хв. Запис: 022 60 50 60.`
+            : `${cfg.title[lang]}: ${cfg.lead[lang]} Generează un raport structurat imprimabil pentru consultația la Dr. Igor Revenco în cadrul Centrului Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2). Consultație primară neurolog sau neurochirurg: 500 MDL (repetată: 400 MDL). Proceduri fizioterapie: 100 MDL / 30 min. Programări: 022 60 50 60.`}
       </p>
      </aside>
      <div className="smartProgress">

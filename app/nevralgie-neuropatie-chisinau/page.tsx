@@ -8,7 +8,7 @@ export const metadata = makeMetadata({
  path: "/nevralgie-neuropatie-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/nevralgie-neuropatie-chisinau/", ru: "/ru/nevralgiya-neyropatiya-kishinev/", "x-default": "/nevralgie-neuropatie-chisinau/" },
- title: "Tratament Nevralgie & Neuropatie Chișinău — Neurolog Revimed PLUS+",
+ title: "Tratament Nevralgie & Neuropatie Chișinău: Neurolog Revimed PLUS+",
  description: "Diagnostic și tratament pentru nevralgie trigeminală, nevralgie intercostală, amorțeli și polineuropatie periferică în Chișinău la Revimed PLUS+ (Dr. Igor Revenco). 022 60 50 60."
 });
 
@@ -24,9 +24,9 @@ export default function NevralgieNeuropatieChisinauPage() {
    introParagraph="Durerea de tip „curent electric” pe față (nevralgia de trigemen), durerea în piept sau coaste (nevralgia intercostală) ori amorțeala și arsura în mâini și picioare (neuropatia periferică) necesită diagnostic neurologic exact pentru a calma nervul iritat."
    symptomsHeading="Simptome care indică nevralgie sau neuropatie"
    symptoms={[
-    "Dureri ascuțite, fulgerătoare pe o jumătate a feței (nevralgie de trigemen);",
-    "Dureri în bandă pe coaste accentuate la respirație sau mișcare (nevralgie intercostală);",
-    "Furnicături, amorțeli, senzație de arsură sau „ace” în tălpi și palme (neuropatie diabetică/periferică);",
+    "Dureri ascuțite, fulgerătoare pe o jumătate a feței (nevralgie de trigemen)",
+    "Dureri în bandă pe coaste accentuate la respirație sau mișcare (nevralgie intercostală)",
+    "Furnicături, amorțeli, senzație de arsură sau „ace” în tălpi și palme (neuropatie diabetică/periferică)",
     "Slăbiciune musculară locală sau durere care iradiază pe traseul unui nerv."
 ]}
    approachHeading="Tratament combinat: medicație neurotropă + fizioterapie"
@@ -40,13 +40,13 @@ export default function NevralgieNeuropatieChisinauPage() {
         "slug": "aparat-electroforeza-medicamentoasa",
         "title": "Electroforeză",
         "image": "/images/equipment/aparat-electroforeza-medicamentoasa.webp",
-        "desc": "Calmare locală a inflamației nervoase — 150 MDL."
+        "desc": "Calmare locală a inflamației nervoase, 150 MDL."
     },
     {
         "slug": "amplipuls-5",
         "title": "Amplipuls (SMT)",
         "image": "/images/equipment/amplipuls-5.webp",
-        "desc": "Blocarea semnalului dureros neuropat — 150 MDL."
+        "desc": "Blocarea semnalului dureros neuropat, 150 MDL."
     },
     {
         "slug": "mdm-101",
@@ -58,7 +58,7 @@ export default function NevralgieNeuropatieChisinauPage() {
    faqs={[
     {
         "q": "Cum se deosebește nevralgia intercostală de durerea de inimă?",
-        "a": "Nevralgia intercostală se accentuează tipic la mișcare, aplecare sau apăsare pe coaste, dar orice durere toracică nouă trebuie evaluată medical (avem și ECG computerizat pe loc — 200 MDL)."
+        "a": "Nevralgia intercostală se accentuează tipic la mișcare, aplecare sau apăsare pe coaste, dar orice durere toracică nouă trebuie evaluată medical (avem și ECG computerizat pe loc, 200 MDL)."
     }
 ]}
    relatedLinks={[

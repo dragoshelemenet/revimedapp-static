@@ -24,9 +24,9 @@ export default function NeurologFizioterapieRiscaniPostaVecheChisinauPage() {
    introParagraph="Dacă locuiești în nord-estul Chișinăului sau în suburbiile estice și cauți un neurolog bun sau o bază completă de fizioterapie aproape de casă, nu e necesar să pierzi timp în traficul spre Centru. Pe bulevardul Mircea cel Bătrân 13/2 ajungi direct și ușor."
    symptomsHeading="Cum ajungi rapid din Rîșcani, Poșta Veche și suburbiile de est"
    symptoms={[
-    "Din Rîșcani: 8-12 minute pe str. Alecu Russo direct până la bulevardul Mircea cel Bătrân 13/2 (troleibuze 13, 24, 26; autobuz 5, 23; microbuz 113, 191);",
-    "Din Poșta Veche & Stăuceni: legătură rapidă pe str. Calea Orheiului / Alecu Russo spre Ciocana, evitând ambuteiajele centrului istoric;",
-    "Din Bubuieci, Budești, Tohatin, Colonița, Cruzești și Vadul lui Vodă: acces direct la intrarea estică în Ciocana, imediat spre bulevardul Mircea cel Bătrân;",
+    "Din Rîșcani: 8-12 minute pe str. Alecu Russo direct până la bulevardul Mircea cel Bătrân 13/2 (troleibuze 13, 24, 26, autobuz 5, 23, microbuz 113, 191)",
+    "Din Poșta Veche & Stăuceni: legătură rapidă pe str. Calea Orheiului / Alecu Russo spre Ciocana, evitând ambuteiajele centrului istoric",
+    "Din Bubuieci, Budești, Tohatin, Colonița, Cruzești și Vadul lui Vodă: acces direct la intrarea estică în Ciocana, imediat spre bulevardul Mircea cel Bătrân",
     "Toate consultațiile (500 MDL primară / 400 MDL repetată), ecografiile (250 MDL), ECG (200 MDL), EEG (1600 MDL) și cele 43 proceduri de fizioterapie (100 MDL / 30 min) se fac fără trimitere."
 ]}
    approachHeading="Consultație, investigații și tratament într-un singur drum din suburbii"
@@ -45,7 +45,7 @@ export default function NeurologFizioterapieRiscaniPostaVecheChisinauPage() {
     "rows": [
         [
             "Rîșcani (str. Alecu Russo / Moscovei)",
-            "Troleibuz 13, 24, 26; Microbuz 113, 191",
+            "Troleibuz 13, 24, 26, Microbuz 113, 191",
             "8-12 min",
             "Fără schimb de transport"
         ],
@@ -63,7 +63,7 @@ export default function NeurologFizioterapieRiscaniPostaVecheChisinauPage() {
         ],
         [
             "Ciocana (orice micro-zonă)",
-            "Troleibuz 12, 13, 23, 24, 26; Autobuz 5, 23",
+            "Troleibuz 12, 13, 23, 24, 26, Autobuz 5, 23",
             "5-10 min",
             "Direct pe artera principală"
         ]
@@ -93,8 +93,8 @@ export default function NeurologFizioterapieRiscaniPostaVecheChisinauPage() {
    preparationChecklist={{
     "heading": "Recomandări pentru pacienții din sectoare vecine și suburbii",
     "steps": [
-        "Menționează recepției la 022 60 50 60 dacă vii din suburbii și dorești să combini consultul cu ecografia, ECG sau EEG într-o singură deplasare;",
-        "Adu toate discurile RMN/CT sau analizele recente;",
+        "Menționează recepției la 022 60 50 60 dacă vii din suburbii și dorești să combini consultul cu ecografia, ECG sau EEG într-o singură deplasare",
+        "Adu toate discurile RMN/CT sau analizele recente",
         "Planifică sosirea cu 10 minute înainte de ora programată."
     ]
 }}

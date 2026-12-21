@@ -12,9 +12,9 @@ export const metadata = makeMetadata({
     ru: "/ru/panicheskie-ataki-trevoga-nevrolog-kishinev/",
     "x-default": "/atacuri-de-panica-anxietate-neurolog-chisinau/"
   },
-  title: "Atacuri de Panică & Anxietate Chișinău — Neurolog & Metode Fără Dependență",
+  title: "Atacuri de Panică & Anxietate Chișinău: Neurolog & Metode Fără Dependență",
   description:
-    "Evaluare neurologică pentru atacuri de panică, palpitații, lipsă de aer și anxietate în Chișinău, Ciocana — Dr. Igor Revenco. Consultație 500 MDL, Electrosomn / Transair / Biofeedback 100 MDL / 30 min."
+    "Evaluare neurologică pentru atacuri de panică, palpitații, lipsă de aer și anxietate în Chișinău, Ciocana, Dr. Igor Revenco. Consultație 500 MDL, Electrosomn / Transair / Biofeedback 100 MDL / 30 min."
 });
 
 export default function Page() {
@@ -25,14 +25,14 @@ export default function Page() {
       crumbLabel="Atacuri de Panică & Anxietate Chișinău"
       h1="Atacuri de panică, anxietate și hiperexcitabilitate neurovegetativă în Chișinău"
       lead="Excluderea cauzelor organice, înțelegerea mecanismului neurovegetativ și metode blânde de echilibrare fără dependență la Revimed PLUS+ (sectorul Ciocana)."
-      directAnswer="La Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), consultația neurologică pentru atacuri de panică și anxietate (Dr. Igor Revenco, 35+ ani experiență) costă 500 MDL (repetată 400 MDL), evaluarea neinvazivă AMP 117 indici — 1000 MDL, iar procedurile blânde de reglare nervoasă (Electrosomn, Transair TES, Biofeedback) — 100 MDL / 30 min. Programări: 022 60 50 60."
+      directAnswer="La Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), consultația neurologică pentru atacuri de panică și anxietate (Dr. Igor Revenco, 35+ ani experiență) costă 500 MDL (repetată 400 MDL), evaluarea neinvazivă AMP 117 indici, 1000 MDL, iar procedurile blânde de reglare nervoasă (Electrosomn, Transair TES, Biofeedback), 100 MDL / 30 min. Programări: 022 60 50 60."
       introParagraph="Un atac de panică lovește brusc cu bătăi rapide ale inimii, nod în gât, senzație de lipsă de aer, amețeală, transpirații reci și teama intensă că „se întâmplă ceva grav”. După ce cardiologul sau urgența confirmă că inima este sănătoasă, mulți pacienți rămân blocați în frica de următorul episod. Evaluarea neurologică și reglarea sistemului nervos autonom ajută la întreruperea acestui cerc vicios."
       symptomsHeading="Simptome neurovegetative frecvente în atacurile de panică"
       symptoms={[
-        "Palpitații bruște, senzație de strângere în piept sau „nod în gât” (fără leziune cardiacă);",
-        "Lipsă de aer, hiperventilație, furnicături în degete sau în jurul buzelor;",
-        "Amețeală, senzație de „irealitate”, tremur interior sau valuri de căldură/frig;",
-        "Treziri nocturne cu anxietate și teama constantă de a ieși singur sau de a conduce;",
+        "Palpitații bruște, senzație de strângere în piept sau „nod în gât” (fără leziune cardiacă)",
+        "Lipsă de aer, hiperventilație, furnicături în degete sau în jurul buzelor",
+        "Amețeală, senzație de „irealitate”, tremur interior sau valuri de căldură/frig",
+        "Treziri nocturne cu anxietate și teama constantă de a ieși singur sau de a conduce",
         "Oboseală cronică și tensiune musculară cervicală după episoade repetate."
       ]}
       approachHeading="Cum abordăm atacurile de panică la Revimed PLUS+"
@@ -65,7 +65,7 @@ export default function Page() {
         heading: "Atac de panică vs. Urgență cardiacă / metabolică",
         columns: ["Criteriu", "Tipic pentru atac de panică", "Necesită urgență 112 / cardiolog"],
         rows: [
-          ["Durată și vârf", "Atinge vârful în 5–10 min, apoi scade treptat în 20–30 min", "Durere toracică constrictivă continuă, agravată la efort"],
+          ["Durată și vârf", "Atinge vârful în 5-10 min, apoi scade treptat în 20-30 min", "Durere toracică constrictivă continuă, agravată la efort"],
           ["Context", "Apare și în repaus, stres, spații aglomerate sau noaptea", "Iradiere spre brațul stâng/mandibulă, transpirații profuze, leșin"],
           ["Analize utile", "EKG normal, TSH, feritină, glicemie în limite", "EKG modificat, troponină, tensiune severă necontrolată"]
         ]
@@ -81,8 +81,8 @@ export default function Page() {
       redFlagsNotice={{
         heading: "Apelează 112 la primul episod sever de durere în piept sau dacă apar:",
         items: [
-          "Durere toracică strângătoare care iradiază în braț, spate sau maxilar;",
-          "Pierdere de cunoștință (leșin real), buze cianotice sau dificultate severă de respirație;",
+          "Durere toracică strângătoare care iradiază în braț, spate sau maxilar",
+          "Pierdere de cunoștință (leșin real), buze cianotice sau dificultate severă de respirație",
           "Gânduri de autovătămare sau stare de confuzie acută."
         ]
       }}
@@ -94,11 +94,11 @@ export default function Page() {
       faqs={[
         {
           q: "Pot muri în timpul unui atac de panică?",
-          a: "Nu — deși senzațiile fizice (tahicardie, lipsă de aer, amețeală) sunt extrem de intense, atacul de panică este o descărcare temporară de adrenalină și trece de la sine în 15–30 de minute. Totuși, la primul episod sever este corect să excluzi medical cauzele cardiace și tiroidiene."
+          a: "Nu, deși senzațiile fizice (tahicardie, lipsă de aer, amețeală) sunt extrem de intense, atacul de panică este o descărcare temporară de adrenalină și trece de la sine în 15-30 de minute. Totuși, la primul episod sever este corect să excluzi medical cauzele cardiace și tiroidiene."
         },
         {
           q: "Se pot trata atacurile de panică fără sedative care dau dependență?",
-          a: "Da. O abordare corectă combină evaluarea medicală, igiena somnului, reducerea stimulentelor, tehnici de respirație/autoreglare și proceduri blânde (Electrosomn, Transair, Biofeedback — 100 MDL / 30 min), evitând automedicația cu tranchilizante."
+          a: "Da. O abordare corectă combină evaluarea medicală, igiena somnului, reducerea stimulentelor, tehnici de respirație/autoreglare și proceduri blânde (Electrosomn, Transair, Biofeedback, 100 MDL / 30 min), evitând automedicația cu tranchilizante."
         },
         {
           q: "Cât costă consultația la Revimed PLUS+?",

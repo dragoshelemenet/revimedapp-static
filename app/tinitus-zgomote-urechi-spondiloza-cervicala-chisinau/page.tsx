@@ -8,7 +8,7 @@ export const metadata = makeMetadata({
  path: "/tinitus-zgomote-urechi-spondiloza-cervicala-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/tinitus-zgomote-urechi-spondiloza-cervicala-chisinau/", ru: "/ru/shum-v-ushah-tinnitus-spondilez-kishinev/", "x-default": "/tinitus-zgomote-urechi-spondiloza-cervicala-chisinau/" },
- title: "Zgomote în Urechi (Tinitus) & Spondiloză Cervicală Chișinău — REG 500 MDL",
+ title: "Zgomote în Urechi (Tinitus) & Spondiloză Cervicală Chișinău: REG 500 MDL",
  description: "Diagnostic diferențial pentru tinitus (zgomote/țiuit în urechi) și amețeli din spondiloza cervicală în Chișinău (Ciocana): Neurolog 500 MDL, REG 500 MDL, fizioterapie 100 MDL. 022 60 50 60."
 });
 
@@ -18,21 +18,21 @@ export default function TinitusZgomoteUrechiSpondilozaCervicalaChisinauPage() {
    lang="ro"
    path="/tinitus-zgomote-urechi-spondiloza-cervicala-chisinau"
    crumbLabel="Tinitus & Spondiloză Cervicală"
-   h1="Tinitus (Zgomote în Urechi) și Spondiloză Cervicală cu Amețeli — Diagnostic Diferențial în Chișinău"
+   h1="Tinitus (Zgomote în Urechi) și Spondiloză Cervicală cu Amețeli, Diagnostic Diferențial în Chișinău"
    lead="Cum diferențiem tinitusul vascular, cervicogen și neuro-vegetativ prin reoencefalografie REG (500 MDL) și evaluare neurologică cu Dr. Igor Revenco la Revimed PLUS+ (Ciocana)."
    directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), evaluarea neurologică pentru zgomote în urechi (tinitus) și amețeli cervicale costă 500 MDL (repetată 400 MDL), reoencefalografia vasculară cerebrală REG (RHEOTEST) costă 500 MDL, termalgometria vegetativă RUNO 500 MDL, iar procedurile fizioterapeutice cervicale și de neuro-reglare costă 100 MDL / 30 min (tarife orientative). Programări: 022 60 50 60."
    introParagraph="Țiuitul, vâjâitul sau sunetul pulsatil în una ori ambele urechi (tinitus), adesea asociat cu amețeli la întoarcerea capului și tensiune în ceafă, nu are întotdeauna o cauză strict ORL: contractura musculară cervicală din spondiloză, disfuncția microcirculației vertebro-bazilare și hiperreactivitatea sistemului nervos autonom sunt cauze neurologice frecvente."
    symptomsHeading="Indicii care sugerează o componentă vasculară sau cervicală a tinitusului"
    symptoms={[
-    "Zgomotul în urechi se modifică la mișcările gâtului, strângerea maxilarului sau după ore lungi la monitor;",
-    "Vâjâit pulsatil în ritmul bătăilor inimii, accentuat la efort sau variații ale tensiunii arteriale;",
-    "Amețeli, instabilitate, vedere ușor încețoșată și durere surdă în ceafă (spondiloză / osteocondroză cervicală);",
+    "Zgomotul în urechi se modifică la mișcările gâtului, strângerea maxilarului sau după ore lungi la monitor",
+    "Vâjâit pulsatil în ritmul bătăilor inimii, accentuat la efort sau variații ale tensiunii arteriale",
+    "Amețeli, instabilitate, vedere ușor încețoșată și durere surdă în ceafă (spondiloză / osteocondroză cervicală)",
     "Zgomot mai intens seara în liniște, care întreține insomnia și iritabilitatea nervoasă."
 ]}
    approachHeading="Evaluare vasculară cerebrală REG și decontracturare cervicală blândă"
    approachParagraphs={[
-    "După excluderea unui dop de cerumen sau a unei patologii auditive (ORL/audiogramă), Dr. Igor Revenco evaluează circulația cerebrală prin reoencefalografie (REG RHEOTEST — 500 MDL) și tonusul vegetativ prin RUNO (500 MDL).",
-    "În tinitusul cervicogen și vascular, combinarea tratamentului vasodilatator/trofic cu fizioterapia zonei cervicale (electroforeză, magnetoterapie, laser, Electrosomn, Transair TES — 100 MDL / 30 min) și masaj cervical reduce tensiunea neuro-vasculară."
+    "După excluderea unui dop de cerumen sau a unei patologii auditive (ORL/audiogramă), Dr. Igor Revenco evaluează circulația cerebrală prin reoencefalografie (REG RHEOTEST, 500 MDL) și tonusul vegetativ prin RUNO (500 MDL).",
+    "În tinitusul cervicogen și vascular, combinarea tratamentului vasodilatator/trofic cu fizioterapia zonei cervicale (electroforeză, magnetoterapie, laser, Electrosomn, Transair TES, 100 MDL / 30 min) și masaj cervical reduce tensiunea neuro-vasculară."
 ]}
    equipmentHeading="Diagnostic vascular și fizioterapie cervicală"
    equipmentCards={[
@@ -40,19 +40,19 @@ export default function TinitusZgomoteUrechiSpondilozaCervicalaChisinauPage() {
         "slug": "rheotest",
         "title": "RHEOTEST (REG Cerebral)",
         "image": "/images/equipment/rheotest.webp",
-        "desc": "Evaluarea elasticității vasculare și a drenajului venos cerebral — 500 MDL."
+        "desc": "Evaluarea elasticității vasculare și a drenajului venos cerebral, 500 MDL."
     },
     {
         "slug": "aparat-electroforeza-medicamentoasa",
         "title": "Electroforeză Zona Gulerului",
         "image": "/images/equipment/aparat-electroforeza-medicamentoasa.webp",
-        "desc": "Îmbunătățirea microcirculației cervicale în spondiloză — 100 MDL / 30 min."
+        "desc": "Îmbunătățirea microcirculației cervicale în spondiloză, 100 MDL / 30 min."
     },
     {
         "slug": "transair-01p-transair-05",
         "title": "Transair TES & Electrosomn",
         "image": "/images/equipment/transair.webp",
-        "desc": "Reducerea hiperexcitabilității centrale și a insomniei asociate — 100 MDL / 30 min."
+        "desc": "Reducerea hiperexcitabilității centrale și a insomniei asociate, 100 MDL / 30 min."
     }
 ]}
    customDecisionTable={{
@@ -93,7 +93,7 @@ export default function TinitusZgomoteUrechiSpondilozaCervicalaChisinauPage() {
    preparationChecklist={{
     "heading": "Ce pregătești înainte de vizita pentru tinitus și amețeli",
     "steps": [
-        "Măsoară tensiunea arterială dimineața și seara timp de 3–5 zile și adu valorile notate.",
+        "Măsoară tensiunea arterială dimineața și seara timp de 3-5 zile și adu valorile notate.",
         "Dacă ai deja o audiogramă, consult ORL, RMN cervical sau Doppler carotidian, ia rezultatele cu tine.",
         "Evită cafeaua și energizantele cu 3 ore înainte de reoencefalografia REG pentru un traseu vascular fidel."
     ]
@@ -101,8 +101,8 @@ export default function TinitusZgomoteUrechiSpondilozaCervicalaChisinauPage() {
    redFlagsNotice={{
     "heading": "Semne care impun evaluare medicală de urgență (112):",
     "items": [
-        "Scădere bruscă a auzului la o ureche în câteva ore (surditate brusc instalată — urgență ORL);",
-        "Amețeală brutală însoțită de vedere dublă, tulburare de vorbire, asimetrie facială sau amorțeală pe o jumătate a corpului (suspiciune AVC — apelați 112)."
+        "Scădere bruscă a auzului la o ureche în câteva ore (surditate brusc instalată, urgență ORL)",
+        "Amețeală brutală însoțită de vedere dublă, tulburare de vorbire, asimetrie facială sau amorțeală pe o jumătate a corpului (suspiciune AVC, apelați 112)."
     ]
 }}
    interactiveTool={{

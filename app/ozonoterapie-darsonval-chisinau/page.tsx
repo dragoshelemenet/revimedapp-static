@@ -8,8 +8,8 @@ export const metadata = makeMetadata({
  path: "/ozonoterapie-darsonval-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/ozonoterapie-darsonval-chisinau/", ru: "/ru/ozonoterapiya-darsonval-kishinev/", "x-default": "/ozonoterapie-darsonval-chisinau/" },
- title: "Ozonoterapie și Darsonvalizare în Chișinău — 100 MDL / 30 min",
- description: "Ozonoterapie, Darsonvalizare, Vitafon și proceduri fizioterapeutice complementare în Chișinău (Ciocana) la Revimed PLUS+ — 100 MDL / 30 min. Programări: 022 60 50 60."
+ title: "Ozonoterapie și Darsonvalizare în Chișinău: 100 MDL / 30 min",
+ description: "Ozonoterapie, Darsonvalizare, Vitafon și proceduri fizioterapeutice complementare în Chișinău (Ciocana) la Revimed PLUS+, 100 MDL / 30 min. Programări: 022 60 50 60."
 });
 
 export default function OzonoterapieDarsonvalChisinauPage() {
@@ -18,15 +18,15 @@ export default function OzonoterapieDarsonvalChisinauPage() {
    lang="ro"
    path="/ozonoterapie-darsonval-chisinau"
    crumbLabel="Ozonoterapie & Darsonval"
-   h1="Ozonoterapie, Darsonvalizare și Terapii Fizice Complementare în Chișinău — 100 MDL / 30 min"
+   h1="Ozonoterapie, Darsonvalizare și Terapii Fizice Complementare în Chișinău, 100 MDL / 30 min"
    lead="Proceduri fizioterapeutice și complementare pentru susținerea microcirculației periferice, tonusului tisular și relaxării neuro-vegetative la Centrul Medical Revimed PLUS+ (Ciocana)."
    directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), ozonoterapia, darsonvalizarea, vibrofonoterapia Vitafon și celelalte proceduri din categoria echipamente și metode curative au tariful orientativ de 100 MDL / 30 min, iar consultația primară cu medicul specialist costă 500 MDL (repetată 400 MDL). Programări: 022 60 50 60."
    introParagraph="În cadrul programelor individualizate de recuperare, medicul poate asocia fizioterapia clasică cu darsonvalizarea (curenți de înaltă frecvență și tensiune cu efect trofic și microcirculator local), ozonoterapia, vibrofonoterapia Vitafon sau aeroionoterapia."
    symptomsHeading="În ce situații pot fi incluse în planul complementar"
    symptoms={[
-    "Tulburări ale microcirculației periferice, senzație de mâini/picioare reci și tensiune musculară locală;",
-    "Nevralgii periferice, cefalee de tensiune și oboseală cronică;",
-    "Susținerea troficității tegumentare și a relaxării generale în programele de recuperare;",
+    "Tulburări ale microcirculației periferice, senzație de mâini/picioare reci și tensiune musculară locală",
+    "Nevralgii periferice, cefalee de tensiune și oboseală cronică",
+    "Susținerea troficității tegumentare și a relaxării generale în programele de recuperare",
     "Completarea cursurilor de masaj terapeutic, acupunctură și electroterapie."
 ]}
    approachHeading="Siguranță medicală și indicație individuală"
@@ -40,19 +40,19 @@ export default function OzonoterapieDarsonvalChisinauPage() {
         "slug": "detox-spa-bio",
         "title": "Suport Fizioterapeutic & Wellness",
         "image": "/images/equipment/detox-spa-bio.webp",
-        "desc": "Proceduri complementare de relaxare și suport — 100 MDL / 30 min."
+        "desc": "Proceduri complementare de relaxare și suport, 100 MDL / 30 min."
     },
     {
         "slug": "lampa-solux",
         "title": "Fototerapie & Darsonvalizare",
         "image": "/images/equipment/lampa-solux.webp",
-        "desc": "Stimulare microcirculatorie și fototerapie locală — 100 MDL / 30 min."
+        "desc": "Stimulare microcirculatorie și fototerapie locală, 100 MDL / 30 min."
     },
     {
         "slug": "kandadzia-kang-da-jia-lqx-2000a",
         "title": "Vibromasaj & Vitafon",
         "image": "/images/equipment/kandadzia-kang-da-jia-lqx-2000a.webp",
-        "desc": "Vibrofonoterapie și masaj mecanic de relaxare — 100 MDL / 30 min."
+        "desc": "Vibrofonoterapie și masaj mecanic de relaxare, 100 MDL / 30 min."
     }
 ]}
    faqs={[

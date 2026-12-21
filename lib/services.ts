@@ -74,19 +74,19 @@ export const servicesRo: ServiceItem[] = [
       {
         title: "Când este utilă consultația",
         body: [
-          "dureri de cap, amețeli, vertij sau tulburări de echilibru;",
-          "amorțeli, furnicături, slăbiciune musculară sau dureri pe traiect nervos;",
-          "tulburări de somn, memorie, concentrare sau oboseală neurologică;",
-          "dureri cervicale, lombare sau simptome asociate coloanei vertebrale;",
+          "dureri de cap, amețeli, vertij sau tulburări de echilibru",
+          "amorțeli, furnicături, slăbiciune musculară sau dureri pe traiect nervos",
+          "tulburări de somn, memorie, concentrare sau oboseală neurologică",
+          "dureri cervicale, lombare sau simptome asociate coloanei vertebrale",
           "monitorizarea afecțiunilor neurologice deja cunoscute.",
         ],
       },
       {
         title: "Ce include evaluarea",
         body: [
-          "discuție despre simptome, istoric, tratamente și factori declanșatori;",
-          "examen clinic neurologic orientativ;",
-          "recomandări pentru investigații funcționale sau paraclinice, dacă sunt necesare;",
+          "discuție despre simptome, istoric, tratamente și factori declanșatori",
+          "examen clinic neurologic orientativ",
+          "recomandări pentru investigații funcționale sau paraclinice, dacă sunt necesare",
           "plan individual de conduită, recuperare sau monitorizare.",
         ],
       },
@@ -107,18 +107,18 @@ export const servicesRo: ServiceItem[] = [
       {
         title: "Când se recomandă",
         body: [
-          "dureri cervicale sau lombare persistente;",
-          "durere care coboară pe braț sau picior;",
-          "amorțeli, slăbiciune, dificultăți de mers;",
-          "hernie de disc, stenoză, compresii nervoase sau modificări imagistice;",
+          "dureri cervicale sau lombare persistente",
+          "durere care coboară pe braț sau picior",
+          "amorțeli, slăbiciune, dificultăți de mers",
+          "hernie de disc, stenoză, compresii nervoase sau modificări imagistice",
           "nevoie de opinie înainte sau după intervenții.",
         ],
       },
       {
         title: "Scopul consultației",
         body: [
-          "stabilirea severității simptomelor;",
-          "corelarea simptomelor cu investigațiile existente;",
+          "stabilirea severității simptomelor",
+          "corelarea simptomelor cu investigațiile existente",
           "decizia dacă pacientul are nevoie de tratament conservator, recuperare, monitorizare sau trimitere pentru investigații suplimentare.",
         ],
       },
@@ -139,19 +139,19 @@ export const servicesRo: ServiceItem[] = [
       {
         title: "Pentru ce poate ajuta",
         body: [
-          "dureri de spate, cervicale, lombare sau articulare;",
-          "recuperare după suprasolicitare, imobilizare sau episoade dureroase;",
-          "îmbunătățirea mobilității, coordonării și echilibrului;",
-          "refacerea tonusului muscular și prevenirea recidivelor;",
+          "dureri de spate, cervicale, lombare sau articulare",
+          "recuperare după suprasolicitare, imobilizare sau episoade dureroase",
+          "îmbunătățirea mobilității, coordonării și echilibrului",
+          "refacerea tonusului muscular și prevenirea recidivelor",
           "programe adaptate vârstei, toleranței și obiectivelor pacientului.",
         ],
       },
       {
         title: "Cum se organizează",
         body: [
-          "evaluare inițială a simptomelor și limitărilor;",
-          "alegerea procedurilor potrivite;",
-          "exerciții ghidate, recomandări pentru acasă și monitorizare progresivă;",
+          "evaluare inițială a simptomelor și limitărilor",
+          "alegerea procedurilor potrivite",
+          "exerciții ghidate, recomandări pentru acasă și monitorizare progresivă",
           "ajustarea planului în funcție de răspunsul pacientului.",
         ],
       },
@@ -173,9 +173,9 @@ export const servicesRo: ServiceItem[] = [
       {
         title: "Ce poate include",
         body: [
-          "evaluări neurologice funcționale;",
-          "teste computerizate și chestionare clinice;",
-          "analize orientative ale circulației sau parametrilor funcționali;",
+          "evaluări neurologice funcționale",
+          "teste computerizate și chestionare clinice",
+          "analize orientative ale circulației sau parametrilor funcționali",
           "recomandări pentru investigații suplimentare, când este necesar.",
         ],
       },
@@ -203,9 +203,9 @@ export const servicesRo: ServiceItem[] = [
       {
         title: "Pentru ce poate fi utilă",
         body: [
-          "dureri musculo-articulare cronice;",
-          "tensiune musculară și oboseală;",
-          "recuperare după episoade dureroase sau suprasolicitare;",
+          "dureri musculo-articulare cronice",
+          "tensiune musculară și oboseală",
+          "recuperare după episoade dureroase sau suprasolicitare",
           "relaxare, circulație periferică și confort general.",
         ],
       },
@@ -233,10 +233,10 @@ export const servicesRo: ServiceItem[] = [
       {
         title: "Proceduri posibile",
         body: [
-          "electrostimulare musculară;",
-          "electroneurostimulare;",
-          "electroforeză medicamentoasă;",
-          "curenți modulați sau combinați;",
+          "electrostimulare musculară",
+          "electroneurostimulare",
+          "electroforeză medicamentoasă",
+          "curenți modulați sau combinați",
           "proceduri adaptate în funcție de toleranță și indicație.",
         ],
       },

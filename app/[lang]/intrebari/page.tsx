@@ -84,7 +84,7 @@ const faqData: Record<Exclude<Lang, "ro">, {
     id: "adresa-transport",
     category: "programari",
     question: "Where is Revimed PLUS+ located and how do I get there by public transport?",
-    answer: "We are located in Chișinău, Ciocana sector, Mircea cel Bătrân St. 13/2, MD-2044. Public transport stops directly on Mircea cel Bătrân Blvd.: trolleybuses 12, 13, 23, 24, 26; buses 5, 23; minibuses 113, 191."
+    answer: "We are located in Chișinău, Ciocana sector, Mircea cel Bătrân St. 13/2, MD-2044. Public transport stops directly on Mircea cel Bătrân Blvd.: trolleybuses 12, 13, 23, 24, 26, buses 5 and 23, and minibuses 113 and 191."
    },
    {
     id: "specialitati-clinica",
@@ -154,7 +154,7 @@ const faqData: Record<Exclude<Lang, "ro">, {
     id: "adresa-transport",
     category: "programari",
     question: "Где находится Revimed PLUS+ и как добраться общественным транспортом?",
-    answer: "Клиника расположена в Кишинёве, сектор Чеканы, ул. Мирча чел Бэтрын 13/2, MD-2044. Прямой транспорт по бул. Мирча чел Бэтрын: троллейбусы 12, 13, 23, 24, 26; автобусы 5, 23; маршрутки 113, 191."
+    answer: "Клиника расположена в Кишинёве, сектор Чеканы, ул. Мирча чел Бэтрын 13/2, MD-2044. Прямой транспорт по бул. Мирча чел Бэтрын: троллейбусы 12, 13, 23, 24, 26, автобусы 5 и 23, маршрутки 113 и 191."
    },
    {
     id: "specialitati-clinica",
@@ -224,7 +224,7 @@ const faqData: Record<Exclude<Lang, "ro">, {
     id: "adresa-transport",
     category: "programari",
     question: "Де знаходиться Revimed PLUS+ і як дістатися громадським транспортом?",
-    answer: "Клініка розташована в Кишиневі, сектор Чокана, вул. Мірча чел Бетрин 13/2, MD-2044. Прямий транспорт по бул. Мірча чел Бетрин: тролейбуси 12, 13, 23, 24, 26; автобуси 5, 23; маршрутки 113, 191."
+    answer: "Клініка розташована в Кишиневі, сектор Чокана, вул. Мірча чел Бетрин 13/2, MD-2044. Прямий транспорт по бул. Мірча чел Бетрин: тролейбуси 12, 13, 23, 24, 26, автобуси 5 і 23, маршрутки 113 і 191."
    },
    {
     id: "specialitati-clinica",
@@ -292,10 +292,10 @@ export default async function LocalizedQuestionsPage({ params }: Props) {
      </div>
      <p style={{ margin: 0 }}>
       {lang === "ru"
-       ? "Официальные ответы для пациентов медицинского центра Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2, Пн - Пт 09:00 - 15:00): первичный приём невролога или нейрохирурга д-ра Игоря Ревенко (35+ лет стажа, доктор нейрохирургии USMF, член EANS) стоит 500 MDL (повторный: 400 MDL); функциональная диагностика включает ЭЭГ 19 каналов (1600 MDL), 3D-картирование мозга (600 MDL), РЭГ RHEOTEST (500 MDL), ЭХО-ЭГ (250 MDL), ЭСГ (500 MDL) и АМП 117 показателей (1000 MDL); аппаратная физиотерапия на 25 аппаратах: 100 MDL / 30 мин. Запись: 022 60 50 60."
+       ? "Официальные ответы для пациентов медицинского центра Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2, Пн - Пт 09:00 - 15:00). Первичный приём невролога или нейрохирурга д-ра Игоря Ревенко (35+ лет стажа, доктор нейрохирургии USMF, член EANS) стоит 500 MDL (повторный: 400 MDL). Функциональная диагностика включает ЭЭГ 19 каналов (1600 MDL), 3D-картирование мозга (600 MDL), РЭГ RHEOTEST (500 MDL), ЭХО-ЭГ (250 MDL), ЭСГ (500 MDL) и АМП 117 показателей (1000 MDL). Аппаратная физиотерапия на 25 аппаратах: 100 MDL / 30 мин. Запись: 022 60 50 60."
        : lang === "ua"
-         ? "Офіційні відповіді для пацієнтів медичного центру Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2, Пн - Пт 09:00 - 15:00): первинний прийом невролога або нейрохірурга д-ра Ігоря Ревенка (35+ років стажу, доктор нейрохірургії USMF, член EANS) коштує 500 MDL (повторний: 400 MDL); функціональна діагностика включає ЕЕГ 19 каналів (1600 MDL), 3D-картування мозку (600 MDL), РЕГ RHEOTEST (500 MDL), ЕХО-ЕГ (250 MDL), ЕСГ (500 MDL) та АМП 117 показників (1000 MDL); апаратна фізіотерапія на 25 апаратах: 100 MDL / 30 хв. Запис: 022 60 50 60."
-         : "Official patient FAQ for Revimed PLUS+ Medical Center (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Mon - Fri 09:00 - 15:00): primary neurology or neurosurgery consultation with Dr. Igor Revenco (35+ years experience, PhD in Neurosurgery, EANS member) costs 500 MDL (follow-up: 400 MDL); functional diagnostics include 19-channel EEG (1600 MDL), 3D Brain Mapping (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL), and AMP 117 analyzer (1000 MDL); physiotherapy across 25 medical devices costs 100 MDL / 30 min. Phone: 022 60 50 60."}
+         ? "Офіційні відповіді для пацієнтів медичного центру Revimed PLUS+ (Кишинів, Чокана, вул. Мірча чел Бетрин 13/2, Пн - Пт 09:00 - 15:00). Первинний прийом невролога або нейрохірурга д-ра Ігоря Ревенка (35+ років стажу, доктор нейрохірургії USMF, член EANS) коштує 500 MDL (повторний: 400 MDL). Функціональна діагностика включає ЕЕГ 19 каналів (1600 MDL), 3D-картування мозку (600 MDL), РЕГ RHEOTEST (500 MDL), ЕХО-ЕГ (250 MDL), ЕСГ (500 MDL) та АМП 117 показників (1000 MDL). Апаратна фізіотерапія на 25 апаратах: 100 MDL / 30 хв. Запис: 022 60 50 60."
+         : "Official patient FAQ for Revimed PLUS+ Medical Center (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2, Mon - Fri 09:00 - 15:00). Primary neurology or neurosurgery consultation with Dr. Igor Revenco (35+ years experience, PhD in Neurosurgery, EANS member) costs 500 MDL (follow-up: 400 MDL). Functional diagnostics include 19-channel EEG (1600 MDL), 3D Brain Mapping (600 MDL), REG RHEOTEST (500 MDL), EHO-EG (250 MDL), ESG (500 MDL), and AMP 117 analyzer (1000 MDL). Physiotherapy across 25 medical devices costs 100 MDL / 30 min. Phone: 022 60 50 60."}
      </p>
     </aside>
     <ReadingCard>

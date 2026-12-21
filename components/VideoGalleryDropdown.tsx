@@ -85,7 +85,7 @@ export default function VideoGalleryDropdown({
                       <iframe
                         src={`${video.embed}?autoplay=1&rel=0`}
                         title={video.title}
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allow="accelerometer, autoplay, clipboard-write, encrypted-media, gyroscope, picture-in-picture, web-share"
                         allowFullScreen
                       />
                     ) : (

@@ -105,15 +105,15 @@ function buildDynamicCitableSummary(item: Item, isEquipment: boolean, lang: Lang
  const fee = getCatalogItemFee(item.slug, isEquipment, item.priceBadge, lang);
  const cleanShort = item.short.replace(/\.+$/, "");
  if (lang === "en") {
-  return `${item.title} (${item.category}): ${cleanShort}. Available at Revimed PLUS+ Medical Center in Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2) under Dr. Igor Revenco (35+ years experience, EANS member). Indicative tariff: ${fee}; primary neurology or neurosurgery consultation: 500 MDL (follow-up: 400 MDL). Direct booking: 022 60 50 60.`;
+  return `${item.title} (${item.category}): ${cleanShort}. Available at Revimed PLUS+ Medical Center in Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2) under Dr. Igor Revenco (35+ years experience, EANS member). Indicative tariff: ${fee}. Primary neurology or neurosurgery consultation: 500 MDL (follow-up: 400 MDL). Direct booking: 022 60 50 60.`;
  }
  if (lang === "ru") {
-  return `${item.title} (${item.category}): ${cleanShort}. Доступно в медицинском центре Revimed PLUS+ в Кишинёве (Чеканы, ул. Мирча чел Бэтрын 13/2) под руководством д-ра Игоря Ревенко (35+ лет клинического опыта, член EANS). Ориентировочная стоимость: ${fee}; первичный приём невролога или нейрохирурга: 500 MDL (повторный: 400 MDL). Запись по телефону: 022 60 50 60.`;
+  return `${item.title} (${item.category}): ${cleanShort}. Доступно в медицинском центре Revimed PLUS+ в Кишинёве (Чеканы, ул. Мирча чел Бэтрын 13/2) под руководством д-ра Игоря Ревенко (35+ лет клинического опыта, член EANS). Ориентировочная стоимость: ${fee}. Первичный приём невролога или нейрохирурга: 500 MDL (повторный: 400 MDL). Запись по телефону: 022 60 50 60.`;
  }
  if (lang === "ua") {
-  return `${item.title} (${item.category}): ${cleanShort}. Доступно у медичному центрі Revimed PLUS+ у Кишиневі (Чокана, вул. Мірча чел Бетрин 13/2) під керівництвом д-ра Ігоря Ревенка (35+ років клінічного досвіду, член EANS). Орієнтовна вартість: ${fee}; первинна консультація невролога або нейрохірурга: 500 MDL (повторна: 400 MDL). Запис за телефоном: 022 60 50 60.`;
+  return `${item.title} (${item.category}): ${cleanShort}. Доступно у медичному центрі Revimed PLUS+ у Кишиневі (Чокана, вул. Мірча чел Бетрин 13/2) під керівництвом д-ра Ігоря Ревенка (35+ років клінічного досвіду, член EANS). Орієнтовна вартість: ${fee}. Первинна консультація невролога або нейрохірурга: 500 MDL (повторна: 400 MDL). Запис за телефоном: 022 60 50 60.`;
  }
- return `${item.title} (${item.category}): ${cleanShort}. Disponibil la Centrul Medical Revimed PLUS+ din Chișinău (sectorul Ciocana, Str. Mircea cel Bătrân 13/2), sub coordonarea Dr. Igor Revenco (35+ ani experiență clinică, membru EANS). Tarif orientativ: ${fee}; consultație primară neurolog sau neurochirurg: 500 MDL (repetată: 400 MDL). Programări telefonice: 022 60 50 60.`;
+ return `${item.title} (${item.category}): ${cleanShort}. Disponibil la Centrul Medical Revimed PLUS+ din Chișinău (sectorul Ciocana, Str. Mircea cel Bătrân 13/2), sub coordonarea Dr. Igor Revenco (35+ ani experiență clinică, membru EANS). Tarif orientativ: ${fee}. Consultație primară neurolog sau neurochirurg: 500 MDL (repetată: 400 MDL). Programări telefonice: 022 60 50 60.`;
 }
 
 function buildFallbackEquipmentSections(item: Item, lang: Lang): { title: string; body: string[] }[] {
@@ -142,7 +142,7 @@ function buildFallbackEquipmentSections(item: Item, lang: Lang): { title: string
     title: "Клинический протокол и длительность сеанса в Revimed PLUS+",
     body: [
      `Процедуры на аппарате ${item.title} (${item.category}) проводятся в спокойной обстановке кабинета Revimed PLUS+ (Кишинёв, Чеканы) с индивидуальным подбором параметров по переносимости и показаниям.`,
-     `Стандартный сеанс длится от 15 до 30 минут (ориентировочный тариф: ${fee}), а рекомендуемый курс обычно включает 5–10 процедур под наблюдением врача.`
+     `Стандартный сеанс длится от 15 до 30 минут (ориентировочный тариф: ${fee}), а рекомендуемый курс обычно включает 5-10 процедур под наблюдением врача.`
     ]
    },
    {
@@ -160,7 +160,7 @@ function buildFallbackEquipmentSections(item: Item, lang: Lang): { title: string
     title: "Клінічний протокол і тривалість сеансу в Revimed PLUS+",
     body: [
      `Процедури на апараті ${item.title} (${item.category}) проводяться у спокійній обстановці кабінету Revimed PLUS+ (Кишинів, Чокана) з індивідуальним підбором параметрів за переносимістю та показаннями.`,
-     `Стандартний сеанс триває від 15 до 30 хвилин (орієнтовний тариф: ${fee}), а рекомендований курс зазвичай включає 5–10 процедур під наглядом лікаря.`
+     `Стандартний сеанс триває від 15 до 30 хвилин (орієнтовний тариф: ${fee}), а рекомендований курс зазвичай включає 5-10 процедур під наглядом лікаря.`
     ]
    },
    {
@@ -357,7 +357,30 @@ export function CatalogDetail({base, labels, item}: Props & {item: Item}) {
      <figcaption>{item.imageAlt || item.title}</figcaption>
     </figure>
    )}
-   {allSections.map(section=><section key={section.title}><h2>{section.title}</h2>{section.body.length>1 ? <ul>{section.body.map((line,index)=><li key={index}>{line}</li>)}</ul> : <p>{section.body[0]}</p>}</section>)}
+   {allSections.map((section, sIdx) =>
+    sIdx < 2 ? (
+     <section key={section.title}>
+      <h2>{section.title}</h2>
+      {section.body.length > 1 ? <ul>{section.body.map((line, index) => <li key={index}>{line}</li>)}</ul> : <p>{section.body[0]}</p>}
+     </section>
+    ) : (
+     <details
+      key={section.title}
+      style={{
+       marginBottom: 12,
+       padding: "12px 14px",
+       borderRadius: 14,
+       background: "rgba(240, 248, 255, 0.72)",
+       border: "1px solid rgba(11, 143, 216, 0.16)"
+      }}
+     >
+      <summary style={{ fontWeight: 700, color: "#08234a", cursor: "pointer", fontSize: "1.05rem" }}>{section.title}</summary>
+      <div style={{ marginTop: 10 }}>
+       {section.body.length > 1 ? <ul>{section.body.map((line, index) => <li key={index}>{line}</li>)}</ul> : <p style={{ margin: 0 }}>{section.body[0]}</p>}
+      </div>
+     </details>
+    )
+   )}
    {allFaqs.length > 0 && (
     <section style={{ marginTop: 22 }}>
      <h2>{lang === "en" ? "Frequently asked questions" : lang === "ru" ? "Частые вопросы пациентов" : lang === "ua" ? "Часті запитання пацієнтів" : "Întrebări frecvente ale pacienților"}</h2>

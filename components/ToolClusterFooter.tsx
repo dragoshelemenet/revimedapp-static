@@ -100,12 +100,12 @@ export default function ToolClusterFooter({ slug, lang, title, description }: To
               </div>
               <p style={{ margin: 0 }}>
                 {lang === "en"
-                  ? `${title}: ${description} Designed for patients of Revimed PLUS+ Medical Center in Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2) under Dr. Igor Revenco (35+ years experience, EANS member). Primary neurology or neurosurgery consultation: 500 MDL (follow-up: 400 MDL); physiotherapy procedures: 100 MDL / 30 min. Phone: 022 60 50 60.`
+                  ? `${title}: ${description} Designed for patients of Revimed PLUS+ Medical Center in Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2) under Dr. Igor Revenco (35+ years experience, EANS member). Primary neurology or neurosurgery consultation: 500 MDL (follow-up: 400 MDL). Physiotherapy procedures: 100 MDL / 30 min. Phone: 022 60 50 60.`
                   : lang === "ru"
-                    ? `${title}: ${description} Разработано для пациентов медицинского центра Revimed PLUS+ в Кишинёве (Чеканы, ул. Мирча чел Бэтрын 13/2) под руководством д-ра Игоря Ревенко (35+ лет опыта, член EANS). Первичный приём невролога или нейрохирурга: 500 MDL (повторный: 400 MDL); физиопроцедуры: 100 MDL / 30 мин. Запись: 022 60 50 60.`
+                    ? `${title}: ${description} Разработано для пациентов медицинского центра Revimed PLUS+ в Кишинёве (Чеканы, ул. Мирча чел Бэтрын 13/2) под руководством д-ра Игоря Ревенко (35+ лет опыта, член EANS). Первичный приём невролога или нейрохирурга: 500 MDL (повторный: 400 MDL). Физиопроцедуры: 100 MDL / 30 мин. Запись: 022 60 50 60.`
                     : lang === "ua"
-                      ? `${title}: ${description} Розроблено для пацієнтів медичного центру Revimed PLUS+ у Кишиневі (Чокана, вул. Мірча чел Бетрин 13/2) під керівництвом д-ра Ігоря Ревенка (35+ років досвіду, член EANS). Первинний прийом невролога або нейрохірурга: 500 MDL (повторний: 400 MDL); фізіопроцедури: 100 MDL / 30 хв. Запис: 022 60 50 60.`
-                      : `${title}: ${description} Instrument digital creat pentru pacienții Centrului Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), sub coordonarea Dr. Igor Revenco (35+ ani experiență, membru EANS). Consultație primară neurolog sau neurochirurg: 500 MDL (repetată: 400 MDL); proceduri fizioterapie: 100 MDL / 30 min. Programări: 022 60 50 60.`}
+                      ? `${title}: ${description} Розроблено для пацієнтів медичного центру Revimed PLUS+ у Кишиневі (Чокана, вул. Мірча чел Бетрин 13/2) під керівництвом д-ра Ігоря Ревенка (35+ років досвіду, член EANS). Первинний прийом невролога або нейрохірурга: 500 MDL (повторний: 400 MDL). Фізіопроцедури: 100 MDL / 30 хв. Запис: 022 60 50 60.`
+                      : `${title}: ${description} Instrument digital creat pentru pacienții Centrului Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), sub coordonarea Dr. Igor Revenco (35+ ani experiență, membru EANS). Consultație primară neurolog sau neurochirurg: 500 MDL (repetată: 400 MDL). Proceduri fizioterapie: 100 MDL / 30 min. Programări: 022 60 50 60.`}
               </p>
             </aside>
             <h2 style={{ marginTop: 0 }}>{copy.guides}</h2>

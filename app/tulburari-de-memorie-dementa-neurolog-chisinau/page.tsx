@@ -12,9 +12,9 @@ export const metadata = makeMetadata({
     ru: "/ru/narusheniya-pamyati-dementsiya-nevrolog-kishinev/",
     "x-default": "/tulburari-de-memorie-dementa-neurolog-chisinau/"
   },
-  title: "Tulburări de Memorie & Demență Incipientă Chișinău — Neurolog & Testare Cognitivă",
+  title: "Tulburări de Memorie & Demență Incipientă Chișinău: Neurolog & Testare Cognitivă",
   description:
-    "Evaluare neurologică și testare cognitivă pentru pierderi de memorie, confuzie și demență incipientă la adulți și seniori în Chișinău, Ciocana — Dr. Igor Revenco. Consultație 500 MDL, psihodiagnostic 400 MDL."
+    "Evaluare neurologică și testare cognitivă pentru pierderi de memorie, confuzie și demență incipientă la adulți și seniori în Chișinău, Ciocana, Dr. Igor Revenco. Consultație 500 MDL, psihodiagnostic 400 MDL."
 });
 
 export default function Page() {
@@ -25,14 +25,14 @@ export default function Page() {
       crumbLabel="Tulburări de Memorie & Demență Chișinău"
       h1="Tulburări de memorie, atenție și evaluare demență incipientă în Chișinău"
       lead="Diferențierea cauzelor reversibile (deficit de B12, tiroidă, depresie, insomnie, tulburări vasculare) de declinul cognitiv neurodegenerativ la Revimed PLUS+."
-      directAnswer="La Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), consultația neurologică pentru tulburări de memorie (Dr. Igor Revenco, 35+ ani experiență) costă 500 MDL (repetată 400 MDL), evaluarea cognitivă/psihodiagnostic — 400 MDL, RHEOTEST vascular — 500 MDL, EEG 19 canale — 1600 MDL. Programări: 022 60 50 60."
-      introParagraph="Uitarea numelor recente, repetarea acelorași întrebări sau dificultatea de a gestiona plățile și medicamentele îngrijorează adesea familiile seniorilor. Primul pas medical este esențial: o parte semnificativă a tulburărilor de memorie au cauze reversibile — deficit sever de vitamina B12, hipotiroidism, depresie mascată, apnee de somn sau tensiune necontrolată — care, tratate corect, redau claritatea mentală."
+      directAnswer="La Centrul Medical Revimed PLUS+ (Chișinău, Ciocana, Str. Mircea cel Bătrân 13/2), consultația neurologică pentru tulburări de memorie (Dr. Igor Revenco, 35+ ani experiență) costă 500 MDL (repetată 400 MDL), evaluarea cognitivă/psihodiagnostic, 400 MDL, RHEOTEST vascular, 500 MDL, EEG 19 canale, 1600 MDL. Programări: 022 60 50 60."
+      introParagraph="Uitarea numelor recente, repetarea acelorași întrebări sau dificultatea de a gestiona plățile și medicamentele îngrijorează adesea familiile seniorilor. Primul pas medical este esențial: o parte semnificativă a tulburărilor de memorie au cauze reversibile, deficit sever de vitamina B12, hipotiroidism, depresie mascată, apnee de somn sau tensiune necontrolată, care, tratate corect, redau claritatea mentală."
       symptomsHeading="Semnale că merită programată o evaluare cognitivă și neurologică"
       symptoms={[
-        "Uitarea frecventă a discuțiilor recente, programărilor sau a locului obiectelor de zi cu zi;",
-        "Repetarea acelorași întrebări la interval de câteva minute;",
-        "Dificultăți noi la orientarea pe trasee cunoscute, la gătit sau la gestionarea facturilor;",
-        "Schimbări de dispoziție, apatie, retragere socială sau suspiciune neobișnuită;",
+        "Uitarea frecventă a discuțiilor recente, programărilor sau a locului obiectelor de zi cu zi",
+        "Repetarea acelorași întrebări la interval de câteva minute",
+        "Dificultăți noi la orientarea pe trasee cunoscute, la gătit sau la gestionarea facturilor",
+        "Schimbări de dispoziție, apatie, retragere socială sau suspiciune neobișnuită",
         "Tulburări de memorie și concentrare la adulți activi după stres sever, burnout sau AVC."
       ]}
       approachHeading="Evaluarea completă la Revimed PLUS+"
@@ -65,7 +65,7 @@ export default function Page() {
         heading: "Uitare normală de vârstă vs. Cauze reversibile vs. Declin cognitiv",
         columns: ["Situație", "Exemple tipice", "Ce verificăm prioritar"],
         rows: [
-          ["Uitare benignă", "Uiți un nume, dar îți amintești mai târziu; independență completă", "Igiena somnului, control tensiune, activitate intelectuală"],
+          ["Uitare benignă", "Uiți un nume, dar îți amintești mai târziu, independență completă", "Igiena somnului, control tensiune, activitate intelectuală"],
           ["Cauze reversibile", "„Ceață mentală”, oboseală, apatie, instalare relativ rapidă", "Vitamina B12, TSH, feritină, screening depresie, revizuire medicamente"],
           ["Declin cognitiv / demență", "Repetă întrebări, se rătăcește, dificultăți cu banii/medicamentele", "Consult neurolog (500 MDL) + testare cognitivă (400 MDL) + RMN"]
         ]
@@ -79,21 +79,21 @@ export default function Page() {
         ]
       }}
       redFlagsNotice={{
-        heading: "Urgență medicală (112) — NU așteptați programare dacă confuzia:",
+        heading: "Urgență medicală (112): NU așteptați programare dacă confuzia:",
         items: [
-          "Apare brusc (în câteva ore sau 1–2 zile) — poate indica AVC, infecție severă sau hipoglicemie;",
-          "Se asociază cu febră, halucinații bruște, vorbire împleticită sau slăbiciune pe o parte a corpului;",
+          "Apare brusc (în câteva ore sau 1-2 zile), poate indica AVC, infecție severă sau hipoglicemie",
+          "Se asociază cu febră, halucinații bruște, vorbire împleticită sau slăbiciune pe o parte a corpului",
           "Urmează unei căzături sau lovituri la cap (risc de hematom subdural la seniori)."
         ]
       }}
       faqs={[
         {
           q: "Se poate încetini declinul de memorie dacă venim din timp?",
-          a: "Da — identificarea și tratarea factorilor vasculari (tensiune, colesterol, diabet), corectarea deficitelor (B12, tiroidă), terapia specifică prescrisă de medic și stimularea cognitivă mențin autonomia mult mai mult timp."
+          a: "Da, identificarea și tratarea factorilor vasculari (tensiune, colesterol, diabet), corectarea deficitelor (B12, tiroidă), terapia specifică prescrisă de medic și stimularea cognitivă mențin autonomia mult mai mult timp."
         },
         {
           q: "Cât costă evaluarea memoriei la Revimed PLUS+?",
-          a: "Consultația primară la Dr. Igor Revenco costă 500 MDL (repetată 400 MDL), testarea cognitivă — 400 MDL, RHEOTEST — 500 MDL. Programări: 022 60 50 60."
+          a: "Consultația primară la Dr. Igor Revenco costă 500 MDL (repetată 400 MDL), testarea cognitivă, 400 MDL, RHEOTEST, 500 MDL. Programări: 022 60 50 60."
         }
       ]}
       relatedLinks={[

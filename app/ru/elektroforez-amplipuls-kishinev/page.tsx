@@ -8,8 +8,8 @@ export const metadata = makeMetadata({
  path: "/elektroforez-amplipuls-kishinev",
  localized: false,
  alternatesLanguages: { ro: "/electroforeza-amplipuls-chisinau/", ru: "/ru/elektroforez-amplipuls-kishinev/", "x-default": "/electroforeza-amplipuls-chisinau/" },
- title: "Электрофорез и Амплипульс (СМТ) Кишинёв (100 MDL) — Revimed PLUS+",
- description: "Лекарственный электрофорез и СМТ-терапия Амплипульс в Кишинёве (Чеканы) — 100 MDL / 30 мин в Revimed PLUS+. Грыжа диска, остеохондроз, невралгии, суставы. 022 60 50 60."
+ title: "Электрофорез и Амплипульс (СМТ) Кишинёв (100 MDL): Revimed PLUS+",
+ description: "Лекарственный электрофорез и СМТ-терапия Амплипульс в Кишинёве (Чеканы), 100 MDL / 30 мин в Revimed PLUS+. Грыжа диска, остеохондроз, невралгии, суставы. 022 60 50 60."
 });
 
 export default function RuElektroforezAmplipulsKishinevPage() {
@@ -24,9 +24,9 @@ export default function RuElektroforezAmplipulsKishinevPage() {
    introParagraph="Электрофорез доставляет лекарство прямо в очаг воспаления без нагрузки на желудок, а синусоидальные модулированные токи Амплипульс (СМТ) быстро снимают боль, отёк и мышечный спазм."
    symptomsHeading="Показания к электрофорезу и Амплипульсу"
    symptoms={[
-    "Грыжа межпозвоночного диска, протрузии, остеохондроз и ишиас;",
-    "Невралгии, невриты, радикулопатии и боли в суставах;",
-    "Мышечные спазмы и восстановление после травм;",
+    "Грыжа межпозвоночного диска, протрузии, остеохондроз и ишиас",
+    "Невралгии, невриты, радикулопатии и боли в суставах",
+    "Мышечные спазмы и восстановление после травм",
     "Щадящая альтернатива при непереносимости таблеток."
 ]}
    approachHeading="Точная настройка процедур"
@@ -40,13 +40,13 @@ export default function RuElektroforezAmplipulsKishinevPage() {
         "slug": "aparat-electroforeza-medicamentoasa",
         "title": "Лекарственный электрофорез",
         "image": "/images/equipment/aparat-electroforeza-medicamentoasa.webp",
-        "desc": "Локальное введение препаратов — 100 MDL / 30 мин."
+        "desc": "Локальное введение препаратов, 100 MDL / 30 мин."
     },
     {
         "slug": "amplipuls-5",
         "title": "Амплипульс-5 (СМТ)",
         "image": "/images/equipment/amplipuls-5.webp",
-        "desc": "Обезболивающие и расслабляющие токи — 100 MDL / 30 мин."
+        "desc": "Обезболивающие и расслабляющие токи, 100 MDL / 30 мин."
     },
     {
         "slug": "amplipuls-6",

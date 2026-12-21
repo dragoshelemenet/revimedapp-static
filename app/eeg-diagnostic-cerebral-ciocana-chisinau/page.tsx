@@ -24,9 +24,9 @@ export default function EegDiagnosticCerebralCiocanaChisinauPage() {
    introParagraph="Pacienții care caută unde pot face EEG în Ciocana sau un test al circulației cerebrale fără cozi în policlinici pot realiza întreaga baterie funcțională într-un singur cabinet, cu corelare clinică imediată."
    symptomsHeading="Când este indicat diagnosticul cerebral (EEG / REG / 3D Brain Mapping)"
    symptoms={[
-    "Episoade de pierdere a cunoștinței, convulsii, ticuri sau suspiciune de epilepsie (EEG 1600 MDL);",
-    "Migrene persistente, amețeli, tinitus sau recuperare după traumatism / comoție cerebrală (REG 500 MDL + EHO-EG 250 MDL);",
-    "Întârziere de vorbire, tulburări de somn sau dificultăți școlare la copii și adolescenți;",
+    "Episoade de pierdere a cunoștinței, convulsii, ticuri sau suspiciune de epilepsie (EEG 1600 MDL)",
+    "Migrene persistente, amețeli, tinitus sau recuperare după traumatism / comoție cerebrală (REG 500 MDL + EHO-EG 250 MDL)",
+    "Întârziere de vorbire, tulburări de somn sau dificultăți școlare la copii și adolescenți",
     "Tulburări vegetative, atacuri de panică sau deteriorare cognitivă și de memorie (Cartografiere 3D 600 MDL + RUNO 500 MDL)."
 ]}
    approachHeading="Cum alegi corect între EEG, REG, EHO-EG și RMN"
@@ -99,22 +99,22 @@ export default function EegDiagnosticCerebralCiocanaChisinauPage() {
    preparationChecklist={{
     "heading": "Pregătire înainte de EEG sau REG în Ciocana",
     "steps": [
-        "Spală părul seara sau dimineața și nu aplica fixativ, spumă sau uleiuri;",
-        "Nu opri singur tratamentul antiepileptic fără acordul medicului, dar menționează ora ultimei doze;",
+        "Spală părul seara sau dimineața și nu aplica fixativ, spumă sau uleiuri",
+        "Nu opri singur tratamentul antiepileptic fără acordul medicului, dar menționează ora ultimei doze",
         "Evită cofeina și energizantele în dimineața testului REG și EEG."
     ]
 }}
    redFlagsNotice={{
     "heading": "Simptome acute neurologice: apelează 112",
     "items": [
-        "Crize convulsive repetate fără revenirea stării de conștiență;",
+        "Crize convulsive repetate fără revenirea stării de conștiență",
         "Paralizie bruscă, tulburare bruscă de vorbire sau traumă craniană severă: sunați de urgență la 112."
     ]
 }}
    faqs={[
     {
         "q": "Cât costă un EEG în Ciocana și cât durează?",
-        "a": "EEG 19 canale costă orientativ 1600 MDL; înregistrarea și interpretarea durează în medie 30-45 minute."
+        "a": "EEG 19 canale costă orientativ 1600 MDL, înregistrarea și interpretarea durează în medie 30-45 minute."
     },
     {
         "q": "Faceți EEG și la copii mici?",

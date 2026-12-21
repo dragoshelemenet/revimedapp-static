@@ -35,7 +35,7 @@ const termsCopy: Record<Exclude<Lang, "ro">, {
     h2: "1. General Operator Information & Strictly Indicative Nature",
     paragraphs: [
      "The website revimed.site is an informational and indicative presentation platform of Revimed PLUS+ Medical Center (S.R.L. “REVIMED PLUS”, Tax ID / IDNO 1011600011964, registered on 31.03.2011, Chișinău, Ciocana sector, Mircea cel Bătrân Blvd. 13/2, MD-2044, Republic of Moldova, founder and coordinating physician: Dr. Igor Revenco, tel. 022 60 50 60 / +373 79 422 908).",
-     "By accessing and using this website, you fully accept these Terms and Conditions. Browsing the website, reading articles, using interactive self-assessment tools, or calling for general information does not constitute a medical act, does not create a doctor–patient relationship, and does not represent a binding public offer or telemedicine contract."
+     "By accessing and using this website, you fully accept these Terms and Conditions. Browsing the website, reading articles, using interactive self-assessment tools, or calling for general information does not constitute a medical act, does not create a doctor-patient relationship, and does not represent a binding public offer or telemedicine contract."
     ]
    },
    {
@@ -51,9 +51,9 @@ const termsCopy: Record<Exclude<Lang, "ro">, {
      "To the maximum extent permitted by law, Revimed PLUS+ Medical Center (S.R.L. “REVIMED PLUS”), Dr. Igor Revenco, clinic physicians and staff, website owners, content authors, and the technical web development team (wsod.cloud) are fully exonerated from any legal, civil, administrative, medical, or financial liability toward any visitor, patient, or third party for:"
     ],
     bullets: [
-     "any difference or discrepancy between the information, prices, devices, or photographs on the website and the actual situation at the clinic premises;",
-     "any decision made based on website texts, articles, tests, calculators, or exercises, including self-medication, altering a prescribed treatment, or delaying a medical consultation;",
-     "any expectation of achieving a specific clinical outcome or cure (clinical results vary individually and are never guaranteed);",
+     "any difference or discrepancy between the information, prices, devices, or photographs on the website and the actual situation at the clinic premises",
+     "any decision made based on website texts, articles, tests, calculators, or exercises, including self-medication, altering a prescribed treatment, or delaying a medical consultation",
+     "any expectation of achieving a specific clinical outcome or cure (clinical results vary individually and are never guaranteed)",
      "any typographical errors, omissions, update delays, translation differences between RO / EN / RU / UA (the Romanian version and reception confirmation prevail), or technical interruptions."
     ]
    },
@@ -82,7 +82,7 @@ const termsCopy: Record<Exclude<Lang, "ro">, {
    {
     h2: "7. Phytotherapy, Supplements & Complementary Procedures",
     paragraphs: [
-     "Any mention of herbs, supplements, exercises, or physiotherapy procedures is purely informational; contraindications and drug interactions may exist (pregnancy, breastfeeding, epilepsy, pacemaker, cardiac, hepatic, renal, or oncological conditions). Consultation with a physician is mandatory."
+     "Any mention of herbs, supplements, exercises, or physiotherapy procedures is purely informational, contraindications and drug interactions may exist (pregnancy, breastfeeding, epilepsy, pacemaker, cardiac, hepatic, renal, or oncological conditions). Consultation with a physician is mandatory."
     ]
    },
    {
@@ -107,7 +107,7 @@ const termsCopy: Record<Exclude<Lang, "ro">, {
     h2: "1. Общие сведения об операторе и справочный характер сайта",
     paragraphs: [
      "Сайт revimed.site является информационно-справочной платформой медицинского центра Revimed PLUS+ (S.R.L. «REVIMED PLUS», IDNO 1011600011964, дата регистрации: 31.03.2011, мун. Кишинёв, сектор Чеканы, бул. Мирча чел Бэтрын 13/2, MD-2044, Республика Молдова, основатель и главный врач: д-р Игорь Ревенко, тел. 022 60 50 60 / +373 79 422 908).",
-     "Посещая и используя данный сайт, вы полностью соглашаетесь с настоящими Условиями. Просмотр страниц, чтение статей, использование интерактивных тестов или справочный телефонный звонок не являются медицинской услугой, не создают отношений «врач–пациент» и не являются публичной офертой или договором телемедицины."
+     "Посещая и используя данный сайт, вы полностью соглашаетесь с настоящими Условиями. Просмотр страниц, чтение статей, использование интерактивных тестов или справочный телефонный звонок не являются медицинской услугой, не создают отношений «врач-пациент» и не являются публичной офертой или договором телемедицины."
     ]
    },
    {
@@ -123,9 +123,9 @@ const termsCopy: Record<Exclude<Lang, "ro">, {
      "В максимальной степени, допускаемой законодательством, медицинский центр Revimed PLUS+ (S.R.L. «REVIMED PLUS»), д-р Игорь Ревенко, врачи и персонал клиники, владельцы сайта, авторы материалов и техническая команда веб-разработки (wsod.cloud) полностью освобождаются от любой юридической, гражданской, административной, медицинской или имущественной ответственности перед посетителями, пациентами или третьими лицами за:"
     ],
     bullets: [
-     "любые расхождения или несоответствия между информацией, ценами, аппаратами или фотографиями на сайте и фактической ситуацией в клинике;",
-     "любые решения, принятые на основе текстов, статей, тестов, калькуляторов или упражнений на сайте, включая самолечение, изменение назначенной терапии или отсрочку обращения к врачу;",
-     "любые ожидания достижения конкретного результата лечения или излечения (результаты индивидуальны и никогда не гарантируются);",
+     "любые расхождения или несоответствия между информацией, ценами, аппаратами или фотографиями на сайте и фактической ситуацией в клинике",
+     "любые решения, принятые на основе текстов, статей, тестов, калькуляторов или упражнений на сайте, включая самолечение, изменение назначенной терапии или отсрочку обращения к врачу",
+     "любые ожидания достижения конкретного результата лечения или излечения (результаты индивидуальны и никогда не гарантируются)",
      "возможные опечатки, упущения, задержки обновления, различия перевода между версиями RO / EN / RU / UA (приоритет имеют версия на румынском языке и подтверждение на рецепции) или технические сбои."
     ]
    },
@@ -154,7 +154,7 @@ const termsCopy: Record<Exclude<Lang, "ro">, {
    {
     h2: "7. Фитотерапия, добавки и процедуры",
     paragraphs: [
-     "Любые упоминания лекарственных растений, добавок, упражнений или физиопроцедур носят справочный характер; возможны противопоказания и лекарственные взаимодействия (беременность, лактация, эпилепсия, кардиостимулятор, сердечно-сосудистые, печёночные, почечные или онкологические заболевания). Обязательна консультация врача."
+     "Любые упоминания лекарственных растений, добавок, упражнений или физиопроцедур носят справочный характер, возможны противопоказания и лекарственные взаимодействия (беременность, лактация, эпилепсия, кардиостимулятор, сердечно-сосудистые, печёночные, почечные или онкологические заболевания). Обязательна консультация врача."
     ]
    },
    {
@@ -179,7 +179,7 @@ const termsCopy: Record<Exclude<Lang, "ro">, {
     h2: "1. Загальні відомості про оператора та довідковий характер сайту",
     paragraphs: [
      "Сайт revimed.site є інформаційно-довідковою платформою медичного центру Revimed PLUS+ (S.R.L. «REVIMED PLUS», IDNO 1011600011964, дата реєстрації: 31.03.2011, мун. Кишинів, сектор Чокана, бул. Мірча чел Бетрин 13/2, MD-2044, Республіка Молдова, засновник і головний лікар: д-р Ігор Ревенко, тел. 022 60 50 60 / +373 79 422 908).",
-     "Відвідуючи та використовуючи цей сайт, ви повністю погоджуєтеся з цими Умовами. Перегляд сторінок, читання статей, використання інтерактивних тестів або довідковий телефонний дзвінок не є медичною послугою, не створюють відносин «лікар–пацієнт» і не є публічною офертою чи договором телемедицини."
+     "Відвідуючи та використовуючи цей сайт, ви повністю погоджуєтеся з цими Умовами. Перегляд сторінок, читання статей, використання інтерактивних тестів або довідковий телефонний дзвінок не є медичною послугою, не створюють відносин «лікар-пацієнт» і не є публічною офертою чи договором телемедицини."
     ]
    },
    {
@@ -195,9 +195,9 @@ const termsCopy: Record<Exclude<Lang, "ro">, {
      "У максимальному ступені, дозволеному законодавством, медичний центр Revimed PLUS+ (S.R.L. «REVIMED PLUS»), д-р Ігор Ревенко, лікарі та персонал клініки, власники сайту, автори матеріалів і технічна команда веб-розробки (wsod.cloud) повністю звільняються від будь-якої юридичної, цивільної, адміністративної, медичної чи майнової відповідальності перед відвідувачами, пацієнтами або третіми особами за:"
     ],
     bullets: [
-     "будь-які розбіжності або невідповідності між інформацією, цінами, апаратами чи фотографіями на сайті та фактичною ситуацією в клініці;",
-     "будь-які рішення, прийняті на основі текстів, статей, тестів, калькуляторів або вправ на сайті, включаючи самолікування, зміну призначеної терапії або відкладення звернення до лікаря;",
-     "будь-які очікування досягнення конкретного результату лікування чи одужання (результати індивідуальні й ніколи не гарантуються);",
+     "будь-які розбіжності або невідповідності між інформацією, цінами, апаратами чи фотографіями на сайті та фактичною ситуацією в клініці",
+     "будь-які рішення, прийняті на основі текстів, статей, тестів, калькуляторів або вправ на сайті, включаючи самолікування, зміну призначеної терапії або відкладення звернення до лікаря",
+     "будь-які очікування досягнення конкретного результату лікування чи одужання (результати індивідуальні й ніколи не гарантуються)",
      "можливі друкарські помилки, упущення, затримки оновлення, відмінності перекладу між версіями RO / EN / RU / UA (пріоритет мають версія румунською мовою та підтвердження на рецепції) або технічні збої."
     ]
    },
@@ -226,7 +226,7 @@ const termsCopy: Record<Exclude<Lang, "ro">, {
    {
     h2: "7. Фітотерапія, добавки та процедури",
     paragraphs: [
-     "Будь-які згадки лікарських рослин, добавок, вправ або фізіопроцедур мають довідковий характер; можливі протипоказання та лікарські взаємодії (вагітність, лактація, епілепсія, кардіостимулятор, серцево-судинні, печінкові, ниркові чи онкологічні захворювання). Обов’язкова консультація лікаря."
+     "Будь-які згадки лікарських рослин, добавок, вправ або фізіопроцедур мають довідковий характер, можливі протипоказання та лікарські взаємодії (вагітність, лактація, епілепсія, кардіостимулятор, серцево-судинні, печінкові, ниркові чи онкологічні захворювання). Обов’язкова консультація лікаря."
     ]
    },
    {

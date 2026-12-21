@@ -86,7 +86,7 @@ const props: LocalLandingProps = {
     },
     {
       "q": "Cât costă fizioterapia și kinetoterapia în Ciocana?",
-      "a": "O ședință de fizioterapie cu aparat costă 100 MDL / 30 min (curs de 5 ședințe: 500 MDL; 10 ședințe: 1000 MDL), masajul terapeutic 200 MDL / 60 min și kinetoterapia 250 MDL."
+      "a": "O ședință de fizioterapie cu aparat costă 100 MDL / 30 min (curs de 5 ședințe: 500 MDL, 10 ședințe: 1000 MDL), masajul terapeutic 200 MDL / 60 min și kinetoterapia 250 MDL."
     },
     {
       "q": "Clinica oferă servicii de urgență?",

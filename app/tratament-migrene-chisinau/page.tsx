@@ -10,7 +10,7 @@ export const metadata = makeMetadata({
  alternatesLanguages: { ro: "/tratament-migrene-chisinau/", ru: "/ru/lechenie-migreni-kishinev/", "x-default": "/tratament-migrene-chisinau/" },
  title: "Tratament Migrene & Dureri de Cap Chișinău | Neurolog Ciocana",
  description:
-  "Diagnostic și tratament individual pentru migrene, dureri de cap, amețeli și vertij în Chișinău (Ciocana) — Dr. Igor Revenco, neurolog 35+ ani, RHEOTEST, Electrosomn și Transair TES."
+  "Diagnostic și tratament individual pentru migrene, dureri de cap, amețeli și vertij în Chișinău (Ciocana), Dr. Igor Revenco, neurolog 35+ ani, RHEOTEST, Electrosomn și Transair TES."
 });
 
 export default function Page() {
@@ -22,13 +22,13 @@ export default function Page() {
    h1="Tratament Migrene, Dureri de Cap și Amețeli în Chișinău"
    lead="Evaluare neurologică completă, reografie vasculară neinvazivă RHEOTEST și proceduri blânde (Electrosomn, Transair TES) la Revimed PLUS+ Ciocana."
    directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), tratamentul migrenelor și al cefaleei cronice este condus de Dr. Igor Revenco (35+ ani experiență). Clinica utilizează reoencefalografia computerizată RHEOTEST (500 MDL) pentru determinarea componentei vasculare cerebrale și stimulare transcraniană Transair TES cu Electrosomn (100 MDL / 30 min) pentru reducerea frecvenței crizelor fără exces de medicamente. Consultația neurologică primară este 500 MDL. Programări: 022 60 50 60."
-   introParagraph="Cefaleea recurentă, migrenele cu sau fără aură și episoadele de amețeală afectează productivitatea și calitatea somnului. La Revimed PLUS+ Chișinău identificăm cauza reală — vasculară, cervicală, neurovegetativă sau mixtă — și construim un plan personalizat, nu doar analgezice temporare."
+   introParagraph="Cefaleea recurentă, migrenele cu sau fără aură și episoadele de amețeală afectează productivitatea și calitatea somnului. La Revimed PLUS+ Chișinău identificăm cauza reală, vasculară, cervicală, neurovegetativă sau mixtă, și construim un plan personalizat, nu doar analgezice temporare."
    symptomsHeading="Când merită să consulți neurologul pentru migrene și amețeli"
    symptoms={[
-    "Dureri de cap pulsatile pe o jumătate a capului, cu sensibilitate la lumină sau zgomot;",
-    "Cefalee de tensiune la sfârșitul zilei sau asociată cu dureri cervicale;",
-    "Amețeli, senzație de vertij, instabilitate la mers sau zgomote în urechi;",
-    "Tulburări de somn, oboseală cronică și stres neurovegetativ;",
+    "Dureri de cap pulsatile pe o jumătate a capului, cu sensibilitate la lumină sau zgomot",
+    "Cefalee de tensiune la sfârșitul zilei sau asociată cu dureri cervicale",
+    "Amețeli, senzație de vertij, instabilitate la mers sau zgomote în urechi",
+    "Tulburări de somn, oboseală cronică și stres neurovegetativ",
     "Nevoia tot mai frecventă de analgezice fără ameliorare pe termen lung."
    ]}
    approachHeading="Diagnostic funcțional și terapii nemedicamentoase blânde"

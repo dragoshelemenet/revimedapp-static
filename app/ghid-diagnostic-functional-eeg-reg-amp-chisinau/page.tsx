@@ -20,18 +20,18 @@ export default function GhidDiagnosticFunctionalEegRegAmpChisinauPage() {
    crumbLabel="Ghid Diagnostic Funcțional"
    h1="Ghid Complet de Diagnostic Funcțional în Chișinău: EEG vs. REG vs. AMP vs. Electrospondilografie"
    lead="Comparație transparentă a celor 7 investigații neinvazive de la Centrul Medical Revimed PLUS+ (Ciocana): ce măsoară fiecare, cum te pregătești, ce NU înlocuiește și tarifele orientative 2026."
-   directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), toate investigațiile de diagnostic funcțional sunt neinvazive și fără radiații: EEG 19 canale (1600 MDL), Cartografiere cerebrală 3D (600 MDL), Reoencefalografie REG (500 MDL), Electrospondilografie (500 MDL), Termalgometrie RUNO (500 MDL), Analizator AMP 117 indici (1000 MDL), Ecografie organe interne / EHO-EG (250 MDL) și ECG computerizat (200 MDL — tarife orientative). Programări: 022 60 50 60."
+   directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), toate investigațiile de diagnostic funcțional sunt neinvazive și fără radiații: EEG 19 canale (1600 MDL), Cartografiere cerebrală 3D (600 MDL), Reoencefalografie REG (500 MDL), Electrospondilografie (500 MDL), Termalgometrie RUNO (500 MDL), Analizator AMP 117 indici (1000 MDL), Ecografie organe interne / EHO-EG (250 MDL) și ECG computerizat (200 MDL, tarife orientative). Programări: 022 60 50 60."
    introParagraph="Pacienții ne întreabă frecvent: „Pentru amețeli trebuie EEG sau REG?”, „Pentru spate ajunge electrospondilografia sau îmi trebuie RMN?”, „Analizatorul AMP înlocuiește analizele de sânge?”. Acest ghid clarifică exact rolul clinic și limitele fiecărei investigații disponibile la Revimed PLUS+."
    symptomsHeading="Principiile diagnosticului funcțional corect la Revimed PLUS+"
    symptoms={[
-    "Diagnosticul funcțional măsoară cum funcționează organul (activitate electrică, circulație, tonus vegetativ), completând — dar fără a înlocui — imagistica anatomică (RMN/CT) sau analizele de laborator atunci când acestea sunt indicate;",
-    "Toate investigațiile sunt neinvazive, fără raze X și fără durere, putând fi repetate în siguranță pentru monitorizarea evoluției;",
+    "Diagnosticul funcțional măsoară cum funcționează organul (activitate electrică, circulație, tonus vegetativ), completând, dar fără a înlocui, imagistica anatomică (RMN/CT) sau analizele de laborator atunci când acestea sunt indicate",
+    "Toate investigațiile sunt neinvazive, fără raze X și fără durere, putând fi repetate în siguranță pentru monitorizarea evoluției",
     "Rezultatele sunt corelate direct cu examenul clinic al Dr. Igor Revenco (35+ ani experiență în neurologie și neurochirurgie)."
 ]}
    approachHeading="Cum alegi investigația potrivită fără cheltuieli inutile"
    approachParagraphs={[
     "Dacă nu ești sigur ce investigație se potrivește simptomelor tale, cel mai eficient prim pas este consultația primară la medicul neurolog/neurochirurg (500 MDL), în urma căreia medicul indică strict investigațiile necesare cazului tău.",
-    "Toate prețurile și disponibilitatea procedurilor afișate pe site au caracter orientativ și se confirmă telefonic la recepția clinicii (022 60 50 60, Luni–Vineri 09:00–15:00)."
+    "Toate prețurile și disponibilitatea procedurilor afișate pe site au caracter orientativ și se confirmă telefonic la recepția clinicii (022 60 50 60, Luni-Vineri 09:00-15:00)."
 ]}
    equipmentHeading="Sistemele de diagnostic ale clinicii"
    equipmentCards={[
@@ -45,13 +45,13 @@ export default function GhidDiagnosticFunctionalEegRegAmpChisinauPage() {
         "slug": "aparat-amp",
         "title": "Analizator Neinvaziv AMP",
         "image": "/images/equipment/aparat-amp.webp",
-        "desc": "Evaluare orientativă a 117 indici fără recoltare de sânge — 1000 MDL."
+        "desc": "Evaluare orientativă a 117 indici fără recoltare de sânge, 1000 MDL."
     },
     {
         "slug": "electrosomn-5-es-10-5",
         "title": "Plan de Recuperare Personalizat",
         "image": "/images/equipment/electrosomn-5-es-10-5.webp",
-        "desc": "Legătură directă între diagnostic și fizioterapie — 100 MDL / 30 min."
+        "desc": "Legătură directă între diagnostic și fizioterapie, 100 MDL / 30 min."
     }
 ]}
    customDecisionTable={{
@@ -103,7 +103,7 @@ export default function GhidDiagnosticFunctionalEegRegAmpChisinauPage() {
             "ECG / EHO-EG / Ecografie",
             "Ritm cardiac (200 MDL), structuri cerebrale/organe (250 MDL)",
             "Completare rapidă a evaluării clinice pe loc",
-            "200–250 MDL"
+            "200-250 MDL"
         ]
     ]
 }}
@@ -111,8 +111,8 @@ export default function GhidDiagnosticFunctionalEegRegAmpChisinauPage() {
     "heading": "Pregătirea pas cu pas înainte de investigații (5 reguli simple)",
     "steps": [
         "Pentru EEG și Cartografiere: spală părul cu o seară înainte și nu folosi gel, ulei sau fixativ.",
-        "Pentru REG și RUNO: evită cafeaua, energizantele, alcoolul și fumatul cu 3–4 ore înainte de examinare.",
-        "Pentru AMP 117 indici: ideal pe nemâncate sau la 2–3 ore după o masă ușoară, în repaus liniștit.",
+        "Pentru REG și RUNO: evită cafeaua, energizantele, alcoolul și fumatul cu 3-4 ore înainte de examinare.",
+        "Pentru AMP 117 indici: ideal pe nemâncate sau la 2-3 ore după o masă ușoară, în repaus liniștit.",
         "NU întrerupe medicația cronică (antiepileptică, antihipertensivă, cardiacă) fără indicația expresă a medicului.",
         "Adu dosarul cu investigațiile anterioare (RMN, CT, EEG vechi, analize) pentru comparație în dinamică."
     ]
