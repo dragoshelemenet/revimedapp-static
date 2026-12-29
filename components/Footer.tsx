@@ -1,6 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import PrivacySettings from "./PrivacySettings";
+import { privacyLabels } from "@/lib/privacyLabels";
 import { usePathname } from "next/navigation";
 import { site } from "@/lib/site";
 
@@ -38,7 +40,6 @@ const footerText: Record<Lang, {
       tools: "Teste și Instrumente",
       contact: "Contact",
       terms: "Termeni și Condiții",
-      cookies: "Cookies"
     }
   },
   en: {
@@ -59,7 +60,6 @@ const footerText: Record<Lang, {
       tools: "Tests & Tools",
       contact: "Contact",
       terms: "Terms & Conditions",
-      cookies: "Cookies"
     }
   },
   ru: {
@@ -80,7 +80,6 @@ const footerText: Record<Lang, {
       tools: "Тесты и инструменты",
       contact: "Контакты",
       terms: "Условия использования",
-      cookies: "Cookies"
     }
   },
   ua: {
@@ -101,7 +100,6 @@ const footerText: Record<Lang, {
       tools: "Тести та інструменти",
       contact: "Контакти",
       terms: "Умови використання",
-      cookies: "Cookies"
     }
   }
 };
@@ -215,7 +213,8 @@ export default function Footer() {
             </span>
             <div className="rm-footer-legal">
               <Link href={withLang("/termeni-si-conditii", lang)}>{text.links.terms}</Link>
-              <Link href={withLang("/cookies", lang)}>{text.links.cookies}</Link>
+              <Link href={withLang("/cookies/", lang)}>{privacyLabels[lang].policy}</Link>
+              <PrivacySettings lang={lang} />
             </div>
           </div>
         </div>

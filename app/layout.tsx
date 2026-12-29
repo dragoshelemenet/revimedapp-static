@@ -96,10 +96,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
  return (
   <html lang="ro" className={`${sourceSans.variable} ${montserrat.variable}`} suppressHydrationWarning>
    <head>
-    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="referrer" content="same-origin" />
     <meta
      httpEquiv="Content-Security-Policy"
-     content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://ssl.google-analytics.com https://www.google.com https://googleads.g.doubleclick.net https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://wsod.cloud https://www.wsod.cloud https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com https://connect.facebook.net https://www.facebook.com https://www.clarity.ms https://*.clarity.ms; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com https://www.google.com https://maps.google.com https://td.doubleclick.net https://www.facebook.com; upgrade-insecure-requests"
+     content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://wsod.cloud/api/public/pulse-hit; frame-src 'self' https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; upgrade-insecure-requests"
     />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs Knowledge Base" />
    </head>

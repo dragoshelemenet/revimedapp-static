@@ -15,11 +15,6 @@ const copy: Record<Lang, { open: string; close: string; play: string }> = {
   ua: { open: "Показати відео", close: "Сховати відео", play: "Дивитися відео" }
 };
 
-function getYouTubeId(embedUrl: string): string {
-  const m = embedUrl.match(/\/embed\/([^?&/]+)/);
-  return m ? m[1] : "";
-}
-
 export default function VideoGalleryDropdown({
   videos,
   lang = "ro"
@@ -74,9 +69,7 @@ export default function VideoGalleryDropdown({
         <div ref={panelRef} className="rm-video-dropdown-panel">
           <div className="rm-video-grid">
             {videos.map((video) => {
-              const id = getYouTubeId(video.embed);
               const isPlaying = playingId === video.embed;
-              const thumb = id ? `https://i.ytimg.com/vi_webp/${id}/hqdefault.webp` : "";
 
               return (
                 <article className="rm-video-card" key={video.embed} data-glass-card>
@@ -84,6 +77,7 @@ export default function VideoGalleryDropdown({
                     {isPlaying ? (
                       <iframe
                         src={`${video.embed}?autoplay=1&rel=0`}
+                        referrerPolicy="origin"
                         title={video.title}
                         allow="accelerometer, autoplay, clipboard-write, encrypted-media, gyroscope, picture-in-picture, web-share"
                         allowFullScreen
@@ -92,19 +86,11 @@ export default function VideoGalleryDropdown({
                       <button
                         type="button"
                         className="rm-video-poster"
-                        aria-label={`${labels.play}: ${video.title}`}
+                        aria-label={`${labels.play} YouTube: ${video.title}`}
                         onClick={() => setPlayingId(video.embed)}
                       >
-                        {thumb && (
-                          <img
-                            src={thumb}
-                            alt={video.title}
-                            loading="lazy"
-                            decoding="async"
-                            width={480}
-                            height={360}
-                          />
-                        )}
+                        <img src="/images/medical-bg.webp" alt="" loading="lazy" decoding="async" width={480} height={360} />
+                        <span style={{position:"absolute",bottom:8,right:8,color:"#fff",background:"#08234a",padding:"4px 10px",borderRadius:8}}>YouTube</span>
                         <span className="rm-video-play" aria-hidden="true">
                           ▶
                         </span>

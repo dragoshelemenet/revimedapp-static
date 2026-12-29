@@ -4191,3 +4191,34 @@ details summary::-webkit-details-marker {
   width: min(860px, calc(100% - 28px)) !important;
   margin-inline: auto !important;
 }
+
+/* Privacy controls are also available on the notice and in the footer. */
+.rm-footer-legal { flex-wrap: wrap; }
+.rm-privacy-settings {
+  color: #15557e; background: transparent; padding: 6px 0; border: 0;
+  cursor: pointer; font: inherit; font-weight: 600; text-decoration: underline;
+  text-underline-offset: .2em; text-align: left; overflow-wrap: anywhere;
+}
+.rm-privacy-banner {
+  position: fixed; inset-inline: 0; bottom: max(14px, env(safe-area-inset-bottom));
+  box-sizing: border-box; margin-inline: auto; width: min(1050px, calc(100% - 28px));
+  z-index: 99995; max-height: 65dvh; overflow-y: auto;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px;
+  padding: 20px 24px; background: #f7fcff; color: #153655;
+  border: 1px solid #bddded; border-radius: 20px; box-shadow: 0 10px 40px #08234a29;
+  font-size: 15px; line-height: 1.45; overflow-wrap: anywhere;
+}
+.rm-privacy-banner > div:first-child { flex: 1 1 470px; min-width: 0; }
+.rm-privacy-banner strong { font-size: 17px; color: #08234a; }
+.rm-privacy-banner p { margin: 4px 0 0; font: inherit; color: inherit; }
+.rm-privacy-banner a { color: #005b94; font-weight: 600; text-decoration: underline; }
+.rm-privacy-actions { display: flex; gap: 8px; flex: 1 1 322px; }
+.rm-privacy-banner button {
+  flex: 1; cursor: pointer; font: inherit; font-weight: 600; min-width: 0;
+  min-height: 44px; padding: 8px 10px; border-radius: 12px;
+  color: #07517a; background: #fff; border: 1px solid #1877a7;
+}
+.rm-privacy-banner button:hover, .rm-privacy-banner button:focus-visible { background: #e2f4ff; }
+@media (max-width: 600px) {
+  .rm-privacy-banner { padding: 15px; gap: 12px; font-size: 14px; }
+}

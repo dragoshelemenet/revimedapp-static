@@ -23,6 +23,11 @@ for(const file of walk('out').filter(f=>f.endsWith('.html'))){
   if(!existsSync(dest)&&!existsSync(path.join(dest,'index.html'))&&!existsSync(dest+'.html'))errors.push(file+': missing '+url);
  }
 
+ // Do not load analytics scripts or video previews when a medical page opens.
+ if (!html.includes('rm-privacy-settings')) errors.push('Missing privacy settings: '+file);
+ if (/<(?:script|iframe|img)\b[^>]*\bsrc="https?:\/\/(?:i\.ytimg\.com|[^/"]*(?:clarity\.ms|facebook\.net|google-analytics\.com|googletagmanager\.com|doubleclick\.net))/i.test(html)) errors.push('Automatic third-party request: '+file);
+ if (file.endsWith('/cookies/index.html') && (!html.includes('revimed_pulse_choice_v3') || !html.includes('195/2024') || html.includes('133/2011'))) errors.push('Privacy notice mismatch: '+file);
+
  // Permanent Zero-Legal-Risk Guardrails
  if (html.includes('www.youtube.com/embed/') || html.includes('img.icons8.com')) errors.push('Legal/privacy risk (use youtube-nocookie.com/embed/ and local SVG icons): ' + file);
  if (/1pic\.jpg|mediskrin|медискрин|медіскрін|medic internist|psihoterapeut/i.test(html)) errors.push('Legal/scope risk (deleted service or photo found): ' + file);

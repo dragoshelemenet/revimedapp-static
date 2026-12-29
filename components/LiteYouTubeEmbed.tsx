@@ -14,7 +14,7 @@ export default function LiteYouTubeEmbed({
   priority?: boolean;
 }) {
   const [playing, setPlaying] = useState(false);
-  const thumbWebp = `https://i.ytimg.com/vi_webp/${videoId}/hqdefault.webp`;
+  const thumbWebp = "/images/medical-bg.webp";
 
   return (
     <div
@@ -34,7 +34,7 @@ export default function LiteYouTubeEmbed({
           src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`}
           title={title}
           allow="accelerometer, autoplay, clipboard-write, encrypted-media, gyroscope, picture-in-picture, web-share"
-          referrerPolicy="strict-origin-when-cross-origin"
+          referrerPolicy="origin"
           allowFullScreen
           style={{ width: "100%", height: "100%", border: 0, display: "block" }}
         />
@@ -42,7 +42,7 @@ export default function LiteYouTubeEmbed({
         <button
           type="button"
           onClick={() => setPlaying(true)}
-          aria-label={`${playLabel}: ${title}`}
+          aria-label={`${playLabel} YouTube: ${title}`}
           style={{
             position: "relative",
             width: "100%",
@@ -93,6 +93,7 @@ export default function LiteYouTubeEmbed({
             >
               ▶
             </span>
+            <span style={{position:"absolute",bottom:12,color:"#fff",background:"#08234a",padding:"4px 10px",borderRadius:8}}>YouTube</span>
           </span>
         </button>
       )}
