@@ -11,7 +11,8 @@ const copy = {
     contact: "Pentru întrebări privind datele personale sau pentru retragerea unei fotografii, contactați clinica",
     links: ["Termeni și condiții", "Întrebări frecvente", "Contact", "Depunerea unei plângeri la CNPDCP"],
     sections: [
-      ["Vizita pe site", "Pentru a afișa paginile și a proteja site-ul, infrastructura de găzduire primește adresa IP, adresa solicitată și date tehnice despre browser. Nu este necesar un cont. Site-ul nu înregistrează sesiunile și nu încarcă pixeli publicitari."],
+      ["Vizita pe site", "Pentru a afișa paginile și a proteja site-ul, infrastructura de găzduire primește adresa IP, adresa solicitată și date tehnice despre browser. Nu este necesar un cont. Site-ul nu înregistrează sesiunile și nu încarcă pixeli publicitari.",
+       "DigitalOcean găzduiește site-ul. Pentru a identifica traficul automat, Cloudflare poate seta cookie-ul de securitate __cf_bm chiar dacă refuzați statisticile. Acesta expiră după 30 de minute de inactivitate. Cloudflare poate prelucra datele tehnice și în alte țări, inclusiv în SUA."],
       ["Ce date primește Pulse", "Numai dacă acceptați statisticile, la încărcarea site-ului trimitem serviciului Pulse de pe wsod.cloud un semnal de vizită cu identificatorul site-ului și confirmarea acordului. Nu trimitem adresa paginii, căutările, sursa vizitei, butoanele apăsate sau rezultatele testelor. Pe paginile de aplicații nu trimitem nici acest semnal.",
        "Conexiunea implică prelucrarea adresei IP și a datelor de browser. Pentru a diferenția vizitele, Pulse calculează un identificator pseudonim care se schimbă zilnic. Raportul poate include dispozitivul, limba și localizarea aproximativă, dacă este disponibilă. Raportul activ acoperă 45 de zile. Această perioadă nu indică termenul de ștergere a arhivelor."],
       ["Acordul și retragerea lui", "Browserul păstrează alegerea și data în memoria locală sub cheia revimed_pulse_choice_v3. Opțiunea este valabilă 180 de zile. Puteți șterge datele site-ului din browser. Pentru retragere, deschideți „Setări de confidențialitate” și selectați „Refuz statisticile”. Retragerea oprește raportările viitoare și nu afectează legalitatea prelucrării anterioare."],
@@ -25,7 +26,8 @@ const copy = {
     contact: "For privacy questions or to request the removal of a photograph, contact the clinic",
     links: ["Terms and conditions", "Frequently asked questions", "Contact", "File a complaint with the CNPDCP"],
     sections: [
-      ["Visiting the site", "To deliver pages and protect the site, the hosting infrastructure receives your IP address, the requested address and technical browser information. You do not need an account. The site does not record sessions or load advertising pixels."],
+      ["Visiting the site", "To deliver pages and protect the site, the hosting infrastructure receives your IP address, the requested address and technical browser information. You do not need an account. The site does not record sessions or load advertising pixels.",
+       "DigitalOcean hosts the site. To detect automated traffic, Cloudflare may set the security cookie __cf_bm even if you decline statistics. It expires after 30 minutes of inactivity. Cloudflare may also process technical data in other countries, including the US."],
       ["What Pulse receives", "Only if you allow statistics, the site sends a visit signal to Pulse at wsod.cloud when it loads. The signal includes the site identifier and confirmation of consent. It excludes the page address, searches, referring site, button clicks and test results. No signal is sent from the applications section.",
        "The connection involves processing your IP address and browser information. Pulse distinguishes visits using a pseudonymous identifier that changes daily. Reports may include device type, language and approximate location if available. The active report covers 45 days. This period does not specify when archives are deleted."],
       ["Your choice and withdrawal", "Your browser stores your choice and its date locally under revimed_pulse_choice_v3. The choice is valid for 180 days. You can clear site data in your browser. To withdraw consent, open “Privacy settings” and select “Decline statistics”. Withdrawal stops future reporting without affecting the lawfulness of earlier processing."],
@@ -39,7 +41,8 @@ const copy = {
     contact: "По вопросам защиты данных и удаления фотографий обратитесь в клинику",
     links: ["Условия использования", "Частые вопросы", "Контакты", "Подать жалобу в CNPDCP"],
     sections: [
-      ["Посещение сайта", "Для передачи страниц и защиты сайта серверы получают ваш IP-адрес, адрес запрошенного ресурса и технические сведения о браузере. Учётная запись не нужна. Сайт не записывает сеансы и не загружает рекламные пиксели."],
+      ["Посещение сайта", "Для передачи страниц и защиты сайта серверы получают ваш IP-адрес, адрес запрошенного ресурса и технические сведения о браузере. Учётная запись не нужна. Сайт не записывает сеансы и не загружает рекламные пиксели.",
+       "Сайт размещён на платформе DigitalOcean. Для выявления автоматических запросов Cloudflare может установить защитный файл cookie __cf_bm, даже если вы отказались от сбора статистики. Срок его действия истекает через 30 минут бездействия. Cloudflare может обрабатывать технические данные и в других странах, в том числе в США."],
       ["Какие данные получает Pulse", "Только с вашего согласия при загрузке сайта сервис Pulse на wsod.cloud получает сообщение о посещении с идентификатором сайта и подтверждением согласия. Адрес страницы, поисковые запросы, источник перехода, нажатия кнопок и результаты тестов не передаются. В разделе приложений сообщение не отправляется.",
        "При подключении обрабатываются IP-адрес и сведения о браузере. Для различения посещений Pulse формирует псевдонимный идентификатор, который меняется ежедневно. В отчёте могут указываться тип устройства, язык и примерное местоположение, если оно доступно. Текущий отчёт охватывает 45 дней. Этот период не определяет срок удаления архивов."],
       ["Согласие и его отзыв", "Браузер сохраняет ваш выбор и дату в локальном хранилище под ключом revimed_pulse_choice_v3. Выбор действует 180 дней. Данные сайта можно удалить в браузере. Для отзыва согласия откройте «Настройки конфиденциальности» и выберите «Не разрешать». Передача новых сведений прекратится. Отзыв не влияет на законность предыдущей обработки."],
@@ -53,7 +56,8 @@ const copy = {
     contact: "З питань захисту даних і видалення фотографій зверніться до клініки",
     links: ["Умови використання", "Часті запитання", "Контакти", "Подати скаргу до CNPDCP"],
     sections: [
-      ["Відвідування сайту", "Для передавання сторінок і захисту сайту сервери отримують вашу IP-адресу, адресу запитаного ресурсу та технічні відомості про браузер. Обліковий запис не потрібен. Сайт не записує сеанси й не завантажує рекламні пікселі."],
+      ["Відвідування сайту", "Для передавання сторінок і захисту сайту сервери отримують вашу IP-адресу, адресу запитаного ресурсу та технічні відомості про браузер. Обліковий запис не потрібен. Сайт не записує сеанси й не завантажує рекламні пікселі.",
+       "Сайт розміщено на платформі DigitalOcean. Для виявлення автоматичних запитів Cloudflare може встановити захисний файл cookie __cf_bm, навіть якщо ви відмовилися від збору статистики. Строк його дії спливає через 30 хвилин бездіяльності. Cloudflare може обробляти технічні дані й в інших країнах, зокрема у США."],
       ["Які дані отримує Pulse", "Лише за вашою згодою під час завантаження сайту сервіс Pulse на wsod.cloud отримує повідомлення про відвідування з ідентифікатором сайту та підтвердженням згоди. Адресу сторінки, пошукові запити, джерело переходу, натискання кнопок і результати тестів не передаємо. У розділі застосунків повідомлення не надсилається.",
        "Під час з’єднання обробляються IP-адреса й відомості про браузер. Щоб розрізняти відвідування, Pulse формує псевдонімний ідентифікатор, який змінюється щодня. Звіт може містити тип пристрою, мову й приблизне місцеперебування, якщо ці дані доступні. Поточний звіт охоплює 45 днів. Цей період не визначає строку видалення архівів."],
       ["Згода та її відкликання", "Браузер зберігає ваш вибір і дату в локальному сховищі за ключем revimed_pulse_choice_v3. Вибір діє 180 днів. Дані сайту можна видалити в браузері. Щоб відкликати згоду, відкрийте «Налаштування конфіденційності» й виберіть «Не дозволяти». Передавання нових відомостей припиниться. Відкликання не впливає на законність попередньої обробки."],
@@ -100,6 +104,11 @@ export default function PrivacyNotice({ lang }: { lang: Lang }) {
               {paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
             </section>
           ))}
+          <p>
+            <a href="https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/" rel="noreferrer">Cloudflare · __cf_bm ↗</a>
+            {" · "}
+            <a href="https://www.cloudflare.com/privacypolicy/" rel="noreferrer">Cloudflare · {privacyLabels[lang].policy} ↗</a>
+          </p>
           <p><a href="https://datepersonale.md/about/plingeri-si-petitii/" rel="noreferrer">{links[3]} ↗</a></p>
           <div className="rm-quick-links-bar">
             {["/termeni-si-conditii/", "/intrebari/", "/contact/"].map((url, i) =>
