@@ -99,7 +99,7 @@ export const tools = [
   slug: "revimed-yoga-tibetan",
   href: "/aplicatii/teste-si-instrumente/revimed-yoga-tibetan",
   tag: "Instrument pacient",
-  image: "/images/hero-bg.jpg",
+  image: "/images/logo.webp",
   description:
    "Aplicație de respirație ghidată cu programe pentru anxietate, somn, respirație, cardiovascular, digestiv și energie."
  },

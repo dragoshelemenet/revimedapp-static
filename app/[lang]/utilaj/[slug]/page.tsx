@@ -30,7 +30,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return makeMetadata({
     lang: safeLang,
     path: "/utilaj/" + slug,
-    title: `${item.title} (${item.category}) ${cityLabel}`,
+    title: slug === "kandadzia-kang-da-jia-lqx-2000a" ? {
+      ro: "Aparat de vibromasaj LQX-2000A",
+      en: "LQX-2000A vibration massager",
+      ru: "Вибромассажёр LQX-2000A",
+      ua: "Вібромасажер LQX-2000A"
+    }[safeLang] : `${item.title} (${item.category}) ${cityLabel}`,
     description: seo?.seoDescription || item.short,
     image: seo?.image
   });

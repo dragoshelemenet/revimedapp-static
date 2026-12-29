@@ -72,7 +72,7 @@ const fallbackApps: ManagedApp[] = [
  {
   id: "revimed-yoga-tibetan",
   slug: "revimed-yoga-tibetan",
-  image: "/images/hero-bg.jpg",
+  image: "/images/logo.webp",
   kind: "react",
   htmlPath: "/aplicatii/teste-si-instrumente/revimed-yoga-tibetan",
   position: 4,
