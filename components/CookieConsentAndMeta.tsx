@@ -111,9 +111,8 @@ export default function CookieConsentAndMeta() {
   );
 
   return (
-    <aside className="rm-privacy-banner" aria-labelledby="rm-privacy-title">
+    <aside className="rm-privacy-banner" aria-label={labels.heading}>
       <div>
-        <strong id="rm-privacy-title">{labels.heading}</strong>
         <p>{labels.description} <a href={withLang("/cookies/", lang)}>{labels.policy}</a></p>
       </div>
       <div className="rm-privacy-actions">

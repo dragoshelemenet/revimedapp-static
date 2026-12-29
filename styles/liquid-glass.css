@@ -4201,18 +4201,18 @@ details summary::-webkit-details-marker {
 }
 .rm-privacy-banner {
   position: fixed; inset-inline: 0; bottom: max(14px, env(safe-area-inset-bottom));
-  box-sizing: border-box; margin-inline: auto; width: min(1050px, calc(100% - 28px));
+  box-sizing: border-box; margin-inline: auto; width: min(682px, calc(100% - 28px));
   z-index: 99995; max-height: 65dvh; overflow-y: auto;
-  display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px;
-  padding: 20px 24px; background: #f7fcff; color: #153655;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
+  padding: 14px 16px; background: #f7fcff; color: #153655;
   border: 1px solid #bddded; border-radius: 20px; box-shadow: 0 10px 40px #08234a29;
-  font-size: 15px; line-height: 1.45; overflow-wrap: anywhere;
+  font-size: 14px; line-height: 1.45; overflow-wrap: anywhere;
 }
-.rm-privacy-banner > div:first-child { flex: 1 1 470px; min-width: 0; }
+.rm-privacy-banner > div:first-child { flex: 1 1 305px; min-width: 0; }
 .rm-privacy-banner strong { font-size: 17px; color: #08234a; }
-.rm-privacy-banner p { margin: 4px 0 0; font: inherit; color: inherit; }
+.rm-privacy-banner p { margin: 0; font: inherit; color: inherit; }
 .rm-privacy-banner a { color: #005b94; font-weight: 600; text-decoration: underline; }
-.rm-privacy-actions { display: flex; gap: 8px; flex: 1 1 322px; }
+.rm-privacy-actions { display: flex; gap: 8px; flex: 1 1 205px; }
 .rm-privacy-banner button {
   flex: 1; cursor: pointer; font: inherit; font-weight: 600; min-width: 0;
   min-height: 44px; padding: 8px 10px; border-radius: 12px;
