@@ -11,7 +11,7 @@ function walk(dir) {
   const p = path.join(dir,e.name); return e.isDirectory() ? walk(p) : e.isFile() ? [p] : [];
  });
 }
-for (const dir of ['app','components','lib','content','styles','scripts']) {
+for (const dir of ['app','components','lib','data','content','styles','scripts']) {
  for (const file of walk(dir)) hash.update(file).update(readFileSync(file));
 }
 for (const file of ['package.json', 'package-lock.json', 'next.config.mjs']) hash.update(file).update(readFileSync(file));
