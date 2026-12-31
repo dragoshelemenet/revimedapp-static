@@ -40,6 +40,7 @@ const footerText: Record<Lang, {
       tools: "Teste și Instrumente",
       contact: "Contact",
       terms: "Termeni și Condiții",
+      platform: "Despre platformă",
     }
   },
   en: {
@@ -60,6 +61,7 @@ const footerText: Record<Lang, {
       tools: "Tests & Tools",
       contact: "Contact",
       terms: "Terms & Conditions",
+      platform: "About the Platform",
     }
   },
   ru: {
@@ -80,6 +82,7 @@ const footerText: Record<Lang, {
       tools: "Тесты и инструменты",
       contact: "Контакты",
       terms: "Условия использования",
+      platform: "О платформе",
     }
   },
   ua: {
@@ -100,6 +103,7 @@ const footerText: Record<Lang, {
       tools: "Тести та інструменти",
       contact: "Контакти",
       terms: "Умови використання",
+      platform: "Про платформу",
     }
   }
 };
@@ -213,7 +217,7 @@ export default function Footer() {
             </span>
             <div className="rm-footer-legal">
               <Link href={withLang("/termeni-si-conditii", lang)}>{text.links.terms}</Link>
-              <Link href="/despre-platforma/">Despre platformă</Link>
+              <Link href={withLang("/despre-platforma/", lang)}>{text.links.platform}</Link>
               <Link href={withLang("/cookies/", lang)}>{privacyLabels[lang].policy}</Link>
               <PrivacySettings lang={lang} />
             </div>
