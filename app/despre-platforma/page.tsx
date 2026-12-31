@@ -4,7 +4,7 @@ import { JsonLd, absoluteUrl, breadcrumbJsonLd, makeMetadata, siteUrl } from "@/
 export const metadata = makeMetadata({
  lang: "ro",
  path: "/despre-platforma",
- localized: false,
+ localized: true,
  title: "Despre platforma digitală Revimed PLUS+",
  description: "Cum a fost construită platforma digitală revimed.site în 4 limbi, cu ghiduri medicale, pagini de investigații și aplicații informative pentru pacienții din Chișinău."
 });
