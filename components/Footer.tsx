@@ -202,13 +202,13 @@ export default function Footer() {
             <span>© {new Date().getFullYear()} Centrul Medical Revimed PLUS+. {text.rights}</span>
             <span className="rm-footer-credit" style={{ display: "inline-flex", alignItems: "center", gap: 4 }}>
               {lang === "en" ? (
-                <>UI/UX design, web development &amp; technical SEO by <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud: Web Architecture, UI/UX, Development &amp; Technical SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
+                <>UI/UX design, web development &amp; technical SEO by <a href="https://wsod.cloud/" target="_blank" rel="nofollow noopener" title="wsod.cloud: Web Architecture, UI/UX, Development &amp; Technical SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
               ) : lang === "ru" ? (
-                <>Дизайн UI/UX, веб-разработка и техническое SEO: <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud: Веб-архитектура, UI/UX, разработка и техническое SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
+                <>Дизайн UI/UX, веб-разработка и техническое SEO: <a href="https://wsod.cloud/" target="_blank" rel="nofollow noopener" title="wsod.cloud: Веб-архитектура, UI/UX, разработка и техническое SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
               ) : lang === "ua" ? (
-                <>Дизайн UI/UX, веб-розробка та технічне SEO: <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud: Веб-архітектура, UI/UX, розробка та технічне SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
+                <>Дизайн UI/UX, веб-розробка та технічне SEO: <a href="https://wsod.cloud/" target="_blank" rel="nofollow noopener" title="wsod.cloud: Веб-архітектура, UI/UX, розробка та технічне SEO" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
               ) : (
-                <>Design UI/UX, dezvoltare web &amp; optimizare SEO de <a href="https://wsod.cloud/" target="_blank" rel="noopener" title="wsod.cloud: Arhitectură web, UI/UX, dezvoltare &amp; SEO tehnic" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
+                <>Design UI/UX, dezvoltare web &amp; optimizare SEO de <a href="https://wsod.cloud/" target="_blank" rel="nofollow noopener" title="wsod.cloud: Arhitectură web, UI/UX, dezvoltare &amp; SEO tehnic" style={{ fontWeight: 700, color: "inherit", textDecoration: "underline" }}>wsod.cloud</a></>
               )}
             </span>
             <div className="rm-footer-legal">
