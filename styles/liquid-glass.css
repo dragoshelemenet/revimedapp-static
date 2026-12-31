@@ -4201,24 +4201,33 @@ details summary::-webkit-details-marker {
 }
 .rm-privacy-banner {
   position: fixed; inset-inline: 0; bottom: max(14px, env(safe-area-inset-bottom));
-  box-sizing: border-box; margin-inline: auto; width: min(682px, calc(100% - 28px));
+  box-sizing: border-box; margin-inline: auto; width: min(680px, calc(100% - 24px));
   z-index: 99995; max-height: 65dvh; overflow-y: auto;
-  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
-  padding: 14px 16px; background: #f7fcff; color: #153655;
-  border: 1px solid #bddded; border-radius: 20px; box-shadow: 0 10px 40px #08234a29;
-  font-size: 14px; line-height: 1.45; overflow-wrap: anywhere;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px;
+  padding: 9px 10px 9px 20px; background: rgba(247, 252, 255, 0.9); color: #153655;
+  backdrop-filter: blur(22px) saturate(160%); -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid rgba(24, 119, 167, 0.22); border-radius: 999px;
+  box-shadow: 0 14px 36px rgba(8, 35, 74, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  font-size: 12.5px; line-height: 1.4; overflow-wrap: anywhere;
 }
-.rm-privacy-banner > div:first-child { flex: 1 1 305px; min-width: 0; }
-.rm-privacy-banner strong { font-size: 17px; color: #08234a; }
+.rm-privacy-banner > div:first-child { flex: 1 1 280px; min-width: 0; }
+.rm-privacy-banner strong { font-size: 13px; color: #08234a; }
 .rm-privacy-banner p { margin: 0; font: inherit; color: inherit; }
-.rm-privacy-banner a { color: #005b94; font-weight: 600; text-decoration: underline; }
-.rm-privacy-actions { display: flex; gap: 8px; flex: 1 1 205px; }
+.rm-privacy-banner a { color: #005b94; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.rm-privacy-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; margin-left: auto; }
 .rm-privacy-banner button {
-  flex: 1; cursor: pointer; font: inherit; font-weight: 600; min-width: 0;
-  min-height: 44px; padding: 8px 10px; border-radius: 12px;
-  color: #07517a; background: #fff; border: 1px solid #1877a7;
+  display: inline-flex; align-items: center; justify-content: center;
+  cursor: pointer; font: inherit; font-weight: 600; white-space: nowrap;
+  min-height: 36px; padding: 0 15px; border-radius: 999px;
+  color: #07517a; background: rgba(24, 119, 167, 0.08); border: 1px solid rgba(24, 119, 167, 0.28);
+  transition: transform 0.16s ease, filter 0.18s ease;
 }
-.rm-privacy-banner button:hover, .rm-privacy-banner button:focus-visible { background: #e2f4ff; }
-@media (max-width: 600px) {
-  .rm-privacy-banner { padding: 15px; gap: 12px; font-size: 14px; }
+.rm-privacy-banner button:last-child {
+  background: linear-gradient(180deg, #0d82bd, #075985);
+  border-color: transparent; color: #ffffff; font-weight: 700;
+}
+.rm-privacy-banner button:hover, .rm-privacy-banner button:focus-visible { filter: brightness(1.07); transform: translateY(-1px); }
+@media (max-width: 680px) {
+  .rm-privacy-banner { padding: 12px 14px; gap: 10px; border-radius: 18px; }
+  .rm-privacy-actions { width: 100%; justify-content: flex-end; }
 }
