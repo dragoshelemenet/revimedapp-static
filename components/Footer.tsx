@@ -213,6 +213,7 @@ export default function Footer() {
             </span>
             <div className="rm-footer-legal">
               <Link href={withLang("/termeni-si-conditii", lang)}>{text.links.terms}</Link>
+              <Link href="/despre-platforma/">Despre platformă</Link>
               <Link href={withLang("/cookies/", lang)}>{privacyLabels[lang].policy}</Link>
               <PrivacySettings lang={lang} />
             </div>
