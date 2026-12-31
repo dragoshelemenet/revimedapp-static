@@ -131,11 +131,53 @@ const aiCrawlers = [
 await writeFile(
   path.join(output, 'robots.txt'),
   [
+    `# Centrul Medical Revimed PLUS+ (${origin}) — AI & Search Crawler Notice`,
+    '# For a clean, low-token Markdown sitemap of all public pages (RO/RU/EN/UA):',
+    `#   ${new URL('/llm-sitemap.md', origin).href}`,
+    `# Summary: ${new URL('/llms.txt', origin).href}`,
+    `# Full catalog: ${new URL('/llms-full.txt', origin).href}`,
+    `# Standard XML sitemap: ${new URL('/sitemap.xml', origin).href}`,
+    '',
     ...aiCrawlers.flatMap((ua) => [`User-agent: ${ua}`, 'Allow: /', '']),
     `Sitemap: ${new URL('/sitemap.xml', origin).href}`,
     ''
   ].join('\n')
 );
+
+// Generate clean, low-token Markdown sitemap for LLMs (llm-sitemap.md)
+const llmGroups = new Map();
+for (const u of urls) {
+  const parts = new URL(u).pathname.split('/').filter(Boolean);
+  let group = 'RO — Home';
+  if (parts.length > 0) {
+    if (['ru', 'en', 'ua', 'uk'].includes(parts[0])) {
+      group = parts.length > 1 ? `${parts[0].toUpperCase()} — /${parts[1]}` : `${parts[0].toUpperCase()} — Home`;
+    } else {
+      group = `RO — /${parts[0]}`;
+    }
+  }
+  if (!llmGroups.has(group)) llmGroups.set(group, []);
+  llmGroups.get(group).push(u);
+}
+const llmSitemapLines = [
+  '# Centrul Medical Revimed PLUS+ (revimed.site) — LLM Markdown Sitemap',
+  '',
+  `> Clean, low-token Markdown index of all public indexable pages on ${origin} (RO / RU / EN / UA).`,
+  `> Summary: ${new URL('/llms.txt', origin).href} | Full context: ${new URL('/llms-full.txt', origin).href}`,
+  `> Total URLs indexed: ${urls.length}`,
+  ''
+];
+for (const group of [...llmGroups.keys()].sort()) {
+  const list = [...llmGroups.get(group)].sort();
+  llmSitemapLines.push(`## ${group} (${list.length})`);
+  for (const u of list) {
+    const m = pageMetaMap.get(u);
+    const label = (m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
+    llmSitemapLines.push(`- [${label}](${u})`);
+  }
+  llmSitemapLines.push('');
+}
+await writeFile(path.join(output, 'llm-sitemap.md'), llmSitemapLines.join('\n'));
 
 // Categorize all exported URLs dynamically so llms.txt, llms-full.txt, and feed.xml never miss a single new page
 const roLocalUrls = urls.filter((u) => /^\/[a-z0-9-]+-chisinau\/$/.test(new URL(u).pathname));
@@ -366,4 +408,4 @@ const rssXml = [
 
 await writeFile(path.join(output, 'feed.xml'), rssXml);
 
-console.log(`Generated sitemap.xml (${urls.length} URLs), robots.txt (${aiCrawlers.length} AI/search crawlers), llms.txt, llms-full.txt, and feed.xml (${feedUrls.length} items) from the static export.`);
+console.log(`Generated sitemap.xml (${urls.length} URLs), llm-sitemap.md (${urls.length} URLs), robots.txt (${aiCrawlers.length} AI/search crawlers), llms.txt, llms-full.txt, and feed.xml (${feedUrls.length} items) from the static export.`);
