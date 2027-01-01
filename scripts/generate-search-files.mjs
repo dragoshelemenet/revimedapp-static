@@ -23,6 +23,29 @@ const stripTags = (html) => String(html || '')
   .replace(/\s+/g, ' ')
   .trim();
 
+// Keep the clinic's own language and visible tariff qualifications. No widgets or reviews.
+const { parse } = (await import('next/dist/compiled/node-html-parser/index.js')).default;
+function markdownPage(html, meta) {
+  const root = parse(html);
+  const main = root.querySelector('main');
+  const notice = root.querySelector('.rm-footer-disclaimer')?.text.trim();
+  if (!notice?.includes('112')) throw new Error('Missing clinic notice on ' + meta.route);
+  const lines = [];
+  if (main) {
+    main.querySelectorAll('script,style,noscript,svg,nav,form,iframe,template,footer,blockquote,.crumb,.testimonialBand,[hidden],[aria-hidden=true],[class*=testimonial],[class*=review],[class*=Review]').forEach(n => n.remove());
+    const seen = new Set([meta.h1]);
+    for (const el of main.querySelectorAll('h2,h3,h4,p,summary,li,dt,dd,tr,figcaption')) {
+      if (el.querySelector('p,h2,h3,h4,li,tr')) continue;
+      const text = (el.tagName === 'TR' ? el.querySelectorAll('th,td').map(c=>c.text.trim()).join(' · ') : el.text).replace(/\s+/gu,' ').trim();
+      if (!text || seen.has(text) || /^(Recenzii reale|Отзывы пациентов).*Google Maps/i.test(text)) continue;
+      seen.add(text);
+      lines.push((/^H|^SUMMARY/.test(el.tagName) ? '### ' : el.tagName === 'LI' ? '- ' : '') + text);
+    }
+  }
+  if (!lines.length && meta.description) lines.push(meta.description);
+  return { notice, lines };
+}
+
 const pageMetaMap = new Map();
 
 async function indexPages(directory) {
@@ -62,6 +85,8 @@ async function indexPages(directory) {
         citable: stripTags(citableMatch?.[1] || '')
       });
 
+      const meta = pageMetaMap.get(pageUrl);
+      meta.markdown = markdownPage(html,meta);
       pages.push(pageUrl);
     }
   }
@@ -134,6 +159,7 @@ await writeFile(
     `# Centrul Medical Revimed PLUS+ (${origin}) — AI & Search Crawler Notice`,
     '# For a clean, low-token Markdown sitemap of all public pages (RO/RU/EN/UA):',
     `#   ${new URL('/llm-sitemap.md', origin).href}`,
+    `# Page content: ${new URL('/llm-content.md', origin).href}`,
     `# Summary: ${new URL('/llms.txt', origin).href}`,
     `# Full catalog: ${new URL('/llms-full.txt', origin).href}`,
     `# Standard XML sitemap: ${new URL('/sitemap.xml', origin).href}`,
@@ -163,6 +189,7 @@ const llmSitemapLines = [
   '# Centrul Medical Revimed PLUS+ (revimed.site) — LLM Markdown Sitemap',
   '',
   `> Clean, low-token Markdown index of all public indexable pages on ${origin} (RO / RU / EN / UA).`,
+  `> Page content: ${new URL('/llm-content.md', origin).href}`,
   `> Summary: ${new URL('/llms.txt', origin).href} | Full context: ${new URL('/llms-full.txt', origin).href}`,
   `> Total URLs indexed: ${urls.length}`,
   ''
@@ -178,6 +205,22 @@ for (const group of [...llmGroups.keys()].sort()) {
   llmSitemapLines.push('');
 }
 await writeFile(path.join(output, 'llm-sitemap.md'), llmSitemapLines.join('\n'));
+
+const mirror = ['# Centrul Medical Revimed PLUS+', new URL('/llm-sitemap.md', origin).href];
+for (const language of ['ro','ru','en','uk']) {
+  const local = urls.filter(u => pageMetaMap.get(u).lang === language);
+  if (!local.length) throw new Error('Missing language ' + language);
+  mirror.push('## ' + language.toUpperCase(), pageMetaMap.get(local[0]).markdown.notice);
+  for (const u of local) {
+    const m = pageMetaMap.get(u);
+    mirror.push('### ' + (m.h1 || m.title), u, ...m.markdown.lines.map(line=>line.replace(/^### /,'#### ')));
+  }
+}
+const markdown = mirror.join('\n\n')+'\n';
+if (/<(?:script|iframe|style|div|span)\b|mediskrin|psihoterapeut|medic internist|\d\s*(?:mg|ml|g|мг|мл)\s*\/\s*(?:zi|day|день|добу)|garantăm vindecarea|cel mai bun neurolog|самый лучший/i.test(markdown)) {
+  throw new Error('Review Markdown before publication');
+}
+await writeFile(path.join(output, 'llm-content.md'), markdown);
 
 // Categorize all exported URLs dynamically so llms.txt, llms-full.txt, and feed.xml never miss a single new page
 const roLocalUrls = urls.filter((u) => /^\/[a-z0-9-]+-chisinau\/$/.test(new URL(u).pathname));
