@@ -18,7 +18,19 @@ export default function Header() {
  const currentCleanPath = cleanPath(pathname);
  const close = () => setOpen(false);
  const languageHref = (target: Lang) => {
-  if (currentCleanPath === "/_not-found" || currentCleanPath === "/404") return withLang("/", target);  if (target === lang) return pathname;  if (currentCleanPath === "/neurolog-chisinau" || currentCleanPath === "/nevrolog-kishinev") {
+  if (currentCleanPath === "/_not-found" || currentCleanPath === "/404") return withLang("/", target);
+  if (currentCleanPath === "/contact-us") return withLang("/contact", target);
+  if ([
+    "/blog/nevropatolog-kishinev-nevrolog-prostoe-obyasnenie",
+    "/blog/otonevrolog-kishinev-golovokruzhenie-ravnovesie",
+    "/blog/terapevt-kishinev-kogda-nuzhna-meditsinskaya-otsenka",
+    "/blog/neuropathologist-chisinau-neurologist-simple-explanation",
+    "/blog/dizziness-stress-anxiety-feeling-faint-salt-sugar",
+    "/blog/neurologist-chisinau-individual-treatment"
+  ].includes(currentCleanPath)) return withLang("/blog", target);
+  
+  if (target === lang) return pathname;
+  if (currentCleanPath === "/neurolog-chisinau" || currentCleanPath === "/nevrolog-kishinev") {
     if (target === "ro") return "/neurolog-chisinau";
     if (target === "ru") return "/ru/nevrolog-kishinev";
     return withLang("/servicii/consultatii-neurologice", target);
@@ -59,7 +71,8 @@ export default function Header() {
     ["/diagnostic-amp-chisinau", "/diagnostika-amp-kishinev", "/utilaj/aparat-amp"],
     ["/reoencefalografie-chisinau", "/reoentsefalografiya-kishinev", "/utilaj/rheotest"],
     ["/kinetoterapie-chisinau", "/kinezoterapiya-kishinev", "/servicii/fizioterapie-si-reabilitare"],
-    ["/acupunctura-reflexoterapie-chisinau", "/igloukalyvanie-kishinev", "/servicii"],    ["/electroforeza-amplipuls-chisinau", "/elektroforez-amplipuls-kishinev", "/servicii/fizioterapie-si-reabilitare"],
+    ["/acupunctura-reflexoterapie-chisinau", "/igloukalyvanie-kishinev", "/servicii"],
+    ["/electroforeza-amplipuls-chisinau", "/elektroforez-amplipuls-kishinev", "/servicii/fizioterapie-si-reabilitare"],
     ["/nevralgie-neuropatie-chisinau", "/nevralgiya-neyropatiya-kishinev", "/servicii/consultatii-neurologice"],
     ["/epilepsie-convulsii-chisinau", "/epilepsiya-kishinev", "/servicii/consultatii-neurologice"],
     ["/electrosomn-chisinau", "/elektroson-kishinev", "/utilaj/electrosomn-3"],
@@ -146,7 +159,8 @@ export default function Header() {
       if (target === "ru") return `/ru${ruRoute}`;
       return withLang(fallback, target);
     }
-  }  // Article slugs differ by language; use the translated listing until pairs are curated.
+  }
+  // Article slugs differ by language; use the translated listing until pairs are curated.
   if (currentCleanPath.startsWith("/blog/")) return withLang("/blog/" + getTranslatedBlogSlug(currentCleanPath.split("/")[2], target), target);
   return withLang(currentCleanPath, target);
  };

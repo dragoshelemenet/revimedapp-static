@@ -5,7 +5,7 @@ export const metadata = makeMetadata({
  lang: "ro",
  path: "/",
  title: "Centru Medical Ciocana, Chișinău: Neurologie",
- description: "Centru medical în Ciocana, Chișinău (Str. Mircea cel Bătrân 13/2): consultații de neurologie și neurochirurgie, EEG și fizioterapie. Tarifele sunt orientative și se confirmă la programare."
+ description: "Centru medical în Ciocana, Chișinău (Mircea cel Bătrân 13/2): Dr. Igor Revenco, neurologie, neurochirurgie, EEG și fizioterapie. Tel: 022 60 50 60."
 });
 
 export const dynamic = "force-static";

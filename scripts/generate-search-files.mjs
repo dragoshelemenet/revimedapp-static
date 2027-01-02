@@ -1,3 +1,5 @@
+import { existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import nextEnv from '@next/env';
@@ -119,12 +121,43 @@ for (const url of urls) {
   } catch {}
 }
 
-const lastmod = new Date().toISOString().slice(0, 10);
+const lastmodsPath = path.resolve('data/sitemap-lastmods.json');
+let storedLastmods = {};
+if (existsSync(lastmodsPath)) {
+  try { storedLastmods = JSON.parse(await readFile(lastmodsPath, 'utf8')); } catch {}
+}
+const todayIso = new Date().toISOString().slice(0, 10);
+const nextLastmods = {};
+const pageLastmodMap = new Map();
+for (const url of urls) {
+  const p = new URL(url).pathname;
+  const htmlFile = path.join(output, p === '/' ? 'index.html' : path.join(p, 'index.html'));
+  let lm = storedLastmods[p]?.lastmod || todayIso;
+  try {
+    const h = await readFile(htmlFile, 'utf8');
+    const root = parse(h);
+    const title = root.querySelector('title')?.text?.trim() || '';
+    const desc = root.querySelector('meta[name="description"]')?.getAttribute('content') || '';
+    const mainText = root.querySelector('main')?.text?.replace(/\s+/g, ' ').trim() || '';
+    const hash = createHash('sha256').update(`${title}\n${desc}\n${mainText}`).digest('hex').slice(0, 16);
+    if (storedLastmods[p]?.hash === hash && storedLastmods[p]?.lastmod) {
+      lm = storedLastmods[p].lastmod;
+    } else {
+      lm = todayIso;
+    }
+    nextLastmods[p] = { lastmod: lm, hash };
+  } catch {}
+  pageLastmodMap.set(url, lm);
+}
+if (process.env.UPDATE_LASTMODS === '1') {
+  await writeFile(lastmodsPath, JSON.stringify(nextLastmods, null, 2) + '\n');
+}
+
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
   + urls.map((url) => {
     const imgs = pageImageMap.get(url) || [];
     const imgXml = imgs.map((img) => `<image:image><image:loc>${escapeXml(img.loc)}</image:loc></image:image>`).join('');
-    return `  <url><loc>${escapeXml(url)}</loc><lastmod>${lastmod}</lastmod>${imgXml}</url>`;
+    return `  <url><loc>${escapeXml(url)}</loc><lastmod>${pageLastmodMap.get(url) || todayIso}</lastmod>${imgXml}</url>`;
   }).join('\n') + '\n</urlset>\n';
 await writeFile(path.join(output, 'sitemap.xml'), xml);
 

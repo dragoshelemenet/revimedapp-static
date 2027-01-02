@@ -1654,12 +1654,19 @@ export function BlogTemplate({ lang }: { lang: Lang }) {
   );
 }
 
+const OFF_TOPIC_BLOG_SLUGS = new Set([
+ "cum-reducem-riscul-de-cancer", "how-to-reduce-cancer-risk", "kak-snizit-risk-raka", "yak-znyzyty-ryzyk-raku",
+ "7-alimente-sanatoase-pentru-energie-digestie-si-metabolism", "7-healthy-foods-for-energy-digestion-and-metabolism", "7-poleznyh-produktov-dlya-energii-pishchevareniya-i-metabolizma", "7-korysnyh-produktiv-dlya-energiyi-travlennya-i-metabolizmu",
+ "protocol-reducerea-expunerii-la-micro-si-nanoplastice", "practical-protocol-reducing-exposure-to-micro-and-nanoplastics", "prakticheskiy-protokol-snizhenie-vozdeystviya-mikro-i-nanoplastika", "praktychnyi-protokol-zmenshennia-vplyvu-mikro-ta-nanoplastyku"
+]);
+
 export function BlogPostTemplate({ lang, slug }: { lang: Lang; slug: string }) {
  const text = t(lang);
  const post = getStaticPostBySlug(slug, lang as Lang);
  if (!post) return null;
  const postPath = withLang(`/blog/${post.slug}/`, lang);
  const blogPath = `${withLang("/blog", lang)}/`;
+ const isOffTopicPost = OFF_TOPIC_BLOG_SLUGS.has(post.slug) || OFF_TOPIC_BLOG_SLUGS.has(slug);
 
  return (
   <>
@@ -1683,33 +1690,37 @@ export function BlogPostTemplate({ lang, slug }: { lang: Lang; slug: string }) {
     datePublished: "2026-11-21",
     dateModified: "2026-11-23",
     image: post.image.startsWith("http") ? post.image : absoluteUrl(post.image),
-    author: {
-     "@type": "Physician",
-     "@id": `${site.url}/dr-igor-revenco/#physician`,
-     name: "Dr. Igor Revenco",
-     url: absoluteUrl(withLang("/dr-igor-revenco/", lang))
-    },
-    reviewedBy: {
-     "@type": "Physician",
-     "@id": `${site.url}/dr-igor-revenco/#physician`,
-     name: "Dr. Igor Revenco"
-    },
-    citation: [
-     {
-      "@type": "ScholarlyArticle",
-      name: "Semnificația modificărilor neuroendocrine (TSH, T3, T4, cortizol) în traumatismul craniocerebral: Monografie (USMF, 158 p.)",
-      datePublished: "2022",
-      url: "https://doi.org/10.5281/zenodo.24532588",
-      author: { "@id": `${site.url}/dr-igor-revenco/#physician`, "@type": "Person", name: "Dr. Igor Revenco" }
+    ...(isOffTopicPost ? {
+     author: { "@id": `${site.url}/#medical-clinic`, "@type": "MedicalClinic", name: site.name, url: site.url }
+    } : {
+     author: {
+      "@type": "Physician",
+      "@id": `${site.url}/dr-igor-revenco/#physician`,
+      name: "Dr. Igor Revenco",
+      url: absoluteUrl(withLang("/dr-igor-revenco/", lang))
      },
-     {
-      "@type": "ScholarlyArticle",
-      name: "Trauma craniocerebrală la copii: teste radioimunologice (USMF / IBN)",
-      datePublished: "2023",
-      url: "https://ibn.idsi.md/vizualizare_articol/194511",
-      author: { "@id": `${site.url}/dr-igor-revenco/#physician`, "@type": "Person", name: "Dr. Igor Revenco" }
-     }
-    ],
+     reviewedBy: {
+      "@type": "Physician",
+      "@id": `${site.url}/dr-igor-revenco/#physician`,
+      name: "Dr. Igor Revenco"
+     },
+     citation: [
+      {
+       "@type": "ScholarlyArticle",
+       name: "Semnificația modificărilor neuroendocrine (TSH, T3, T4, cortizol) în traumatismul craniocerebral: Monografie (USMF, 158 p.)",
+       datePublished: "2022",
+       url: "https://doi.org/10.5281/zenodo.24532588",
+       author: { "@id": `${site.url}/dr-igor-revenco/#physician`, "@type": "Person", name: "Dr. Igor Revenco" }
+      },
+      {
+       "@type": "ScholarlyArticle",
+       name: "Trauma craniocerebrală la copii: teste radioimunologice (USMF / IBN)",
+       datePublished: "2023",
+       url: "https://ibn.idsi.md/vizualizare_articol/194511",
+       author: { "@id": `${site.url}/dr-igor-revenco/#physician`, "@type": "Person", name: "Dr. Igor Revenco" }
+      }
+     ]
+    }),
     publisher: { "@id": `${site.url}/#medical-clinic`, "@type": "MedicalClinic", name: site.name, url: site.url }
    }} />
    <PageHeading>
