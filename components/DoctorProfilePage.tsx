@@ -479,6 +479,21 @@ export default function DoctorProfilePage({ lang = "ro" }: { lang?: Lang }) {
       "https://doi.org/10.5281/zenodo.24532588",
       "https://www.youtube.com/@revimedpluschisinau"
     ],
+    subjectOf: [
+      {
+        "@type": "NewsArticle",
+        name: "Copilul clipește des sau face mișcări repetitive? Cum recunoști un tic nervos și când să ceri ajutor",
+        publisher: { "@type": "Organization", name: "SuntParinte.md" },
+        url: "https://suntparinte.md/copilul-clipeste-des-sau-face-miscari-repetitive-cum-recunosti-un-tic-nervos-si-cand-sa-ceri-ajutor/"
+      },
+      {
+        "@type": "Article",
+        name: "Programul din weekend al primei ediții a Festivalului Heartfulness",
+        datePublished: "2016-05-14",
+        publisher: { "@type": "Organization", name: "Moldova.org" },
+        url: "https://www.moldova.org/programul-din-weekend-al-primei-editii-festivalului-heartfulness/"
+      }
+    ],
     telephone: [site.phone, site.phone2],
     address: {
       "@type": "PostalAddress",
@@ -864,6 +879,61 @@ export default function DoctorProfilePage({ lang = "ro" }: { lang?: Lang }) {
                 </span>
               </div>
             </div>
+          </section>
+
+          <section className="rm-doc-glass-block" data-glass-card>
+            <h2>
+              {lang === "ru"
+                ? "Упоминания в прессе и публичные выступления"
+                : lang === "en"
+                  ? "Selected Media Mentions & Public Appearances"
+                  : lang === "ua"
+                    ? "Згадки у пресі та публічні виступи"
+                    : "Mențiuni în presă și apariții publice"}
+            </h2>
+            <p style={{ marginTop: 6, marginBottom: 12 }}>
+              {lang === "ru"
+                ? "Подборка открытых материалов в СМИ Республики Молдова с комментариями и участием д-ра Игоря Ревенко:"
+                : lang === "en"
+                  ? "A few public articles and events in Moldova featuring commentary or participation by Dr. Igor Revenco:"
+                  : lang === "ua"
+                    ? "Добірка відкритих матеріалів у ЗМІ Республіки Молдова з коментарями та участю д-ра Ігоря Ревенка:"
+                    : "Câteva articole și evenimente publice din Republica Moldova cu explicații sau participarea Dr. Igor Revenco:"}
+            </p>
+            <ul>
+              <li>
+                <a
+                  href="https://suntparinte.md/copilul-clipeste-des-sau-face-miscari-repetitive-cum-recunosti-un-tic-nervos-si-cand-sa-ceri-ajutor/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <strong>SuntParinte.md</strong> (2025) ↗
+                </a>
+                {lang === "ru"
+                  ? ": комментарий о нервных тиках у детей и признаках, когда стоит обратиться к врачу."
+                  : lang === "en"
+                    ? ": commentary on nervous tics in children and signs for when to consult a doctor."
+                    : lang === "ua"
+                      ? ": коментар про нервові тики у дітей та ознаки, коли варто звернутися до лікаря."
+                      : ": explicații despre ticurile nervoase la copii și semnele pentru care merită cerut sfatul medicului."}
+              </li>
+              <li>
+                <a
+                  href="https://www.moldova.org/programul-din-weekend-al-primei-editii-festivalului-heartfulness/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <strong>Moldova.org</strong> (2016) ↗
+                </a>
+                {lang === "ru"
+                  ? ": участие в программе фестиваля Heartfulness в Органном зале Кишинёва."
+                  : lang === "en"
+                    ? ": speaker listing at the Heartfulness Festival at Chișinău Organ Hall."
+                    : lang === "ua"
+                      ? ": участь у програмі фестивалю Heartfulness в Органному залі Кишинева."
+                      : ": participare ca vorbitor la Festivalul Heartfulness, Sala cu Orgă din Chișinău."}
+              </li>
+            </ul>
           </section>
 
           <section className="rm-doc-glass-block" data-glass-card>
