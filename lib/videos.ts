@@ -4,23 +4,23 @@ export const youtubeVideos = [
   embed: "https://www.youtube-nocookie.com/embed/6GGtiONz4pE"
  },
  {
-  title: "Reabilitare Revimed PLUS+",
+  title: "Jurnal TV: Beneficiile salinei la Revimed (2014)",
   embed: "https://www.youtube-nocookie.com/embed/yW9QT_5vY9g"
  },
  {
-  title: "Video Revimed PLUS+",
+  title: "Jurnal TV (Deșteptarea): Electrosomn la Centrul Medical Revimed (2014)",
   embed: "https://www.youtube-nocookie.com/embed/GDsRT_Eit-I"
  },
  {
-  title: "Procedură Revimed PLUS+",
+  title: "Jurnal TV (Deșteptarea): Radiculită, depresie și migrenă (2014)",
   embed: "https://www.youtube-nocookie.com/embed/ru1T_-mCWRA"
  },
  {
-  title: "Centru Medical Revimed PLUS+",
+  title: "Jurnal TV (Acasă Devreme): Dr. Igor Revenco, Cromoterapia (2014)",
   embed: "https://www.youtube-nocookie.com/embed/RAt78Iwn1RU"
  },
  {
-  title: "Reabilitare și recuperare",
+  title: "Jurnal TV (Acasă Devreme): Consultație cu Dr. Igor Revenco (2013)",
   embed: "https://www.youtube-nocookie.com/embed/QRavmD7bKjw"
  }
 ];

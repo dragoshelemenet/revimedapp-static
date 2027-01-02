@@ -492,6 +492,30 @@ export default function DoctorProfilePage({ lang = "ro" }: { lang?: Lang }) {
         datePublished: "2016-05-14",
         publisher: { "@type": "Organization", name: "Moldova.org" },
         url: "https://www.moldova.org/programul-din-weekend-al-primei-editii-festivalului-heartfulness/"
+      },
+      {
+        "@type": "VideoObject",
+        name: "Jurnal TV (Acasă Devreme): Dr. Igor Revenco, Cromoterapia",
+        uploadDate: "2014-06-17",
+        publisher: { "@type": "Organization", name: "Jurnal TV" },
+        embedUrl: "https://www.youtube-nocookie.com/embed/RAt78Iwn1RU",
+        url: "https://www.youtube.com/watch?v=RAt78Iwn1RU"
+      },
+      {
+        "@type": "VideoObject",
+        name: "Jurnal TV (Deșteptarea): Electrosomn la Centrul Medical Revimed",
+        uploadDate: "2014-06-17",
+        publisher: { "@type": "Organization", name: "Jurnal TV" },
+        embedUrl: "https://www.youtube-nocookie.com/embed/GDsRT_Eit-I",
+        url: "https://www.youtube.com/watch?v=GDsRT_Eit-I"
+      },
+      {
+        "@type": "VideoObject",
+        name: "Jurnal TV (Acasă Devreme): Consultație cu Dr. Igor Revenco",
+        uploadDate: "2013-07-30",
+        publisher: { "@type": "Organization", name: "Jurnal TV" },
+        embedUrl: "https://www.youtube-nocookie.com/embed/QRavmD7bKjw",
+        url: "https://www.youtube.com/watch?v=QRavmD7bKjw"
       }
     ],
     telephone: [site.phone, site.phone2],
@@ -916,6 +940,28 @@ export default function DoctorProfilePage({ lang = "ro" }: { lang?: Lang }) {
                     : lang === "ua"
                       ? ": коментар про нервові тики у дітей та ознаки, коли варто звернутися до лікаря."
                       : ": explicații despre ticurile nervoase la copii și semnele pentru care merită cerut sfatul medicului."}
+              </li>
+              <li>
+                <Link href={withLang("/video-uri/", lang)}>
+                  <strong>Jurnal TV</strong> (Acasă Devreme &amp; Deșteptarea, 2013-2014)
+                </Link>
+                {lang === "ru"
+                  ? ": архивные телесюжеты с участием д-ра Игоря Ревенко в "
+                  : lang === "en"
+                    ? ": archive TV segments featuring Dr. Igor Revenco in the "
+                    : lang === "ua"
+                      ? ": архівні телесюжети за участю д-ра Ігоря Ревенка у "
+                      : ": reportaje TV de arhivă cu Dr. Igor Revenco, disponibile în "}
+                <Link href={withLang("/video-uri/", lang)}>
+                  {lang === "ru"
+                    ? "видеогалерее клиники"
+                    : lang === "en"
+                      ? "clinic video gallery"
+                      : lang === "ua"
+                        ? "відеогалереї клініки"
+                        : "galeria video a clinicii"}
+                </Link>
+                .
               </li>
               <li>
                 <a
