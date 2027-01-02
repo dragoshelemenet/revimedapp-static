@@ -9,7 +9,7 @@ export const metadata = makeMetadata({
  localized: false,
  alternatesLanguages: { ro: "/masaj-terapeutic-chisinau/", ru: "/ru/lechebnyy-massazh-kishinev/", "x-default": "/masaj-terapeutic-chisinau/" },
  title: "Masaj Terapeutic Chișinău (200 MDL / 60 min): Spate & Coloană",
- description: "Masaj terapeutic medical în Chișinău (Ciocana) la Revimed PLUS+: 200 MDL/60 min, masaj terapeutic profund 220 MDL, masaj cu nămol 300 MDL, combinat cu fizioterapie. 022 60 50 60."
+ description: "Masaj terapeutic medical în Chișinău (Ciocana): 200 MDL / 60 min, masaj profund 220 MDL, masaj cu nămol 300 MDL. Tel: 022 60 50 60."
 });
 
 export default function MasajTerapeuticChisinauPage() {
@@ -20,7 +20,7 @@ export default function MasajTerapeuticChisinauPage() {
    crumbLabel="Masaj Terapeutic Chișinău"
    h1="Masaj Terapeutic Medical în Chișinău, Spate, Coloană & Recuperare"
    lead="Masaj terapeutic profesional sub supraveghere medicală neurologică în Chișinău (Ciocana), ideal pentru dureri cervicale, lombare, contracturi și hernie de disc."
-   directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), masajul terapeutic (60 min) costă 200 MDL, masajul terapeutic profund 220 MDL, masajul cu nămol (60 min) 300 MDL, iar patul cu pietre de jad / vibromasajul 150 MDL/oră. Programările se fac la 022 60 50 60."
+   directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), masajul terapeutic (60 min) costă 200 MDL, masajul terapeutic profund 220 MDL, masajul cu nămol (60 min) 300 MDL, iar patul cu pietre de jad / vibromasajul 100 MDL / 30 min (tarife orientative). Programările se fac la 022 60 50 60."
    introParagraph="Spre deosebire de masajul de relaxare din saloanele cosmetice, masajul terapeutic din Revimed PLUS+ este integrat într-o clinică de neurologie și recuperare, adaptat diagnosticelor de coloană (osteocondroză, protuzii, sciatică, contracturi paravertebrale)."
    symptomsHeading="Când te ajută masajul terapeutic medical"
    symptoms={[
@@ -31,7 +31,7 @@ export default function MasajTerapeuticChisinauPage() {
 ]}
    approachHeading="Protocol combinat: masaj terapeutic + fizioterapie"
    approachParagraphs={[
-    "Rezultatele cele mai rapide apar când masajul terapeutic (200 MDL/60 min) este asociat cu fizioterapie țintită (Amplipuls, Electroforeză, Lampa Solux, 150 MDL/ședință) sau kinetoterapie.",
+    "Rezultatele cele mai rapide apar când masajul terapeutic (200 MDL/60 min) este asociat cu fizioterapie țintită (Amplipuls, Electroforeză, Lampa Solux, 100 MDL / 30 min) sau kinetoterapie.",
     "Înainte de începerea curei la pacienții cu hernie de disc sau amorțeli, Dr. Igor Revenco poate stabili exact zonele sigure și intensitatea optimă."
 ]}
    equipmentHeading="Proceduri complementare disponibile pe loc"
@@ -40,7 +40,7 @@ export default function MasajTerapeuticChisinauPage() {
         "slug": "amplipuls-5",
         "title": "Amplipuls (SMT)",
         "image": "/images/equipment/amplipuls-5.webp",
-        "desc": "Curenți analgezici și miorelaxanți pentru spate, 150 MDL/oră."
+        "desc": "Curenți analgezici și miorelaxanți pentru spate, 100 MDL / 30 min."
     },
     {
         "slug": "lampa-solux",
@@ -52,7 +52,7 @@ export default function MasajTerapeuticChisinauPage() {
         "slug": "kandadzia-kang-da-jia-lqx-2000a",
         "title": "Vibromasaj Kang Da Jia",
         "image": "/images/equipment/kandadzia-kang-da-jia-lqx-2000a.webp",
-        "desc": "Stimulare circulatorie și relaxare musculară, 150 MDL."
+        "desc": "Stimulare circulatorie și relaxare musculară, 100 MDL / 30 min."
     }
 ]}
    faqs={[

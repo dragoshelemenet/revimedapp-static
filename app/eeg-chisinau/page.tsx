@@ -53,7 +53,7 @@ export default function EegChisinauPage() {
         "slug": "electrosomn-5-es-10-5",
         "title": "Electrosomn-5",
         "image": "/images/equipment/electrosomn-5-es-10-5.webp",
-        "desc": "Neurostimulare blândă pentru somn și echilibru nervos, 150 MDL."
+        "desc": "Neurostimulare blândă pentru somn și echilibru nervos, 100 MDL / 30 min."
     }
 ]}
    faqs={[

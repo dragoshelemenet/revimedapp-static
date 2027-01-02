@@ -10,15 +10,15 @@ export const metadata = makeMetadata({
  path: "/fizioterapie-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/fizioterapie-chisinau/", ru: "/ru/fizioterapiya-kishinev/", "x-default": "/fizioterapie-chisinau/" },
- title: "Fizioterapie Chișinău (150 MDL): 25 Aparate Medicale | Revimed PLUS+",
+ title: "Fizioterapie Chișinău (100 MDL / 30 min): 25 Aparate",
  description:
-  "Fizioterapie și recuperare medicală în Chișinău (Ciocana), 150 MDL/ședință pe 25 aparate medicale: Electrosomn, Transair TES, Amplipuls, Electroforeză, masaj (200 MDL). 022 60 50 60."
+  "Fizioterapie și recuperare medicală în Chișinău (Ciocana): 25 aparate (Electrosomn, Transair TES, Amplipuls, Electroforeză), 100 MDL / 30 min. 022 60 50 60."
 });
 
 const faqs = [
  {
   q: "Cât costă o ședință de fizioterapie în Chișinău la Revimed PLUS+?",
-  a: "O ședință de fizioterapie (30 min), Electrosomn, Amplipuls (SMT) sau Electroforeză costă 150 MDL, un curs de 5 ședințe costă 750 MDL, iar 10 ședințe 1500 MDL. Masajul terapeutic (60 min) costă 200 MDL, iar tratamentul combinat electroterapie + kinetoterapie 250 MDL/oră."
+  a: "Procedurile pe aparate din lista de metode curative (Electrosomn, Amplipuls SMT, Electroforeză, Laser, Magnetoterapie) costă orientativ 100 MDL / 30 min (curs de 5 ședințe: 500 MDL, 10 ședințe: 1000 MDL). Ședința de fizioterapie sau electroterapie combinată (30 min) și electroterapia de 1 oră costă 150 MDL, masajul terapeutic (60 min) 200 MDL, iar tratamentul combinat electroterapie + kinetoterapie 250 MDL/oră."
  },
  {
   q: "Câte aparate de fizioterapie aveți în clinică?",
@@ -101,29 +101,30 @@ export default function FizioterapieChisinauPage() {
        <span className="rm-citable-date">Actualizat medical: Noiembrie 2026</span>
       </div>
       <p style={{ margin: 0 }}>
-       La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), o ședință de{" "}
-       <strong>fizioterapie (30 min), Electrosomn, Amplipuls sau Electroforeză costă 150 MDL</strong>, fizioterapia manuală
+       La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), procedurile pe aparate ({" "}
+       <strong>Electrosomn, Amplipuls, Electroforeză, Laser, Magnetoterapie</strong>) costă orientativ{" "}
+       <strong>100 MDL / 30 min</strong> (fizioterapie sau electroterapie combinată: <strong>150 MDL</strong>), fizioterapia manuală
        (45 min) <strong>180 MDL</strong>, masajul terapeutic (60 min) <strong>200 MDL</strong>, iar tratamentul combinat
        electroterapie + kinetoterapie <strong>250 MDL/oră</strong>. Clinica dispune de 25 de aparate medicale. Programări:{" "}
        <strong>022 60 50 60</strong>.
       </p>
      </aside>
 
-     <h2>Cost transparent pe curs (2026), de 2-3× mai accesibil decât media pieței</h2>
+     <h2>Tarife orientative transparente pe curs (2026)</h2>
      <div className="rm-price-advantage-grid">
       <div className="rm-price-adv-card">
-       <span className="rm-adv-tag">Ședință individuală</span>
-       <strong>150 MDL</strong>
-       <span>Fizioterapie 30 min · Electrosomn · Amplipuls · Electroforeză (față de 300-550 MDL media pieței)</span>
+       <span className="rm-adv-tag">Ședință aparat (30 min)</span>
+       <strong>100 MDL</strong>
+       <span>Electrosomn · Amplipuls · Electroforeză · Laser · Magnet (fizioterapie combinată: 150 MDL)</span>
       </div>
       <div className="rm-price-adv-card">
-       <span className="rm-adv-tag">Curs 5 ședințe</span>
-       <strong>750 MDL</strong>
+       <span className="rm-adv-tag">Curs 5 ședințe (aparat)</span>
+       <strong>500 MDL</strong>
        <span>Ideal pentru episoade acute de durere lombară, cervicală, stres sau insomnie</span>
       </div>
       <div className="rm-price-adv-card">
-       <span className="rm-adv-tag">Curs 10 ședințe</span>
-       <strong>1500 MDL</strong>
+       <span className="rm-adv-tag">Curs 10 ședințe (aparat)</span>
+       <strong>1000 MDL</strong>
        <span>Protocol complet de recuperare (hernie de disc, post-AVC, nevralgii) · Masaj 60 min: 200 MDL</span>
       </div>
      </div>
@@ -165,14 +166,14 @@ export default function FizioterapieChisinauPage() {
        </thead>
        <tbody>
         <tr>
-         <td><strong>Ședință fizioterapie (30 min)</strong></td>
-         <td><strong>150 MDL</strong></td>
-         <td>Dureri musculare, articulare, coloană</td>
+         <td><strong>Electrosomn / Amplipuls / Electroforeză (30 min)</strong></td>
+         <td><strong>100 MDL / 30 min</strong></td>
+         <td>Insomnie, stres, hernie de disc, nevralgii</td>
         </tr>
         <tr>
-         <td><strong>Electrosomn / Amplipuls / Electroforeză</strong></td>
-         <td><strong>150 MDL/oră</strong></td>
-         <td>Insomnie, stres, hernie de disc, nevralgii</td>
+         <td><strong>Ședință fizioterapie combinată (30 min) / Electroterapie (1 oră)</strong></td>
+         <td><strong>150 MDL</strong></td>
+         <td>Dureri musculare, articulare, coloană</td>
         </tr>
         <tr>
          <td>Fizioterapie manuală (45 min)</td>
@@ -217,7 +218,7 @@ export default function FizioterapieChisinauPage() {
 
      <div className="rm-quick-links-bar" style={{ marginTop: 20 }}>
       <Link href="/utilaj/" className="btn btn-outline-primary btn-sm">Catalog 25 aparate</Link>
-      <Link href="/electrosomn-chisinau/" className="btn btn-outline-primary btn-sm">Electrosomn (150 MDL)</Link>
+      <Link href="/electrosomn-chisinau/" className="btn btn-outline-primary btn-sm">Electrosomn (100 MDL)</Link>
       <Link href="/electroforeza-amplipuls-chisinau/" className="btn btn-outline-primary btn-sm">Electroforeză &amp; Amplipuls</Link>
       <Link href="/masaj-terapeutic-chisinau/" className="btn btn-outline-primary btn-sm">Masaj (200 MDL)</Link>
       <Link href="/preturi/" className="btn btn-outline-primary btn-sm">Prețuri (96 servicii)</Link>

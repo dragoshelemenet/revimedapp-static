@@ -20,7 +20,7 @@ export default function NevralgieNeuropatieChisinauPage() {
    crumbLabel="Nevralgie & Neuropatie"
    h1="Tratament Nevralgie & Neuropatie Periferică în Chișinău"
    lead="Evaluare neurologică de specialitate și fizioterapie analgezică pentru nevralgie de trigemen, nevralgie intercostală, amorțeli, furnicături și neuropatie diabetică."
-   directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), consultația neurologică pentru nevralgii și neuropatii (Dr. Igor Revenco, 35+ ani) costă 500 MDL, iar procedurile analgezice țintite (Amplipuls, Electroforeză, MDM) costă 150 MDL/ședință. Programări: 022 60 50 60."
+   directAnswer="La Centrul Medical Revimed PLUS+ din Chișinău (Ciocana, Str. Mircea cel Bătrân 13/2), consultația neurologică pentru nevralgii și neuropatii (Dr. Igor Revenco, 35+ ani) costă 500 MDL, iar procedurile analgezice țintite (Amplipuls, Electroforeză, MDM) costă orientativ 100 MDL / 30 min. Programări: 022 60 50 60."
    introParagraph="Durerea de tip „curent electric” pe față (nevralgia de trigemen), durerea în piept sau coaste (nevralgia intercostală) ori amorțeala și arsura în mâini și picioare (neuropatia periferică) necesită diagnostic neurologic exact pentru a calma nervul iritat."
    symptomsHeading="Simptome care indică nevralgie sau neuropatie"
    symptoms={[
@@ -40,13 +40,13 @@ export default function NevralgieNeuropatieChisinauPage() {
         "slug": "aparat-electroforeza-medicamentoasa",
         "title": "Electroforeză",
         "image": "/images/equipment/aparat-electroforeza-medicamentoasa.webp",
-        "desc": "Calmare locală a inflamației nervoase, 150 MDL."
+        "desc": "Calmare locală a inflamației nervoase, 100 MDL / 30 min."
     },
     {
         "slug": "amplipuls-5",
         "title": "Amplipuls (SMT)",
         "image": "/images/equipment/amplipuls-5.webp",
-        "desc": "Blocarea semnalului dureros neuropat, 150 MDL."
+        "desc": "Blocarea semnalului dureros neuropat, 100 MDL / 30 min."
     },
     {
         "slug": "mdm-101",

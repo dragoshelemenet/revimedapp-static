@@ -30,7 +30,7 @@ const faqs = [
  },
  {
   q: "Ce investigații neurologice pot face pe loc în aceeași zi?",
-  a: "În clinică sunt disponibile electroencefalografia (EEG, 1600 MDL), cartografierea cerebrală (600 MDL), reoencefalografia vasculară (REG, 500 MDL), electrospondilografia (500 MDL), analizatorul neinvaziv Biopromin AMP-Tech (117 indici, 1000 MDL) și 25 de aparate de fizioterapie (150 MDL/ședință)."
+  a: "În clinică sunt disponibile electroencefalografia (EEG, 1600 MDL), cartografierea cerebrală (600 MDL), reoencefalografia vasculară (REG, 500 MDL), electrospondilografia (500 MDL), analizatorul neinvaziv Biopromin AMP-Tech (117 indici, 1000 MDL) și 25 de aparate de fizioterapie (de la 100 MDL / 30 min)."
  },
  {
   q: "Ce trebuie să aduc la prima consultație neurologică?",
@@ -110,8 +110,8 @@ export default function NeurologChisinauPage() {
        <span>Neurochirurg (RMN/CT)</span>
       </div>
       <div className="rm-kpi-card">
-       <strong>150 MDL · 25</strong>
-       <span>Fizioterapie · aparate medicale</span>
+       <strong>100 MDL · 25</strong>
+       <span>Fizioterapie (30 min) · aparate</span>
       </div>
      </div>
 
@@ -125,7 +125,7 @@ export default function NeurologChisinauPage() {
        consultația primară la medic neurolog costă <strong>500 MDL</strong>, iar consultația repetată{" "}
        <strong>400 MDL</strong>. Evaluarea este realizată de <strong>Dr. Igor Revenco</strong> (35+ ani experiență,
        neurolog și neurochirurg consultant, membru EANS), cu diagnostic funcțional pe loc (EEG 1600 MDL, REG 500 MDL, AMP 1000 MDL)
-       și fizioterapie (150 MDL/ședință) în aceeași clinică. Programări fără trimitere: <strong>022 60 50 60</strong>.
+       și fizioterapie (de la 100 MDL / 30 min) în aceeași clinică. Programări fără trimitere: <strong>022 60 50 60</strong>.
       </p>
      </aside>
 
@@ -137,7 +137,7 @@ export default function NeurologChisinauPage() {
      <ul>
       <li><strong>Cefalee și migrene</strong>: dureri de cap frecvente, migrene cu sau fără aură, cefalee de tensiune și nevralgii faciale (trigemen)</li>
       <li><strong>Amețeli și tulburări de echilibru</strong>: vertij, senzație de instabilitate la mers, zgomote în urechi (tinitus) și tulburări de circulație cerebrală</li>
-      <li><strong>Dureri de coloană și compresii nervoase</strong>: dureri cervicale, lombare, sciatică, hernie de disc, protuzii și osteocondroză</li>
+      <li><strong>Dureri de coloană și compresii nervoase</strong>: dureri cervicale, lombare, sciatică, hernie de disc, protruzii și osteocondroză</li>
       <li><strong>Simptome senzitive și motorii</strong>: amorțeli, furnicături sau arsuri în mâini și picioare, slăbiciune musculară, polineuropatii</li>
       <li><strong>Somn, stres și sistem nervos vegetativ</strong>: insomnie cronică, epuizare nervoasă (burnout), distonie neurovegetativă și anxietate somatică</li>
       <li><strong>Epilepsie, sincope și recuperare</strong>: pierderi de cunoștință, convulsii și recuperare după AVC sau traumatisme craniene.</li>
@@ -197,9 +197,9 @@ export default function NeurologChisinauPage() {
          <td>Evaluarea circulației cerebrale (RHEOTEST)</td>
         </tr>
         <tr>
-         <td><Link href="/fizioterapie-chisinau/">Fizioterapie / Electrosomn / Amplipuls</Link></td>
-         <td>150 MDL</td>
-         <td>25 aparate medicale în clinică</td>
+         <td><Link href="/fizioterapie-chisinau/">Electrosomn / Amplipuls / Electroforeză (30 min)</Link></td>
+         <td>100 MDL / 30 min</td>
+         <td>25 aparate medicale (fizioterapie combinată: 150 MDL)</td>
         </tr>
        </tbody>
       </table>
@@ -233,7 +233,7 @@ export default function NeurologChisinauPage() {
      <div className="rm-quick-links-bar" style={{ marginTop: 20 }}>
       <Link href="/dr-igor-revenco/" className="btn btn-outline-primary btn-sm">Dr. Igor Revenco</Link>
       <Link href="/neurochirurg-chisinau/" className="btn btn-outline-primary btn-sm">Neurochirurg (500 MDL)</Link>
-      <Link href="/fizioterapie-chisinau/" className="btn btn-outline-primary btn-sm">Fizioterapie (150 MDL)</Link>
+      <Link href="/fizioterapie-chisinau/" className="btn btn-outline-primary btn-sm">Fizioterapie (de la 100 MDL)</Link>
       <Link href="/eeg-chisinau/" className="btn btn-outline-primary btn-sm">EEG Chișinău (1600 MDL)</Link>
       <Link href="/preturi/" className="btn btn-outline-primary btn-sm">Prețuri (96 servicii)</Link>
       <Link href="/contact/" className="btn btn-primary btn-sm">Programare: 022 60 50 60</Link>

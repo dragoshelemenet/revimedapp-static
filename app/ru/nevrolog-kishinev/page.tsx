@@ -30,7 +30,7 @@ const faqs = [
  },
  {
   q: "Какие обследования можно пройти прямо на месте в клинике?",
-  a: "Доступны электроэнцефалография (ЭЭГ, 1600 MDL), картирование мозга (600 MDL), реоэнцефалография (РЭГ, 500 MDL), электроспондилография (500 MDL), неинвазивный анализатор АМП (117 показателей, 1000 MDL) и 25 аппаратов физиотерапии (от 150 MDL)."
+  a: "Доступны электроэнцефалография (ЭЭГ, 1600 MDL), картирование мозга (600 MDL), реоэнцефалография (РЭГ, 500 MDL), электроспондилография (500 MDL), неинвазивный анализатор АМП (117 показателей, 1000 MDL) и 25 аппаратов физиотерапии (от 100 MDL / 30 мин)."
  },
  {
   q: "Что взять с собой на первый приём?",
@@ -103,8 +103,8 @@ export default function NevrologKishinevPage() {
        <span>Нейрохирург (разбор МРТ/КТ)</span>
       </div>
       <div className="rm-kpi-card">
-       <strong>150 MDL · 25</strong>
-       <span>Физиотерапия · аппаратов</span>
+       <strong>100 MDL · 25</strong>
+       <span>Физиотерапия (30 мин) · аппаратов</span>
       </div>
      </div>
 
@@ -117,7 +117,7 @@ export default function NevrologKishinevPage() {
        В медицинском центре Revimed PLUS+ (Кишинёв, Чеканы, ул. Мирча чел Бэтрын 13/2) первичный приём невролога стоит{" "}
        <strong>500 MDL</strong>, повторный, <strong>400 MDL</strong>, нейрохирурга, <strong>500 MDL</strong> (повторный, 400 MDL).
        Консультации ведёт <strong>д-р Игорь Ревенко</strong> (35+ лет опыта, невролог и нейрохирург-консультант, член EANS).
-       На месте доступны ЭЭГ (1600 MDL), РЭГ (500 MDL), АМП (1000 MDL) и 25 аппаратов физиотерапии (от 150 MDL).
+       На месте доступны ЭЭГ (1600 MDL), РЭГ (500 MDL), АМП (1000 MDL) и 25 аппаратов физиотерапии (от 100 MDL / 30 мин).
        Запись без направления: <strong>022 60 50 60</strong>.
       </p>
      </aside>
@@ -186,9 +186,9 @@ export default function NevrologKishinevPage() {
          <td>Оценка сосудов головного мозга (RHEOTEST)</td>
         </tr>
         <tr>
-         <td><Link href="/ru/fizioterapiya-kishinev/">Физиотерапия / Электросон / Амплипульс</Link></td>
-         <td>150 MDL</td>
-         <td>25 медицинских аппаратов в клинике</td>
+         <td><Link href="/ru/fizioterapiya-kishinev/">Электросон / Амплипульс / Электрофорез (30 мин)</Link></td>
+         <td>100 MDL / 30 мин</td>
+         <td>25 медицинских аппаратов (комбинированная физиотерапия: 150 MDL)</td>
         </tr>
        </tbody>
       </table>
@@ -216,7 +216,7 @@ export default function NevrologKishinevPage() {
      <div className="rm-quick-links-bar" style={{ marginTop: 20 }}>
       <Link href="/ru/dr-igor-revenco/" className="btn btn-outline-primary btn-sm">Д-р Игорь Ревенко</Link>
       <Link href="/ru/neyrohirurg-kishinev/" className="btn btn-outline-primary btn-sm">Нейрохирург (500 MDL)</Link>
-      <Link href="/ru/fizioterapiya-kishinev/" className="btn btn-outline-primary btn-sm">Физиотерапия (150 MDL)</Link>
+      <Link href="/ru/fizioterapiya-kishinev/" className="btn btn-outline-primary btn-sm">Физиотерапия (от 100 MDL)</Link>
       <Link href="/ru/eeg-kishinev/" className="btn btn-outline-primary btn-sm">ЭЭГ Кишинёв (1600 MDL)</Link>
       <Link href="/ru/preturi/" className="btn btn-outline-primary btn-sm">Цены (96 услуг)</Link>
       <Link href="/ru/contact/" className="btn btn-primary btn-sm">Запись: 022 60 50 60</Link>

@@ -53,7 +53,7 @@ export default function DiagnosticAmpChisinauPage() {
         "slug": "electrosomn-5-es-10-5",
         "title": "Electrosomn-5",
         "image": "/images/equipment/electrosomn-5-es-10-5.webp",
-        "desc": "Recuperare vegetativă și somn, 150 MDL/oră."
+        "desc": "Recuperare vegetativă și somn, 100 MDL / 30 min."
     }
 ]}
    faqs={[

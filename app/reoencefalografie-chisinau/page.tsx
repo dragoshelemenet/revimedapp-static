@@ -32,7 +32,7 @@ export default function ReoencefalografieChisinauPage() {
    approachHeading="Diagnostic vascular integrat cu tratament"
    approachParagraphs={[
     "Examinarea REG pe aparatul RHEOTEST durează ~15 minute, fără radiații și fără substanță de contrast.",
-    "Pe baza rezultatului, Dr. Igor Revenco stabilește schema personalizată de tratament medicamentos și/sau fizioterapie vasculară (Electrosomn, Transair, Electroforeză, 150 MDL)."
+    "Pe baza rezultatului, Dr. Igor Revenco stabilește schema personalizată de tratament medicamentos și/sau fizioterapie vasculară (Electrosomn, Transair, Electroforeză, 100 MDL / 30 min)."
 ]}
    equipmentHeading="Aparatura clinică utilizată"
    equipmentCards={[
