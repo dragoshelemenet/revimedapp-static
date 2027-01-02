@@ -108,7 +108,7 @@ export default function GhidDiagnosticFunctionalEegRegAmpChisinauPage() {
     ]
 }}
    preparationChecklist={{
-    "heading": "Pregătirea pas cu pas înainte de investigații (5 reguli simple)",
+    "heading": "Pregătirea înainte de investigații (5 reguli simple)",
     "steps": [
         "Pentru EEG și Cartografiere: spală părul cu o seară înainte și nu folosi gel, ulei sau fixativ.",
         "Pentru REG și RUNO: evită cafeaua, energizantele, alcoolul și fumatul cu 3-4 ore înainte de examinare.",

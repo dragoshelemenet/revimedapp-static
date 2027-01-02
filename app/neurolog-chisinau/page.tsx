@@ -143,7 +143,7 @@ export default function NeurologChisinauPage() {
       <li><strong>Epilepsie, sincope și recuperare</strong>: pierderi de cunoștință, convulsii și recuperare după AVC sau traumatisme craniene.</li>
      </ul>
 
-     <h2>Cum decurge pas cu pas consultația cu Dr. Igor Revenco</h2>
+     <h2>Cum decurge consultația cu Dr. Igor Revenco</h2>
      <p>
       Spre deosebire de consultațiile grăbite de 10 minute, evaluarea neurologică la Revimed PLUS+ este structurată astfel
       încât să pleci cu un diagnostic clar și un plan concret, pe care îl înțelegi pe deplin:

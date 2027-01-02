@@ -58,7 +58,7 @@ const ui = {
   ro: {
     crumb: "Teste și Instrumente / Ayurveda Dosha",
     title: "Ayurveda Dosha Test",
-    lead: "Test educațional Vata-Pitta-Kapha cu 40 de întrebări, progres pas cu pas și protocol orientativ.",
+    lead: "Test educațional Vata-Pitta-Kapha cu 40 de întrebări, parcurs clar și protocol orientativ.",
     question: "Întrebarea",
     of: "din",
     yes: "Da",

@@ -19,7 +19,7 @@ const props: LocalLandingProps = {
   "h1": "Programare la Neurolog Fără Bilet de Trimitere în Chișinău: Cum Funcționează",
   "lead": "Pași concreți pentru o programare directă la neurolog, în clinică privată din Ciocana: ce număr suni, ce spui, ce program are clinica, cât costă și ce aduci la prima vizită.",
   "directAnswer": "La Revimed PLUS+ din Ciocana te programezi direct la neurolog, fără bilet de trimitere, la 022 60 50 60 sau +373 79 422 908, Luni - Vineri 09:00 - 15:00. Consultația primară costă 500 MDL, cea repetată 400 MDL, plătibile în MDL la recepție. Adresa: Str. Mircea cel Bătrân 13/2, MD-2044. Pentru urgențe apelați 112.",
-  "introParagraph": "Într-o clinică privată nu este nevoie de bilet de la medicul de familie, deci poți ajunge la neurolog în câteva zile. Mai jos găsești exact ce faci, pas cu pas, de la apel la ieșirea din cabinet.",
+  "introParagraph": "Într-o clinică privată nu este nevoie de bilet de la medicul de familie, deci poți ajunge la neurolog în câteva zile. Mai jos vezi cum decurge programarea, de la apel la ieșirea din cabinet.",
   "symptomsHeading": "Pași pentru programare",
   "symptoms": [
     "Sună la 022 60 50 60 sau +373 79 422 908, Luni - Vineri între 09:00 și 15:00",

@@ -35,7 +35,7 @@ export default function Page() {
         "Slăbiciune la ridicarea obiectelor sau senzație de blocaj articular dimineața",
         "Durere persistentă după o suprasolicitare sportivă, curent rece sau imobilizare prelungită."
       ]}
-      approachHeading="Recuperarea pas cu pas la Revimed PLUS+"
+      approachHeading="Cum se organizează recuperarea la Revimed PLUS+"
       approachParagraphs={[
         "Dr. Igor Revenco testează mobilitatea activă și pasivă a umărului, reflexele și sensibilitatea brațului pentru a separa periartrita locală de radiculopatia cervicală.",
         "Planul combină reducerea inflamației cu fizioterapie țintită (ultrasunet cu gel antiinflamator/fonoforeză, electroforeză, Amplipuls, magnetoterapie, 100 MDL / 30 min), masaj terapeutic cervicobrahial (200 MDL) și exerciții progresive de redobândire a amplitudinii."

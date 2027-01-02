@@ -69,10 +69,13 @@ const copy = {
 };
 
 export function privacyMetadata(lang: Lang) {
-  return makeMetadata({
-    lang, path: "/cookies", localized: true,
-    title: privacyLabels[lang].policy, description: copy[lang].lead
-  });
+  return {
+    ...makeMetadata({
+      lang, path: "/cookies", localized: true,
+      title: privacyLabels[lang].policy, description: copy[lang].lead
+    }),
+    robots: { index: false, follow: true, googleBot: { index: false, follow: true } }
+  };
 }
 
 export default function PrivacyNotice({ lang }: { lang: Lang }) {

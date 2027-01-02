@@ -2,13 +2,16 @@ import Link from "next/link";
 import PageHeading from "@/components/PageHeading";
 import { JsonLd, absoluteUrl, breadcrumbJsonLd, makeMetadata, siteUrl } from "@/lib/seo";
 
-export const metadata = makeMetadata({
- lang: "ro",
- path: "/termeni-si-conditii",
- localized: true,
- title: "Termeni și Condiții · Limitarea Răspunderii",
- description: "Termeni și condiții, lipsa garanțiilor și limitarea răspunderii pentru site-ul, conținutul și fotografiile Centrului Medical Revimed PLUS+ Chișinău."
-});
+export const metadata = {
+ ...makeMetadata({
+  lang: "ro",
+  path: "/termeni-si-conditii",
+  localized: true,
+  title: "Termeni și Condiții · Limitarea Răspunderii",
+  description: "Termeni și condiții, lipsa garanțiilor și limitarea răspunderii pentru site-ul, conținutul și fotografiile Centrului Medical Revimed PLUS+ Chișinău."
+ }),
+ robots: { index: false, follow: true, googleBot: { index: false, follow: true } }
+};
 
 export default function TermsPage() {
  return (
@@ -135,7 +138,7 @@ export default function TermsPage() {
 
      <h2>7. Fitoterapie, suplimente și proceduri</h2>
      <p>
-      Orice mențiune despre plante, suplimente, exerciții sau proceduri fizioterapeutice este pur informativă; pot
+      Orice mențiune despre plante, suplimente, exerciții sau proceduri fizioterapeutice este pur informativă. Pot
       exista contraindicații (sarcină, alăptare, epilepsie, pacemaker, boli cardiace, hepatice, renale, oncologice sau
       interacțiuni cu medicamente). Consultarea medicului este obligatorie.
      </p>
@@ -157,7 +160,7 @@ export default function TermsPage() {
       Клиника <strong>S.R.L. «REVIMED PLUS»</strong>, д-р Игорь Ревенко, персонал, администрация сайта и технический
       разработчик (wsod.cloud) не несут никакой ответственности за возможные расхождения между информацией на сайте и
       фактической ситуацией в клинике, а также за самостоятельное использование материалов сайта. В экстренных случаях
-      звоните <strong>112</strong>. Все фотографии сделаны открыто и с согласия присутствующих; любое лицо может в
+      звоните <strong>112</strong>. Все фотографии сделаны открыто и с согласия присутствующих. Любое лицо может в
       любой момент запросить удаление фотографии со своим изображением по тел. <strong>022 60 50 60</strong>, и она
       будет незамедлительно удалена.
      </p>

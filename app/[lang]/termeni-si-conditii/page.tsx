@@ -249,13 +249,16 @@ export async function generateMetadata({ params }: Props) {
  const { lang } = await params;
  if (!isLang(lang) || lang === "ro") return {};
  const copy = termsCopy[lang];
- return makeMetadata({
-  lang,
-  path: "/termeni-si-conditii",
-  localized: true,
-  title: copy.title,
-  description: copy.metaDesc
- });
+ return {
+  ...makeMetadata({
+   lang,
+   path: "/termeni-si-conditii",
+   localized: true,
+   title: copy.title,
+   description: copy.metaDesc
+  }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } }
+ };
 }
 
 export default async function LocalizedTermsPage({ params }: Props) {

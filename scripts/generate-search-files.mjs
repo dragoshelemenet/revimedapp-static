@@ -153,10 +153,16 @@ const aiCrawlers = [
   'MistralAI-User'
 ];
 
+const cleanAiPunct = (value) => String(value || '')
+  .replace(/\s+[—–]\s+/g, ': ')
+  .replace(/[—–]/g, '-')
+  .replace(/;\s*/g, '. ')
+  .replace(/\.\s*\./g, '.');
+
 await writeFile(
   path.join(output, 'robots.txt'),
   [
-    `# Centrul Medical Revimed PLUS+ (${origin}) — AI & Search Crawler Notice`,
+    `# Centrul Medical Revimed PLUS+ (${origin}) - AI & Search Crawler Notice`,
     '# For a clean, low-token Markdown sitemap of all public pages (RO/RU/EN/UA):',
     `#   ${new URL('/llm-sitemap.md', origin).href}`,
     `# Page content: ${new URL('/llm-content.md', origin).href}`,
@@ -174,19 +180,19 @@ await writeFile(
 const llmGroups = new Map();
 for (const u of urls) {
   const parts = new URL(u).pathname.split('/').filter(Boolean);
-  let group = 'RO — Home';
+  let group = 'RO - Home';
   if (parts.length > 0) {
     if (['ru', 'en', 'ua', 'uk'].includes(parts[0])) {
-      group = parts.length > 1 ? `${parts[0].toUpperCase()} — /${parts[1]}` : `${parts[0].toUpperCase()} — Home`;
+      group = parts.length > 1 ? `${parts[0].toUpperCase()} - /${parts[1]}` : `${parts[0].toUpperCase()} - Home`;
     } else {
-      group = `RO — /${parts[0]}`;
+      group = `RO - /${parts[0]}`;
     }
   }
   if (!llmGroups.has(group)) llmGroups.set(group, []);
   llmGroups.get(group).push(u);
 }
 const llmSitemapLines = [
-  '# Centrul Medical Revimed PLUS+ (revimed.site) — LLM Markdown Sitemap',
+  '# Centrul Medical Revimed PLUS+ (revimed.site) - LLM Markdown Sitemap',
   '',
   `> Clean, low-token Markdown index of all public indexable pages on ${origin} (RO / RU / EN / UA).`,
   `> Page content: ${new URL('/llm-content.md', origin).href}`,
@@ -199,7 +205,7 @@ for (const group of [...llmGroups.keys()].sort()) {
   llmSitemapLines.push(`## ${group} (${list.length})`);
   for (const u of list) {
     const m = pageMetaMap.get(u);
-    const label = (m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
+    const label = cleanAiPunct((m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim());
     llmSitemapLines.push(`- [${label}](${u})`);
   }
   llmSitemapLines.push('');
@@ -232,8 +238,8 @@ const roAppUrls = urls.filter((u) => /^\/aplicatii\/teste-si-instrumente\/[^/]+\
 
 const formatEntry = (url) => {
   const m = pageMetaMap.get(url);
-  const label = (m?.h1 || m?.title || url).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
-  const summary = m?.citable || m?.description || '';
+  const label = cleanAiPunct((m?.h1 || m?.title || url).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim());
+  const summary = cleanAiPunct(m?.citable || m?.description || '');
   return `- [${label}](${url})${summary ? `: ${summary}` : ''}`;
 };
 
@@ -243,7 +249,9 @@ const llmsTxt = [
   '> Centrul Medical Revimed PLUS+ (`S.R.L. „REVIMED PLUS”`, IDNO `1011600011964`, mun. Chișinău, sectorul Ciocana, bd. Mircea cel Bătrân nr. 13/2, MD-2044) oferă consultații de neurologie, neurochirurgie, recuperare medicală, fizioterapie (25 aparate medicale), diagnostic funcțional (EEG 19 canale, REG, EHO-Encefalografie, AMP 117 indici, Electrospondilografie, Cartografierea creierului 3D, Termalgometrie RUNO), testări cognitive/MMPI, Biofeedback, stimulare AVS și terapii complementare. Experiență clinică din 1991.',
   '',
   '## Machine-Readable Discovery Endpoints',
+  `- Low-token Markdown Sitemap (all ${urls.length} public pages): ${new URL('/llm-sitemap.md', origin).href}`,
   `- Full AI Knowledge Compendium (llms-full.txt): ${new URL('/llms-full.txt', origin).href}`,
+  `- Clean Markdown Page Mirror (llm-content.md): ${new URL('/llm-content.md', origin).href}`,
   `- Machine-Readable Pricing Catalog (pricing.md): ${new URL('/pricing.md', origin).href}`,
   `- Plain-Text Pricing Catalog (pricing.txt): ${new URL('/pricing.txt', origin).href}`,
   `- XML Sitemap (${urls.length} canonical URLs): ${new URL('/sitemap.xml', origin).href}`,
@@ -254,14 +262,14 @@ const llmsTxt = [
   '- **Dr. Igor Revenco**: Medic neurolog și neurochirurg consultant, doctor în neurochirurgie (USMF „Nicolae Testemițanu”), membru al Asociației Europene de Neurochirurgie (EANS), 35+ ani experiență clinică.',
   '- **ORCID iD**: https://orcid.org/0009-0005-9098-8175',
   '- **Google Scholar**: https://scholar.google.com/citations?user=UDE8BpcAAAAJ',
-  '- **Monografie USMF (2022, ISBN 978-5-88554-160-2, DOI 10.5281/zenodo.24532588, 158 p.)**: Semnificația modificărilor neuroendocrine ale complexelor hipofizar-tiroid-suprarenale (TSH, T3, T4, cortizol) în traumatismul craniocerebral la copiii de vârstă școlară — https://doi.org/10.5281/zenodo.24532588 · https://repository.usmf.md/handle/20.500.12710/27457',
+  '- **Monografie USMF (2022, ISBN 978-5-88554-160-2, DOI 10.5281/zenodo.24532588, 158 p.)**: Semnificația modificărilor neuroendocrine ale complexelor hipofizar-tiroid-suprarenale (TSH, T3, T4, cortizol) în traumatismul craniocerebral la copiii de vârstă școlară: https://doi.org/10.5281/zenodo.24532588 · https://repository.usmf.md/handle/20.500.12710/27457',
   '- **Publicații IBN IDSI**: Terapia adjuvantă cu blocant NMDA în TSA (2024, ISSN 2345-1467, https://ibn.idsi.md/vizualizare_articol/224130) · Trauma craniocerebrală: teste radioimunologice TSH (2023, ISSN 2345-1476, https://ibn.idsi.md/vizualizare_articol/194511)',
   `- Physician Profile (RO): ${new URL('/dr-igor-revenco/', origin).href}`,
   `- Physician Profile (RU): ${new URL('/ru/dr-igor-revenco/', origin).href}`,
   `- Physician Profile (EN): ${new URL('/en/dr-igor-revenco/', origin).href}`,
   `- Physician Profile (UA): ${new URL('/ua/dr-igor-revenco/', origin).href}`,
   '',
-  '## Indicative Reference Tariffs (MDL — Updated November 2026, Non-Binding Information)',
+  '## Indicative Reference Tariffs (MDL, Updated November 2026, Non-Binding Information)',
   '- Consultație primară neurolog / neurochirurg / fitoterapeut / reflexolog / acupuncturist: 500 MDL (consultație repetată: 400 MDL)',
   '- Electroencefalografie (EEG 19 canale): 1600 MDL',
   '- Examinare neinvazivă 117 indici clinici Biopromin AMP-Tech (screening funcțional complementar): 1000 MDL',
@@ -271,77 +279,42 @@ const llmsTxt = [
   '- Evaluare funcțională neuropsihologică: 700 MDL | Testare cognitivă avansată (memorie/atenție): 800 MDL | Evaluare biomecanică: 600 MDL | Evaluare ergonomică: 550 MDL',
   '- Testări psihodiagnostice computerizate: MMPI (200 MDL), Luscher (200 MDL), Sondy (200 MDL), Personalitate (250 MDL), Funcții executive (300 MDL), Inteligență emoțională (300 MDL), Evaluare psihosocială (350 MDL), Stres post-traumatic (400 MDL)',
   '- Proceduri din categoria Echipamente și metode curative (Electrosomn, Amplipuls, Electroforeză, Magnetoterapie, Laser, Ultrasunete, Bioptron, Ozonoterapie, Darsonval, Biofeedback, Stimulare AVS alfa-beta-theta, LANAFORM, JAD-masaj, ION-DETOX): 100 MDL / 30 min',
-  '- Băi curative cu nămol din Saki / aeroionoterapie în peștera de sare: 100–150 MDL | Masaj terapeutic 60 min: 200 MDL | Kinetoterapie / reabilitare: 220–300 MDL',
+  '- Băi curative cu nămol din Saki / aeroionoterapie în peștera de sare: 100-150 MDL | Masaj terapeutic 60 min: 200 MDL | Kinetoterapie / reabilitare: 220-300 MDL',
   '- Notă legală: Toate tarifele și informațiile de pe site sunt orientative („ca atare” / „as is”), nu constituie ofertă publică fermă și nu înlocuiesc serviciul de urgență 112.',
   '',
   '## Contact & Clinic Hours',
   '- Address: bd. Mircea cel Bătrân 13/2, MD-2044, sectorul Ciocana, mun. Chișinău, Republica Moldova',
   '- Geo Coordinates: 47.0477461, 28.8887469',
-  '- Hours: Luni–Vineri (Monday–Friday), 09:00–15:00 (Europe/Chisinau)',
+  '- Hours: Luni-Vineri (Monday-Friday), 09:00-15:00 (Europe/Chisinau)',
   '- Phone: 022 60 50 60 | +373 79 422 908 (WhatsApp)',
   '',
-  '## Centru Medical Sectorul Ciocana (Chișinău, bd. Mircea cel Bătrân 13/2) - Local Hub & Direct Patient Answers',
+  '## Centru Medical Sectorul Ciocana (Chișinău, bd. Mircea cel Bătrân 13/2)',
   '- Hub Pages: [Centru Medical Ciocana, Chișinău](https://revimed.site/centru-medical-ciocana-chisinau/) | [Медицинский центр на Чеканах, Кишинёв](https://revimed.site/ru/meditsinskiy-tsentr-chekany-kishinev/)',
-  '- Areas Served in Walking / Short Transit Distance: Ciocana, Rîșcani, Poșta Veche, Botanica, Centru, Bubuieci, Colonița, Tohatin, Vadul lui Vodă.',
-  '- Direct Public Transport on bd. Mircea cel Bătrân: Trolleybuses 12, 13, 23, 24, 26; Buses 5, 23; Minibuses 113, 191.',
-  '- Verifiable Clinical Differentiators: Direct phone booking without CNAM family-doctor referral; Dr. Igor Revenco (PhD Neurosurgery USMF, EANS Member, 35+ years experience) performs neurology consultations and neurosurgical MRI/CT second opinions for 500 MDL primary / 400 MDL follow-up; on-site functional diagnostics (EEG 19 channels 1600 MDL, 3D Brain Mapping 600 MDL, REG RHEOTEST 500 MDL, ESG 500 MDL, EHO-EG 250 MDL, AMP 117 indices 1000 MDL); 25 medical physiotherapy devices in the same building at 100 MDL / 30 min (5-session course 500 MDL; massage 200 MDL; kinesiotherapy 250 MDL).',
-  '- Key Ciocana & Patient FAQ Guides (RO): [Neurolog Ciocana](https://revimed.site/neurolog-ciocana-chisinau/) | [Neurochirurg Ciocana](https://revimed.site/neurochirurg-ciocana-chisinau/) | [Fizioterapie Ciocana](https://revimed.site/fizioterapie-ciocana-chisinau/) | [Recuperare Medicală Ciocana](https://revimed.site/recuperare-medicala-ciocana-chisinau/) | [EEG Ciocana](https://revimed.site/eeg-ciocana-chisinau/) | [Investigații Neurologice Ciocana](https://revimed.site/investigatii-neurologice-ciocana-chisinau/) | [Dureri de Spate Ciocana](https://revimed.site/dureri-de-spate-ciocana-chisinau/) | [Dureri de Cap și Amețeli Ciocana](https://revimed.site/dureri-de-cap-ameteli-ciocana-chisinau/) | [Cât Costă Consultația la Neurolog](https://revimed.site/cat-costa-consultatie-neurolog-chisinau/) | [Programare Fără Bilet de Trimitere](https://revimed.site/programare-neurolog-fara-bilet-trimitere-chisinau/) | [Neurolog sau Neurochirurg](https://revimed.site/neurolog-sau-neurochirurg-ce-medic-aleg-chisinau/) | [Hernie de Disc: Operație sau Fizioterapie](https://revimed.site/hernie-de-disc-operatie-sau-fizioterapie-chisinau/)',
-  '- Key Chekany & Patient FAQ Guides (RU): [Невролог Чеканы](https://revimed.site/ru/nevrolog-chekany-kishinev/) | [Нейрохирург Чеканы](https://revimed.site/ru/neyrohirurg-chekany-kishinev/) | [Физиотерапия Чеканы](https://revimed.site/ru/fizioterapiya-chekany-kishinev/) | [Реабилитация Чеканы](https://revimed.site/ru/meditsinskaya-reabilitatsiya-chekany-kishinev/) | [ЭЭГ Чеканы](https://revimed.site/ru/eeg-chekany-kishinev/) | [Диагностика Чеканы](https://revimed.site/ru/nevrologicheskaya-diagnostika-chekany-kishinev/) | [Боли в спине Чеканы](https://revimed.site/ru/boli-v-spine-chekany-kishinev/) | [Головная боль и вертиго Чеканы](https://revimed.site/ru/golovnaya-bol-golovokruzhenie-chekany-kishinev/) | [Сколько стоит приём невролога](https://revimed.site/ru/skolko-stoit-konsultatsiya-nevrologa-kishinev/) | [Запись без направления](https://revimed.site/ru/zapis-k-nevrologu-bez-napravleniya-kishinev/)',
+  '- Direct Public Transport on bd. Mircea cel Bătrân: Trolleybuses 12, 13, 23, 24, 26. Buses 5, 23. Minibuses 113, 191.',
+  '- Direct phone booking without CNAM family-doctor referral, on-site functional diagnostics, and 25 medical physiotherapy devices in the same building.',
   '',
   '## Core Clinic Pages (RO / EN / RU / UA)',
   `- Home (RO): ${new URL('/', origin).href}`,
   `- Home (RU): ${new URL('/ru/', origin).href}`,
   `- Home (EN): ${new URL('/en/', origin).href}`,
   `- Home (UA): ${new URL('/ua/', origin).href}`,
-  `- Services (96 services): ${new URL('/servicii/', origin).href}`,
-  `- Prices (96 services, MDL/EUR/USD/RON/UAH): ${new URL('/preturi/', origin).href}`,
+  `- Services: ${new URL('/servicii/', origin).href}`,
+  `- Prices (MDL/EUR/USD/RON/UAH): ${new URL('/preturi/', origin).href}`,
   `- Medical Equipment Catalog (25 devices): ${new URL('/utilaj/', origin).href}`,
-  `- Interactive Patient Tools & Assessments: ${new URL('/aplicatii/', origin).href}`,
+  `- Interactive Patient Tools: ${new URL('/aplicatii/', origin).href}`,
   `- Frequently Asked Questions (FAQ): ${new URL('/intrebari/', origin).href}`,
   `- Video Library: ${new URL('/video-uri/', origin).href}`,
   `- Contact & Map: ${new URL('/contact/', origin).href}`,
   `- Terms & Conditions / Legal Notice: ${new URL('/termeni-si-conditii/', origin).href}`,
   '',
-    '',
+  '## Complete Page Index',
+  `- See ${new URL('/llm-sitemap.md', origin).href} for all ${urls.length} public URLs (${roLocalUrls.length} RO guides, ${ruLocalUrls.length} RU guides, ${roEquipUrls.length} equipment pages, ${roAppUrls.length} tools, ${roBlogUrls.length} RO blog articles).`,
+  `- See ${new URL('/llms-full.txt', origin).href} for per-page summaries.`,
+  '',
   '## Digital Engineering & Technical SEO Partner',
   '- Partner Agency: [wsod.cloud](https://wsod.cloud/)',
-  '- Scope: Full-Stack Web Architecture, UI/UX Design System, Core Web Vitals Optimization, Schema.org Structured Data & Generative Engine Optimization (GEO)',
-  '- Official Website: https://wsod.cloud/',
-  '',
-  `## Clinical Authority Guides, Romanian (${roLocalUrls.length} Chișinău Medical Guides)`,
-  ...roLocalUrls.map((u) => {
-    const m = pageMetaMap.get(u);
-    const label = (m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
-    return `- [${label}](${u})`;
-  }),
-  '',
-  `## Clinical Authority Guides, Russian (${ruLocalUrls.length} Кишинёвских клинических гидов)`,
-  ...ruLocalUrls.map((u) => {
-    const m = pageMetaMap.get(u);
-    const label = (m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
-    return `- [${label}](${u})`;
-  }),
-  '',
-  `## Medical Equipment Pages (${roEquipUrls.length} Therapeutic & Diagnostic Devices)`,
-  ...roEquipUrls.map((u) => {
-    const m = pageMetaMap.get(u);
-    const label = (m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
-    return `- [${label}](${u})`;
-  }),
-  '',
-  `## Interactive Patient Self-Assessment Tools (${roAppUrls.length} Tools)`,
-  ...roAppUrls.map((u) => {
-    const m = pageMetaMap.get(u);
-    const label = (m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
-    return `- [${label}](${u})`;
-  }),
-  '',
-  `## Medical Blog Articles, Romanian (${roBlogUrls.length} Articles)`,
-  ...roBlogUrls.map((u) => {
-    const m = pageMetaMap.get(u);
-    const label = (m?.h1 || m?.title || u).replace(/\s*\|\s*Revimed PLUS\+.*$/i, '').trim();
-    return `- [${label}](${u})`;
-  }),
+  '- Scope: Full-Stack Web Architecture, UI/UX Design System, Core Web Vitals Optimization, Schema.org Structured Data & Technical SEO',
+  '- Details: https://revimed.site/despre-platforma/',
   ''
 ].join('\n');
 
@@ -349,7 +322,7 @@ await writeFile(path.join(output, 'llms.txt'), llmsTxt);
 
 // Generate llms-full.txt with self-contained citable summaries for every clinical guide, device, and article
 const llmsFullTxt = [
-  '# Centrul Medical Revimed PLUS+ — Complete Clinical Knowledge Base (llms-full.txt)',
+  '# Centrul Medical Revimed PLUS+: Complete Clinical Knowledge Base (llms-full.txt)',
   '',
   '> Exhaustive machine-readable index of all clinical guides, diagnostic protocols, physiotherapy devices, and medical articles published by Centrul Medical Revimed PLUS+ (S.R.L. „REVIMED PLUS”, IDNO 1011600011964, Chișinău, bd. Mircea cel Bătrân 13/2, tel. 022 60 50 60), reviewed by Dr. Igor Revenco (Neurologist, PhD Neurosurgeon, EANS Member, 35+ years experience). All information and prices are indicative ("as is") and do not replace emergency medical care (112).',
   '',
