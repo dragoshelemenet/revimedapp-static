@@ -32,7 +32,7 @@ const props: LocalLandingProps = {
   "approachParagraphs": [
     "Se așază electrozi pe scalp cu un gel special, fără înțepături. Înregistrarea durează de regulă 20-40 de minute, în stare de relaxare, cu ochii deschiși și închiși, uneori cu teste simple de activare. Părul trebuie să fie curat și uscat, fără gel sau fixativ.",
     "Interpretarea o face medicul neurolog și se discută rezultatul. Dacă este nevoie, se completează cu cartografiere cerebrală 3D (600 MDL) sau EHO-EG (250 MDL).",
-    "Pentru copii se creează un cadru calm, iar părintele poate rămâne alături. EEG-ul nu este o urgență. Dacă are loc un episod acut (convulsii active, pierderea cunoștinței), apelați 112."
+    "Pentru copii se creează un cadru calm, iar părintele poate rămâne alături. EEG-ul nu înlocuiește evaluarea de urgență. Dacă are loc un episod acut (convulsii active, pierderea cunoștinței), apelați 112."
   ],
   "equipmentHeading": "Investigații funcționale disponibile pe loc",
   "equipmentCards": [
@@ -89,6 +89,10 @@ const props: LocalLandingProps = {
     {
       "href": "/cartografierea-creierului-chisinau/",
       "label": "Cartografiere cerebrală 3D"
+    },
+    {
+      "href": "/eeg-diagnostic-cerebral-ciocana-chisinau/",
+      "label": "Comparație EEG, REG și EHO-EG"
     },
     {
       "href": "/centru-medical-ciocana-chisinau/",

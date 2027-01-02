@@ -38,43 +38,124 @@ const citySuffix: Record<Lang, string> = {
  ua: "Revimed PLUS+ Кишинів"
 };
 
-const shortDescSuffix: Record<Lang, string> = {
- ro: ": Centrul Medical Revimed PLUS+ Chișinău (Ciocana), neurologie, neurochirurgie și recuperare medicală.",
- en: ": Revimed PLUS+ Medical Center Chișinău (Moldova), neurology, neurosurgery, and medical rehabilitation.",
- ru: ": Медицинский центр Revimed PLUS+ Кишинёв (Чеканы), неврология, нейрохирургия и физиотерапия.",
- ua: ": Медичний центр Revimed PLUS+ Кишинів (Чекани), неврологія, нейрохірургія та фізіотерапія."
+const shortCityOnly: Record<Lang, string> = {
+ ro: "Chișinău",
+ en: "Moldova",
+ ru: "Кишинёв",
+ ua: "Кишинів"
 };
 
-function clampWords(text: string, maxLen: number) {
+const shortDescSuffix: Record<Lang, string> = {
+ ro: ": Centrul Medical Revimed PLUS+, Chișinău. Tel: 022 60 50 60.",
+ en: ": Revimed PLUS+ Medical Center, Chișinău. Tel: 022 60 50 60.",
+ ru: ": Медцентр Revimed PLUS+, Кишинёв. Тел: 022 60 50 60.",
+ ua: ": Медцентр Revimed PLUS+, Кишинів. Тел: 022 60 50 60."
+};
+
+const trailingStopWords = /(?:^|\s)(?:Dr\.?|în|in|for|and|or|of|the|to|at|by|on|de|și|si|cu|la|din|pe|sau|pentru|ce|și\/sau|и|в|для|на|с|по|или|к|о|у|а|но|от|при|та|і|з|у|або|від|для)\s*$/iu;
+
+function dropUnbalancedTail(text: string) {
+ let out = text.trim();
+ const lastOpenParen = out.lastIndexOf("(");
+ const lastCloseParen = out.lastIndexOf(")");
+ if (lastOpenParen > lastCloseParen) {
+  out = out.slice(0, lastOpenParen).trim();
+ }
+ if ((out.match(/„/g) || []).length > (out.match(/”/g) || []).length) {
+  const idx = out.lastIndexOf("„");
+  if (idx >= 0) out = out.slice(0, idx).trim();
+ }
+ if ((out.match(/«/g) || []).length > (out.match(/»/g) || []).length) {
+  const idx = out.lastIndexOf("«");
+  if (idx >= 0) out = out.slice(0, idx).trim();
+ }
+ return out;
+}
+
+function cleanEdge(text: string) {
+ let out = dropUnbalancedTail(text.replace(/\s+/g, " ").trim());
+ let prev = "";
+ while (out !== prev) {
+  prev = out;
+  out = out.replace(trailingStopWords, "").replace(/[,:;—–|/&+-]+$/, "").trim();
+  out = dropUnbalancedTail(out);
+ }
+ return out;
+}
+
+function fitWholeWords(text: string, maxLen: number) {
  const clean = text.replace(/\s+/g, " ").trim();
- if (clean.length <= maxLen) return clean;
- const cut = clean.slice(0, maxLen - 1);
+ if (clean.length <= maxLen) return cleanEdge(clean);
+ // Prefer breaking cleanly at a clause separator (": ") when meaningful
+ const colonIdx = clean.indexOf(": ");
+ if (colonIdx >= 20 && colonIdx <= maxLen) {
+  return cleanEdge(clean.slice(0, colonIdx));
+ }
+ // Remove parenthetical notes if that makes the full title fit cleanly
+ const noParens = clean.replace(/\s*\([^)]*\)/g, "").replace(/\s+/g, " ").trim();
+ if (noParens.length <= maxLen && noParens.length >= 18) {
+  return cleanEdge(noParens);
+ }
+ const cut = clean.slice(0, maxLen);
  const lastSpace = cut.lastIndexOf(" ");
- return (lastSpace > maxLen * 0.6 ? cut.slice(0, lastSpace) : cut).replace(/[,:;—–|/-]+$/, "").trim() + "…";
+ const candidate = lastSpace >= 16 ? cut.slice(0, lastSpace) : cut;
+ return cleanEdge(candidate);
 }
 
 export function seoTitle(title: string, lang: Lang = "ro") {
- const clean = title.replace(/\s*\|\s*Revimed PLUS\+(?:\s+(?:Chișinău|Chisinau|Moldova|Кишинёв|Кишинев|Кишинів))?\s*$/i, "").trim();
- const hasCity = /Chișinău|Chisinau|Moldova|Кишинёв|Кишинев|Кишинів/i.test(clean);
- const suffix = hasCity ? "Revimed PLUS+" : citySuffix[lang];
- const maxBase = Math.max(24, 62 - suffix.length - 3);
- let trimmedBase = (clean.length > maxBase ? clampWords(clean, maxBase).replace(/…$/, "") : clean);
- trimmedBase = trimmedBase
-  .replace(/\s*(?:[,:;—–|/&+-]+|\b(?:Dr\.?|în|in|for|and|de|și|cu|la|din|pe|pentru|и|в|для|на|с|та|для))\s*$/gi, "")
-  .replace(/\s*(?:[,:;—–|/&+-]+)\s*$/g, "")
+ const clean = title
+  .replace(/\s*(?:\||:|—|–|-)\s*Revimed(?:\s+PLUS\+?)?(?:\s+(?:Chișinău|Chisinau|Moldova|Кишинёв|Кишинев|Кишинів))?\s*$/i, "")
+  .replace(/\s+/g, " ")
   .trim();
+ const hasBrand = /revimed/i.test(clean);
+ const hasCity = /Chișinău|Chisinau|Moldova|Кишинёв|Кишинев|Кишинів/i.test(clean);
+
+ if (hasBrand) {
+  if (!hasCity && `${clean} | ${shortCityOnly[lang]}`.length <= 62) {
+   return `${clean} | ${shortCityOnly[lang]}`;
+  }
+  return clean.length <= 64 ? clean : fitWholeWords(clean, 64);
+ }
+
+ const preferredSuffix = lang === "en" ? citySuffix.en : hasCity ? "Revimed PLUS+" : citySuffix[lang];
+ const suffix = `${clean} | ${preferredSuffix}`.length <= 65 ? preferredSuffix : "Revimed PLUS+";
+ const maxBase = 65 - suffix.length - 3;
+ if (clean.length <= maxBase) {
+  return `${clean} | ${suffix}`;
+ }
+ const trimmedBase = fitWholeWords(clean, maxBase);
+ if (lang === "en" && `${trimmedBase} | ${citySuffix.en}`.length <= 65) {
+  return `${trimmedBase} | ${citySuffix.en}`;
+ }
  return `${trimmedBase} | ${suffix}`;
 }
 
 function normalizeDescription(description: string, lang: Lang) {
  const clean = description.replace(/\s+/g, " ").trim();
- if (clean.length < 90) {
-  return clampWords(`${clean.replace(/\.$/, "")}${shortDescSuffix[lang]}`, 160);
+ if (clean.length < 75) {
+  const expanded = `${clean.replace(/\.$/, "")}${shortDescSuffix[lang]}`;
+  if (expanded.length <= 162) return expanded;
+  const compact = `${clean.replace(/\.$/, "")}: Revimed PLUS+, ${shortCityOnly[lang]}.`;
+  return compact.length <= 162 ? compact : clean;
  }
- if (clean.length > 165) {
-  return clampWords(clean, 160);
+ if (clean.length <= 162) {
+  return clean;
  }
- return clean;
+ // Prefer trimming at the last complete sentence boundary within 85..162 chars
+ const windowText = clean.slice(0, 162);
+ let bestEnd = -1;
+ for (const m of windowText.matchAll(/[.!?](?=\s|$)/g)) {
+  if (typeof m.index === "number" && m.index >= 85) {
+   bestEnd = m.index + 1;
+  }
+ }
+ if (bestEnd > 0) {
+  return windowText.slice(0, bestEnd).trim();
+ }
+ // Fallback: cut at a clean whole-word boundary with zero ellipsis
+ const lastSpace = clean.slice(0, 160).lastIndexOf(" ");
+ const trimmed = cleanEdge(lastSpace >= 80 ? clean.slice(0, lastSpace) : clean.slice(0, 159));
+ return /[.!?]$/.test(trimmed) ? trimmed : `${trimmed}.`;
 }
 
 export function makeMetadata({
@@ -138,7 +219,7 @@ export function makeMetadata({
    url: canonical,
    siteName: seoBase.name,
    title: fullTitle,
-   description,
+   description: cleanDesc,
    images: [
     {
      url: ogImage,
@@ -151,7 +232,7 @@ export function makeMetadata({
   twitter: {
    card: "summary_large_image",
    title: fullTitle,
-   description,
+   description: cleanDesc,
    images: [ogImage]
   },
   robots: {
@@ -536,7 +617,7 @@ export function galleryPageJsonLd({
  description: string;
  path: string;
  images: { url: string; caption: string }[];
- videos: { title: string; embedUrl: string }[];
+ videos: { title: string; embedUrl: string; uploadDate?: string }[];
 }) {
  return {
   "@context": "https://schema.org",
@@ -559,7 +640,7 @@ export function galleryPageJsonLd({
     description: `${vid.title}: ${seoBase.name} (Chișinău, Ciocana, Dr. Igor Revenco)`,
     embedUrl: vid.embedUrl,
     thumbnailUrl: ytId ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg` : seoBase.image,
-    uploadDate: "2024-03-15",
+    ...(vid.uploadDate ? { uploadDate: vid.uploadDate } : {}),
     creator: {
      "@type": "Person",
      "@id": `${siteUrl}/dr-igor-revenco/#physician`,

@@ -63,7 +63,7 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
  },
  en: {
   home: {
-   title: "Ciocana Medical Center Chișinău | Revimed",
+   title: "Neurologist & Medical Center in Chișinău",
    description: "Revimed PLUS+ Medical Center in Ciocana, Chișinău (13/2 Mircea cel Bătrân): neurology, neurosurgery, ultrasound, ECG, EEG & physiotherapy."
   },
   services: {
@@ -85,7 +85,7 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
  },
  ru: {
   home: {
-   title: "Медцентр Чеканы, Кишинёв: Невролог, УЗИ",
+   title: "Невролог Кишинёв (Чеканы), ЭЭГ и УЗИ",
    description: "Медицинский центр Revimed PLUS+ на Чеканах, Кишинёв (ул. Мирча чел Бэтрын 13/2): невролог, нейрохирург, УЗИ, ЭКГ, ЭЭГ и физиотерапия."
   },
   services: {
@@ -107,7 +107,7 @@ export const pageSeoText: Record<Lang, Record<string, { title: string; descripti
  },
  ua: {
   home: {
-   title: "Медцентр Чекани, Кишинів: Невролог, УЗД",
+   title: "Невролог Кишинів (Чекани), ЕЕГ і УЗД",
    description: "Медичний центр Revimed PLUS+ на Чеканах, Кишинів (вул. Мірча чел Бетрин 13/2): невролог, нейрохірург, УЗД, ЕКГ, ЕЕГ та фізіотерапія."
   },
   services: {

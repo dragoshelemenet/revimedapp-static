@@ -1419,7 +1419,7 @@ export function GalleryTemplate({ lang }: { lang: Lang }) {
     description: text.gallerySubtitle,
     path: galleryPath,
     images: lightboxItems.map((img) => ({ url: img.src, caption: img.title })),
-    videos: youtubeVideos.map((v) => ({ title: v.title, embedUrl: v.embed }))
+    videos: youtubeVideos.map((v) => ({ title: v.title, embedUrl: v.embed, uploadDate: v.uploadDate }))
    })} />
    <PageHeading>
     <div>

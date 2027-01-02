@@ -8,7 +8,7 @@ export const metadata = makeMetadata({
  path: "/reabilitatsiya-posle-insulta-kishinev",
  localized: false,
  alternatesLanguages: { ro: "/recuperare-dupa-avc-chisinau/", ru: "/ru/reabilitatsiya-posle-insulta-kishinev/", "x-default": "/recuperare-dupa-avc-chisinau/" },
- title: "Реабилитация после инсульта в Кишинёве: от 100 MDL / 30 мин",
+ title: "Реабилитация после инсульта: от 100 MDL",
  description: "Амбулаторная нейрореабилитация после инсульта в Кишинёве (Чеканы) под контролем д-ра Игоря Ревенко (35+ лет): ЛФК, миостимуляция, массаж, МДМ. Запись: 022 60 50 60."
 });
 

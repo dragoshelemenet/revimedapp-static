@@ -68,7 +68,7 @@ export default async function VideoLangPage({ params }: Props) {
      description: copy.subtitle,
      path: pagePath,
      images: [],
-     videos: youtubeVideos.map((v) => ({ title: v.title, embedUrl: v.embed }))
+     videos: youtubeVideos.map((v) => ({ title: v.title, embedUrl: v.embed, uploadDate: v.uploadDate }))
     })}
    />
    <PageHeading>
@@ -83,7 +83,7 @@ export default async function VideoLangPage({ params }: Props) {
      <aside className="rm-citable-summary" style={{ marginBottom: 20 }}>
       <div className="rm-citable-summary-head">
        <span className="rm-citable-pill">{copy.title} · Revimed PLUS+ Chișinău</span>
-       <span className="rm-citable-date">6 Clinical Videos · Dr. Igor Revenco</span>
+       <span className="rm-citable-date">7 Clinical Videos · Dr. Igor Revenco</span>
       </div>
       <p style={{ margin: 0 }}>
        {lang === "ru"

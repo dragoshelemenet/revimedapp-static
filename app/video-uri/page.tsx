@@ -32,7 +32,7 @@ export default function VideoRoPage() {
      description: subtitle,
      path: "/video-uri/",
      images: [],
-     videos: youtubeVideos.map((v) => ({ title: v.title, embedUrl: v.embed }))
+     videos: youtubeVideos.map((v) => ({ title: v.title, embedUrl: v.embed, uploadDate: v.uploadDate }))
     })}
    />
    <PageHeading>
@@ -47,7 +47,7 @@ export default function VideoRoPage() {
      <aside className="rm-citable-summary" style={{ marginBottom: 20 }}>
       <div className="rm-citable-summary-head">
        <span className="rm-citable-pill">Arhivă Video Clinică · Revimed PLUS+ Chișinău (Ciocana)</span>
-       <span className="rm-citable-date">6 Prezentări Video · Dr. Igor Revenco</span>
+       <span className="rm-citable-date">7 Prezentări Video · Dr. Igor Revenco</span>
       </div>
       <p style={{ margin: 0 }}>
        Galeria video oficială a Centrului Medical Revimed PLUS+ (Chișinău, sectorul Ciocana, Str. Mircea cel Bătrân 13/2) prezintă demonstrații practice ale procedurilor de neurorecuperare, fizioterapie cu aparataj (Electrosomn-3, Transair TES, Bi-LENAR, Amplipuls SMT: 100 MDL / 30 min) și explicații clinice oferite de Dr. Igor Revenco (medic neurolog și neurochirurg consultant, 35+ ani experiență, membru EANS). Programări consultații (500 MDL primară / 400 MDL repetată): 022 60 50 60.

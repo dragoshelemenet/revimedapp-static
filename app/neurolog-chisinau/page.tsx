@@ -12,7 +12,7 @@ export const metadata = makeMetadata({
  alternatesLanguages: { ro: "/neurolog-chisinau/", ru: "/ru/nevrolog-kishinev/", "x-default": "/neurolog-chisinau/" },
  title: "Neurolog Chișinău (500 MDL): Dr. Igor Revenco | Revimed PLUS+",
  description:
-  "Consultație la medic neurolog în Chișinău (Ciocana), Dr. Igor Revenco, 35+ ani experiență, neurologie și neurochirurgie (500 MDL). EEG, REG, AMP, fizioterapie. Programări: 022 60 50 60."
+  "Medic neurolog și neurochirurg în Chișinău (Ciocana): Dr. Igor Revenco, 35+ ani experiență. Consultație 500 MDL, EEG, REG și fizioterapie. Tel: 022 60 50 60."
 });
 
 const faqs = [

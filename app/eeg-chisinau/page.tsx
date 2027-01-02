@@ -8,8 +8,8 @@ export const metadata = makeMetadata({
  path: "/eeg-chisinau",
  localized: false,
  alternatesLanguages: { ro: "/eeg-chisinau/", ru: "/ru/eeg-kishinev/", "x-default": "/eeg-chisinau/" },
- title: "EEG Chișinău (1600 MDL): Electroencefalografie Adulți & Copii",
- description: "Electroencefalografie (EEG) în Chișinău (Ciocana) la Revimed PLUS+, 1600 MDL, cu interpretare neurologică de Dr. Igor Revenco (35+ ani). Migrene, epilepsie, insomnie, amețeli. 022 60 50 60."
+ title: "EEG Chișinău (1600 MDL): Adulți și Copii",
+ description: "Electroencefalografie (EEG) 19 canale în Chișinău (Ciocana), 1600 MDL, interpretată de Dr. Igor Revenco. Pentru migrene, amețeli, somn. Tel: 022 60 50 60."
 });
 
 export default function EegChisinauPage() {
